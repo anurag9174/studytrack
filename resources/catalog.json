@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 7,
  "general": {
   "books": [
    {
@@ -47,7 +47,7 @@
    "subjects": [
     {
      "name": "Quantitative Aptitude",
-     "nameHi": "गणित (Quant)",
+     "nameHi": "गणित (क्वांट)",
      "q": "maths",
      "topics": [
       "Number system",
@@ -81,63 +81,65 @@
      ]
     },
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
+     "name": "General Intelligence & Reasoning",
+     "nameHi": "सामान्य बुद्धि व रीज़निंग",
      "q": "reasoning",
      "topics": [
       "Analogy",
       "Classification (odd one out)",
-      "Series",
+      "Series (number, letter, figure)",
       "Coding-decoding",
       "Blood relations",
       "Direction sense",
       "Order & ranking",
-      "Syllogism",
       "Venn diagrams",
+      "Syllogism",
       "Mathematical operations",
       "Missing number",
       "Paper folding & cutting",
-      "Mirror & water image",
-      "Embedded & counting figures",
-      "Dice & cube",
-      "Statement & conclusion"
-     ]
+      "Mirror & water images",
+      "Embedded figures",
+      "Counting figures",
+      "Dice & cubes"
+     ],
+     "ncert": null
     },
     {
-     "name": "English",
-     "nameHi": "अंग्रेज़ी",
+     "name": "English Language & Comprehension",
+     "nameHi": "अंग्रेज़ी भाषा व समझ",
      "q": "english",
      "topics": [
       "Reading comprehension",
       "Cloze test",
-      "Fill in the blanks",
       "Error spotting",
       "Sentence improvement",
-      "Para jumbles",
-      "Active & passive voice",
-      "Direct & indirect speech",
+      "Fill in the blanks",
       "Synonyms & antonyms",
       "One-word substitution",
       "Idioms & phrases",
-      "Spelling correction"
-     ]
+      "Spelling errors",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Para jumbles"
+     ],
+     "ncert": null
     },
     {
      "name": "General Awareness",
-     "nameHi": "सामान्य ज्ञान (GA)",
+     "nameHi": "सामान्य जागरूकता",
      "q": "gk gs",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "History",
       "Geography",
-      "Indian economy",
+      "Indian polity",
+      "Economy",
       "Physics",
       "Chemistry",
       "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Static GK (days, books, awards)",
+      "Sports",
+      "Science & technology",
+      "Current affairs"
      ],
      "ncert": [
       "fees1",
@@ -163,6 +165,56 @@
       "hecu1",
       "iesc1",
       "jesc1"
+     ]
+    },
+    {
+     "name": "Computer Knowledge (Tier-2)",
+     "nameHi": "कंप्यूटर ज्ञान (टियर-2)",
+     "q": "computer knowledge",
+     "topics": [
+      "Computer basics & hardware",
+      "Software & operating systems",
+      "MS Office (Word, Excel, PowerPoint)",
+      "Internet & email",
+      "Networking basics",
+      "Cyber security basics",
+      "Keyboard shortcuts"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Data Entry Speed Test (Tier-2)",
+     "nameHi": "डेटा एंट्री स्पीड टेस्ट (टियर-2)",
+     "q": "typing test",
+     "topics": [
+      "2000 key depressions in 15 minutes",
+      "Daily typing practice",
+      "Accuracy before speed"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Statistics (JSO post, Tier-2)",
+     "nameHi": "सांख्यिकी (JSO पद, टियर-2)",
+     "q": "statistics",
+     "topics": [
+      "Collection & presentation of data",
+      "Measures of central tendency",
+      "Measures of dispersion",
+      "Correlation & regression",
+      "Probability theory",
+      "Random variables & distributions",
+      "Sampling theory",
+      "Statistical inference",
+      "Analysis of variance",
+      "Time series analysis",
+      "Index numbers"
+     ],
+     "ncert": [
+      "jess2",
+      "keec1",
+      "leec1",
+      "leec2"
      ]
     }
    ],
@@ -191,7 +243,7 @@
    "subjects": [
     {
      "name": "Quantitative Aptitude",
-     "nameHi": "गणित (Quant)",
+     "nameHi": "गणित (क्वांट)",
      "q": "maths",
      "topics": [
       "Number system",
@@ -225,63 +277,65 @@
      ]
     },
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
+     "name": "General Intelligence",
+     "nameHi": "सामान्य बुद्धि",
      "q": "reasoning",
      "topics": [
       "Analogy",
       "Classification (odd one out)",
-      "Series",
+      "Series (number, letter, figure)",
       "Coding-decoding",
       "Blood relations",
       "Direction sense",
       "Order & ranking",
-      "Syllogism",
       "Venn diagrams",
+      "Syllogism",
       "Mathematical operations",
       "Missing number",
       "Paper folding & cutting",
-      "Mirror & water image",
-      "Embedded & counting figures",
-      "Dice & cube",
-      "Statement & conclusion"
-     ]
+      "Mirror & water images",
+      "Embedded figures",
+      "Counting figures",
+      "Dice & cubes"
+     ],
+     "ncert": null
     },
     {
-     "name": "English",
-     "nameHi": "अंग्रेज़ी",
+     "name": "English Language",
+     "nameHi": "अंग्रेज़ी भाषा",
      "q": "english",
      "topics": [
       "Reading comprehension",
       "Cloze test",
-      "Fill in the blanks",
       "Error spotting",
       "Sentence improvement",
-      "Para jumbles",
-      "Active & passive voice",
-      "Direct & indirect speech",
+      "Fill in the blanks",
       "Synonyms & antonyms",
       "One-word substitution",
       "Idioms & phrases",
-      "Spelling correction"
-     ]
+      "Spelling errors",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Para jumbles"
+     ],
+     "ncert": null
     },
     {
      "name": "General Awareness",
-     "nameHi": "सामान्य ज्ञान (GA)",
+     "nameHi": "सामान्य जागरूकता",
      "q": "gk gs",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "History",
       "Geography",
-      "Indian economy",
+      "Indian polity",
+      "Economy",
       "Physics",
       "Chemistry",
       "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Static GK (days, books, awards)",
+      "Sports",
+      "Science & technology",
+      "Current affairs"
      ],
      "ncert": [
       "fees1",
@@ -308,6 +362,32 @@
       "iesc1",
       "jesc1"
      ]
+    },
+    {
+     "name": "Computer Knowledge (Tier-2)",
+     "nameHi": "कंप्यूटर ज्ञान (टियर-2)",
+     "q": "computer knowledge",
+     "topics": [
+      "Computer basics & hardware",
+      "Software & operating systems",
+      "MS Office (Word, Excel, PowerPoint)",
+      "Internet & email",
+      "Networking basics",
+      "Cyber security basics",
+      "Keyboard shortcuts"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Skill / Typing Test (Tier-2)",
+     "nameHi": "कौशल / टाइपिंग टेस्ट (टियर-2)",
+     "q": "typing test",
+     "topics": [
+      "English typing 35 wpm / Hindi 30 wpm (LDC/JSA)",
+      "Data entry 8000 key depressions per hour (DEO)",
+      "Daily typing practice"
+     ],
+     "ncert": null
     }
    ],
    "pyq": [
@@ -334,98 +414,63 @@
    "mocks": [],
    "subjects": [
     {
-     "name": "Quantitative Aptitude",
-     "nameHi": "गणित (Quant)",
+     "name": "Numerical & Mathematical Ability",
+     "nameHi": "संख्यात्मक व गणितीय योग्यता",
      "q": "maths",
      "topics": [
-      "Number system",
-      "HCF & LCM",
-      "Simplification",
+      "Integers & whole numbers",
+      "LCM & HCF",
+      "Decimals & fractions",
+      "Square roots",
       "Percentage",
       "Ratio & proportion",
       "Average",
+      "Interest",
       "Profit & loss, discount",
-      "Simple & compound interest",
-      "Time & work, pipes & cisterns",
-      "Time, speed & distance",
-      "Boats & streams",
-      "Mixture & alligation",
-      "Algebra",
-      "Geometry",
-      "Mensuration",
-      "Trigonometry, heights & distances",
-      "Data interpretation",
-      "Statistics"
+      "Time & distance",
+      "Time & work",
+      "Mensuration (area, perimeter)",
+      "Use of tables & graphs"
      ],
      "ncert": [
       "fegp1",
       "gegp1",
       "gegp2",
       "hegp1",
-      "hegp2",
-      "iemh1",
-      "iemh2",
-      "jemh1"
+      "hegp2"
      ]
     },
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
+     "name": "Reasoning Ability & Problem Solving",
+     "nameHi": "रीज़निंग व समस्या समाधान",
      "q": "reasoning",
      "topics": [
-      "Analogy",
-      "Classification (odd one out)",
-      "Series",
+      "Alpha-numeric series",
       "Coding-decoding",
-      "Blood relations",
-      "Direction sense",
-      "Order & ranking",
-      "Syllogism",
+      "Analogy",
+      "Following directions",
+      "Similarities & differences",
+      "Jumbling",
       "Venn diagrams",
-      "Mathematical operations",
-      "Missing number",
-      "Paper folding & cutting",
-      "Mirror & water image",
-      "Embedded & counting figures",
-      "Dice & cube",
-      "Statement & conclusion"
-     ]
-    },
-    {
-     "name": "English",
-     "nameHi": "अंग्रेज़ी",
-     "q": "english",
-     "topics": [
-      "Reading comprehension",
-      "Cloze test",
-      "Fill in the blanks",
-      "Error spotting",
-      "Sentence improvement",
-      "Para jumbles",
-      "Active & passive voice",
-      "Direct & indirect speech",
-      "Synonyms & antonyms",
-      "One-word substitution",
-      "Idioms & phrases",
-      "Spelling correction"
-     ]
+      "Embedded figures",
+      "Pattern folding & completion",
+      "Analysis & judgement"
+     ],
+     "ncert": null
     },
     {
      "name": "General Awareness",
-     "nameHi": "सामान्य ज्ञान (GA)",
-     "q": "gk gs",
+     "nameHi": "सामान्य जागरूकता",
+     "q": "gk",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "Indian history & culture",
       "Geography",
-      "Indian economy",
-      "Physics",
-      "Chemistry",
-      "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Indian polity & constitution",
+      "Economy",
+      "General science",
+      "Environment",
+      "Sports & static GK",
+      "Current affairs"
      ],
      "ncert": [
       "fees1",
@@ -452,6 +497,32 @@
       "iesc1",
       "jesc1"
      ]
+    },
+    {
+     "name": "English Language & Comprehension",
+     "nameHi": "अंग्रेज़ी भाषा व समझ",
+     "q": "english",
+     "topics": [
+      "Vocabulary",
+      "Grammar",
+      "Sentence structure",
+      "Synonyms & antonyms",
+      "Error spotting",
+      "Fill in the blanks",
+      "Reading comprehension"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "PET / PST (Havaldar only)",
+     "nameHi": "PET / PST (केवल हवलदार)",
+     "q": "ssc mts havaldar physical",
+     "topics": [
+      "Walking: men 1600 m in 15 min",
+      "Walking: women 1 km in 20 min",
+      "Height and chest standards"
+     ],
+     "ncert": null
     }
    ],
    "pyq": [
@@ -478,40 +549,37 @@
    "mocks": [],
    "subjects": [
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
+     "name": "General Intelligence & Reasoning",
+     "nameHi": "सामान्य बुद्धि व रीज़निंग",
      "q": "reasoning",
      "topics": [
       "Analogy",
-      "Classification (odd one out)",
-      "Series",
+      "Similarities & differences",
+      "Spatial visualisation",
+      "Visual memory",
+      "Discrimination & observation",
+      "Arithmetic number series",
       "Coding-decoding",
-      "Blood relations",
-      "Direction sense",
-      "Order & ranking",
-      "Syllogism",
+      "Figural classification",
       "Venn diagrams",
-      "Mathematical operations",
-      "Missing number",
-      "Paper folding & cutting"
-     ]
+      "Direction sense",
+      "Blood relations"
+     ],
+     "ncert": null
     },
     {
-     "name": "General Knowledge",
-     "nameHi": "सामान्य ज्ञान",
-     "q": "gk gs",
+     "name": "General Knowledge & General Awareness",
+     "nameHi": "सामान्य ज्ञान व जागरूकता",
+     "q": "gk",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "Sports",
+      "History",
+      "Culture",
       "Geography",
-      "Indian economy",
-      "Physics",
-      "Chemistry",
-      "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Economy",
+      "Indian constitution & polity",
+      "General science",
+      "Current affairs"
      ],
      "ncert": [
       "fees1",
@@ -540,48 +608,53 @@
      ]
     },
     {
-     "name": "Elementary Maths",
+     "name": "Elementary Mathematics",
      "nameHi": "प्रारंभिक गणित",
      "q": "maths",
      "topics": [
       "Number system",
-      "HCF & LCM",
-      "Simplification",
+      "Whole numbers, decimals & fractions",
       "Percentage",
       "Ratio & proportion",
       "Average",
+      "Interest",
       "Profit & loss, discount",
-      "Simple & compound interest",
-      "Time & work, pipes & cisterns",
-      "Time, speed & distance",
-      "Boats & streams",
-      "Mixture & alligation"
+      "Mensuration",
+      "Time & distance",
+      "Time & work"
      ],
      "ncert": [
       "fegp1",
       "gegp1",
       "gegp2",
       "hegp1",
-      "hegp2",
-      "iemh1",
-      "iemh2",
-      "jemh1"
+      "hegp2"
      ]
     },
     {
      "name": "English / Hindi",
      "nameHi": "अंग्रेज़ी / हिंदी",
-     "q": "english hindi",
+     "q": "english hindi grammar",
      "topics": [
-      "Reading comprehension",
-      "Cloze test",
-      "Fill in the blanks",
+      "Comprehension",
+      "Grammar basics",
+      "Vocabulary",
       "Error spotting",
-      "Sentence improvement",
-      "Para jumbles",
-      "Active & passive voice",
-      "Direct & indirect speech"
-     ]
+      "Fill in the blanks",
+      "Synonyms & antonyms"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Physical tests (PET / PST)",
+     "nameHi": "शारीरिक परीक्षा (PET / PST)",
+     "q": "ssc gd running",
+     "topics": [
+      "Race: men 5 km in 24 min",
+      "Race: women 1.6 km in 8½ min",
+      "Height & chest standards"
+     ],
+     "ncert": null
     }
    ],
    "pyq": [
@@ -616,7 +689,7 @@
    "subjects": [
     {
      "name": "Quantitative Aptitude",
-     "nameHi": "गणित (Quant)",
+     "nameHi": "गणित (क्वांट)",
      "q": "maths",
      "topics": [
       "Number system",
@@ -650,63 +723,65 @@
      ]
     },
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
+     "name": "General Intelligence & Reasoning",
+     "nameHi": "सामान्य बुद्धि व रीज़निंग",
      "q": "reasoning",
      "topics": [
       "Analogy",
       "Classification (odd one out)",
-      "Series",
+      "Series (number, letter, figure)",
       "Coding-decoding",
       "Blood relations",
       "Direction sense",
       "Order & ranking",
-      "Syllogism",
       "Venn diagrams",
+      "Syllogism",
       "Mathematical operations",
       "Missing number",
       "Paper folding & cutting",
-      "Mirror & water image",
-      "Embedded & counting figures",
-      "Dice & cube",
-      "Statement & conclusion"
-     ]
+      "Mirror & water images",
+      "Embedded figures",
+      "Counting figures",
+      "Dice & cubes"
+     ],
+     "ncert": null
     },
     {
-     "name": "English",
-     "nameHi": "अंग्रेज़ी",
+     "name": "English Language & Comprehension",
+     "nameHi": "अंग्रेज़ी भाषा व समझ",
      "q": "english",
      "topics": [
       "Reading comprehension",
       "Cloze test",
-      "Fill in the blanks",
       "Error spotting",
       "Sentence improvement",
-      "Para jumbles",
-      "Active & passive voice",
-      "Direct & indirect speech",
+      "Fill in the blanks",
       "Synonyms & antonyms",
       "One-word substitution",
       "Idioms & phrases",
-      "Spelling correction"
-     ]
+      "Spelling errors",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Para jumbles"
+     ],
+     "ncert": null
     },
     {
-     "name": "General Awareness",
-     "nameHi": "सामान्य ज्ञान (GA)",
+     "name": "General Knowledge & General Awareness",
+     "nameHi": "सामान्य ज्ञान व जागरूकता",
      "q": "gk gs",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "History",
       "Geography",
-      "Indian economy",
+      "Indian polity",
+      "Economy",
       "Physics",
       "Chemistry",
       "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Static GK (days, books, awards)",
+      "Sports",
+      "Science & technology",
+      "Current affairs"
      ],
      "ncert": [
       "fees1",
@@ -733,6 +808,19 @@
       "iesc1",
       "jesc1"
      ]
+    },
+    {
+     "name": "Physical tests (PET / PST)",
+     "nameHi": "शारीरिक परीक्षा (PET / PST)",
+     "q": "ssc cpo physical",
+     "topics": [
+      "100 m race",
+      "1.6 km race (men) / 800 m (women)",
+      "Long jump",
+      "Shot put (men)",
+      "Height & chest standards"
+     ],
+     "ncert": null
     }
    ],
    "mocks": []
@@ -760,44 +848,45 @@
    ],
    "subjects": [
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
+     "name": "General Intelligence & Reasoning",
+     "nameHi": "सामान्य बुद्धि व रीज़निंग",
      "q": "reasoning",
      "topics": [
       "Analogy",
       "Classification (odd one out)",
-      "Series",
+      "Series (number, letter, figure)",
       "Coding-decoding",
       "Blood relations",
       "Direction sense",
       "Order & ranking",
-      "Syllogism",
       "Venn diagrams",
+      "Syllogism",
       "Mathematical operations",
       "Missing number",
       "Paper folding & cutting",
-      "Mirror & water image",
-      "Embedded & counting figures",
-      "Dice & cube",
-      "Statement & conclusion"
-     ]
+      "Mirror & water images",
+      "Embedded figures",
+      "Counting figures",
+      "Dice & cubes"
+     ],
+     "ncert": null
     },
     {
      "name": "General Awareness",
-     "nameHi": "सामान्य ज्ञान (GA)",
+     "nameHi": "सामान्य जागरूकता",
      "q": "gk gs",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "History",
       "Geography",
-      "Indian economy",
+      "Indian polity",
+      "Economy",
       "Physics",
       "Chemistry",
       "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Static GK (days, books, awards)",
+      "Sports",
+      "Science & technology",
+      "Current affairs"
      ],
      "ncert": [
       "fees1",
@@ -908,44 +997,45 @@
    ],
    "subjects": [
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
+     "name": "General Intelligence & Reasoning",
+     "nameHi": "सामान्य बुद्धि व रीज़निंग",
      "q": "reasoning",
      "topics": [
       "Analogy",
       "Classification (odd one out)",
-      "Series",
+      "Series (number, letter, figure)",
       "Coding-decoding",
       "Blood relations",
       "Direction sense",
       "Order & ranking",
-      "Syllogism",
       "Venn diagrams",
+      "Syllogism",
       "Mathematical operations",
       "Missing number",
       "Paper folding & cutting",
-      "Mirror & water image",
-      "Embedded & counting figures",
-      "Dice & cube",
-      "Statement & conclusion"
-     ]
+      "Mirror & water images",
+      "Embedded figures",
+      "Counting figures",
+      "Dice & cubes"
+     ],
+     "ncert": null
     },
     {
      "name": "General Awareness",
-     "nameHi": "सामान्य ज्ञान (GA)",
+     "nameHi": "सामान्य जागरूकता",
      "q": "gk gs",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "History",
       "Geography",
-      "Indian economy",
+      "Indian polity",
+      "Economy",
       "Physics",
       "Chemistry",
       "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Static GK (days, books, awards)",
+      "Sports",
+      "Science & technology",
+      "Current affairs"
      ],
      "ncert": [
       "fees1",
@@ -974,23 +1064,24 @@
      ]
     },
     {
-     "name": "English",
-     "nameHi": "अंग्रेज़ी",
+     "name": "English Language & Comprehension",
+     "nameHi": "अंग्रेज़ी भाषा व समझ",
      "q": "english",
      "topics": [
       "Reading comprehension",
       "Cloze test",
-      "Fill in the blanks",
       "Error spotting",
       "Sentence improvement",
-      "Para jumbles",
-      "Active & passive voice",
-      "Direct & indirect speech",
+      "Fill in the blanks",
       "Synonyms & antonyms",
       "One-word substitution",
       "Idioms & phrases",
-      "Spelling correction"
-     ]
+      "Spelling errors",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Para jumbles"
+     ],
+     "ncert": null
     },
     {
      "name": "Shorthand skill test",
@@ -1033,37 +1124,42 @@
    "subjects": [
     {
      "name": "Reasoning Ability",
-     "nameHi": "रीज़निंग",
+     "nameHi": "रीज़निंग योग्यता",
      "q": "reasoning",
      "topics": [
       "Puzzles",
-      "Seating arrangement",
+      "Seating arrangement (linear, circular)",
       "Syllogism",
-      "Inequality",
+      "Inequalities",
+      "Coding-decoding",
       "Blood relations",
       "Direction sense",
-      "Coding-decoding",
       "Order & ranking",
       "Input-output",
       "Data sufficiency",
       "Alphanumeric series"
-     ]
+     ],
+     "ncert": null
     },
     {
-     "name": "Quantitative Aptitude",
-     "nameHi": "गणित (Quant)",
-     "q": "maths",
+     "name": "Quantitative Aptitude & Data Interpretation",
+     "nameHi": "गणित व डेटा इंटरप्रिटेशन",
+     "q": "quant",
      "topics": [
       "Simplification & approximation",
       "Number series",
       "Quadratic equations",
       "Data interpretation",
-      "Percentage, ratio, average",
-      "Profit & loss, interest",
-      "Time & work, speed & distance",
+      "Percentage",
+      "Ratio & proportion",
+      "Average & ages",
+      "Profit & loss",
+      "Simple & compound interest",
+      "Time & work",
+      "Time, speed & distance",
       "Mixture & alligation",
       "Probability, permutation & combination",
-      "Data sufficiency"
+      "Mensuration"
      ],
      "ncert": [
       "fegp1",
@@ -1078,36 +1174,29 @@
     },
     {
      "name": "English Language",
-     "nameHi": "अंग्रेज़ी",
+     "nameHi": "अंग्रेज़ी भाषा",
      "q": "english",
      "topics": [
       "Reading comprehension",
       "Cloze test",
       "Error detection",
+      "Sentence improvement",
       "Para jumbles",
       "Fillers",
-      "Sentence rearrangement",
-      "Word usage"
-     ]
+      "Word usage & vocabulary"
+     ],
+     "ncert": null
     },
     {
-     "name": "General / Banking Awareness",
-     "nameHi": "बैंकिंग जागरूकता",
+     "name": "General / Economy / Banking Awareness (Mains)",
+     "nameHi": "सामान्य / अर्थव्यवस्था / बैंकिंग जागरूकता (मेन्स)",
      "q": "banking awareness",
      "topics": [
-      "Banking awareness",
-      "RBI & monetary policy",
+      "Banking awareness (RBI, monetary policy, banking terms)",
       "Financial awareness",
+      "Current affairs (last 6 months)",
       "Government schemes",
-      "Current affairs",
       "Static GK"
-     ],
-     "books": [
-      {
-       "title": "RBI — official notifications and reports",
-       "url": "https://www.rbi.org.in",
-       "titleHi": "RBI — आधिकारिक सूचनाएँ"
-      }
      ],
      "ncert": [
       "jess2",
@@ -1117,15 +1206,30 @@
      ]
     },
     {
-     "name": "Computer Aptitude",
-     "nameHi": "कंप्यूटर",
+     "name": "Computer Aptitude (Mains)",
+     "nameHi": "कंप्यूटर अभिक्षमता (मेन्स)",
      "q": "computer awareness",
      "topics": [
-      "Computer basics",
-      "MS Office",
-      "Internet & networking",
-      "Computer security"
-     ]
+      "Computer basics & hardware",
+      "Software & operating systems",
+      "MS Office (Word, Excel, PowerPoint)",
+      "Internet & email",
+      "Networking basics",
+      "Cyber security basics",
+      "Keyboard shortcuts"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Descriptive writing (PO Mains)",
+     "nameHi": "वर्णनात्मक लेखन (PO मेन्स)",
+     "q": "essay letter writing bank",
+     "topics": [
+      "Essay writing",
+      "Formal letter writing",
+      "Precis"
+     ],
+     "ncert": null
     }
    ]
   },
@@ -1151,38 +1255,43 @@
    ],
    "subjects": [
     {
-     "name": "Reasoning Ability",
+     "name": "Reasoning",
      "nameHi": "रीज़निंग",
      "q": "reasoning",
      "topics": [
       "Puzzles",
-      "Seating arrangement",
+      "Seating arrangement (linear, circular)",
       "Syllogism",
-      "Inequality",
+      "Inequalities",
+      "Coding-decoding",
       "Blood relations",
       "Direction sense",
-      "Coding-decoding",
       "Order & ranking",
       "Input-output",
       "Data sufficiency",
       "Alphanumeric series"
-     ]
+     ],
+     "ncert": null
     },
     {
      "name": "Quantitative Aptitude",
-     "nameHi": "गणित (Quant)",
-     "q": "maths",
+     "nameHi": "गणित (क्वांट)",
+     "q": "quant",
      "topics": [
       "Simplification & approximation",
       "Number series",
       "Quadratic equations",
       "Data interpretation",
-      "Percentage, ratio, average",
-      "Profit & loss, interest",
-      "Time & work, speed & distance",
+      "Percentage",
+      "Ratio & proportion",
+      "Average & ages",
+      "Profit & loss",
+      "Simple & compound interest",
+      "Time & work",
+      "Time, speed & distance",
       "Mixture & alligation",
       "Probability, permutation & combination",
-      "Data sufficiency"
+      "Mensuration"
      ],
      "ncert": [
       "fegp1",
@@ -1197,36 +1306,28 @@
     },
     {
      "name": "English Language",
-     "nameHi": "अंग्रेज़ी",
+     "nameHi": "अंग्रेज़ी भाषा",
      "q": "english",
      "topics": [
       "Reading comprehension",
       "Cloze test",
       "Error detection",
+      "Sentence improvement",
       "Para jumbles",
       "Fillers",
-      "Sentence rearrangement",
-      "Word usage"
-     ]
+      "Word usage & vocabulary"
+     ],
+     "ncert": null
     },
     {
-     "name": "General / Banking Awareness",
-     "nameHi": "बैंकिंग जागरूकता",
-     "q": "banking awareness",
+     "name": "General Awareness",
+     "nameHi": "सामान्य जागरूकता",
+     "q": "general awareness",
      "topics": [
-      "Banking awareness",
-      "RBI & monetary policy",
-      "Financial awareness",
+      "RBI: functions & monetary policy",
+      "Banking & financial terms",
       "Government schemes",
-      "Current affairs",
-      "Static GK"
-     ],
-     "books": [
-      {
-       "title": "RBI — official notifications and reports",
-       "url": "https://www.rbi.org.in",
-       "titleHi": "RBI — आधिकारिक सूचनाएँ"
-      }
+      "Current affairs"
      ],
      "ncert": [
       "jess2",
@@ -1236,15 +1337,66 @@
      ]
     },
     {
-     "name": "Computer Aptitude",
-     "nameHi": "कंप्यूटर",
+     "name": "Economic & Social Issues",
+     "nameHi": "आर्थिक व सामाजिक मुद्दे",
+     "q": "economic and social issues",
+     "topics": [
+      "Growth & development",
+      "Indian economy",
+      "Globalisation",
+      "Social structure in India",
+      "Poverty, unemployment & inclusion",
+      "Government policies & reports"
+     ],
+     "ncert": [
+      "jess2",
+      "keec1",
+      "leec1",
+      "leec2"
+     ]
+    },
+    {
+     "name": "Finance & Management (RBI Grade B)",
+     "nameHi": "वित्त व प्रबंधन (RBI ग्रेड B)",
+     "q": "finance and management",
+     "topics": [
+      "Financial system & markets",
+      "Risk management",
+      "Basics of derivatives",
+      "Inflation",
+      "Management: leadership, motivation",
+      "Ethics & corporate governance"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Agriculture & Rural Development (NABARD)",
+     "nameHi": "कृषि व ग्रामीण विकास (NABARD)",
+     "q": "agriculture and rural development",
+     "topics": [
+      "Agronomy & soil science",
+      "Water resources",
+      "Horticulture",
+      "Animal husbandry & fisheries",
+      "Agricultural extension",
+      "Rural development schemes"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Computer Knowledge (RBI Assistant)",
+     "nameHi": "कंप्यूटर ज्ञान (RBI असिस्टेंट)",
      "q": "computer awareness",
      "topics": [
-      "Computer basics",
-      "MS Office",
-      "Internet & networking",
-      "Computer security"
-     ]
+      "Computer basics & hardware",
+      "Software & operating systems",
+      "MS Office (Word, Excel, PowerPoint)",
+      "Internet & email",
+      "Networking basics",
+      "Cyber security basics",
+      "Keyboard shortcuts"
+     ],
+     "ncert": null
     }
    ],
    "mocks": []
@@ -1268,37 +1420,42 @@
    "subjects": [
     {
      "name": "Reasoning Ability",
-     "nameHi": "रीज़निंग",
+     "nameHi": "रीज़निंग योग्यता",
      "q": "reasoning",
      "topics": [
       "Puzzles",
-      "Seating arrangement",
+      "Seating arrangement (linear, circular)",
       "Syllogism",
-      "Inequality",
+      "Inequalities",
+      "Coding-decoding",
       "Blood relations",
       "Direction sense",
-      "Coding-decoding",
       "Order & ranking",
       "Input-output",
       "Data sufficiency",
       "Alphanumeric series"
-     ]
+     ],
+     "ncert": null
     },
     {
-     "name": "Quantitative Aptitude",
-     "nameHi": "गणित (Quant)",
-     "q": "maths",
+     "name": "Quantitative Aptitude & Data Interpretation",
+     "nameHi": "गणित व डेटा इंटरप्रिटेशन",
+     "q": "quant",
      "topics": [
       "Simplification & approximation",
       "Number series",
       "Quadratic equations",
       "Data interpretation",
-      "Percentage, ratio, average",
-      "Profit & loss, interest",
-      "Time & work, speed & distance",
+      "Percentage",
+      "Ratio & proportion",
+      "Average & ages",
+      "Profit & loss",
+      "Simple & compound interest",
+      "Time & work",
+      "Time, speed & distance",
       "Mixture & alligation",
       "Probability, permutation & combination",
-      "Data sufficiency"
+      "Mensuration"
      ],
      "ncert": [
       "fegp1",
@@ -1312,55 +1469,45 @@
      ]
     },
     {
-     "name": "English Language",
-     "nameHi": "अंग्रेज़ी",
+     "name": "English Language (with descriptive)",
+     "nameHi": "अंग्रेज़ी भाषा (वर्णनात्मक सहित)",
      "q": "english",
      "topics": [
       "Reading comprehension",
       "Cloze test",
       "Error detection",
+      "Sentence improvement",
       "Para jumbles",
       "Fillers",
-      "Sentence rearrangement",
-      "Word usage"
-     ]
+      "Word usage & vocabulary",
+      "Letter & essay writing (Mains)"
+     ],
+     "ncert": null
     },
     {
-     "name": "General / Banking Awareness",
-     "nameHi": "बैंकिंग जागरूकता",
-     "q": "banking awareness",
+     "name": "General Knowledge & Current Affairs",
+     "nameHi": "सामान्य ज्ञान व करेंट अफेयर्स",
+     "q": "gk current affairs",
      "topics": [
-      "Banking awareness",
-      "RBI & monetary policy",
-      "Financial awareness",
-      "Government schemes",
       "Current affairs",
-      "Static GK"
+      "Static GK",
+      "Government schemes"
      ],
-     "books": [
-      {
-       "title": "RBI — official notifications and reports",
-       "url": "https://www.rbi.org.in",
-       "titleHi": "RBI — आधिकारिक सूचनाएँ"
-      }
-     ],
-     "ncert": [
-      "jess2",
-      "keec1",
-      "leec1",
-      "leec2"
-     ]
+     "ncert": null
     },
     {
-     "name": "Computer Aptitude",
-     "nameHi": "कंप्यूटर",
-     "q": "computer awareness",
+     "name": "Insurance & Financial Market Awareness",
+     "nameHi": "बीमा व वित्तीय बाज़ार जागरूकता",
+     "q": "insurance awareness",
      "topics": [
-      "Computer basics",
-      "MS Office",
-      "Internet & networking",
-      "Computer security"
-     ]
+      "Insurance basics & principles",
+      "Life & general insurance products",
+      "IRDAI and regulation",
+      "LIC history & facts",
+      "Financial markets basics",
+      "Insurance terms"
+     ],
+     "ncert": null
     }
    ],
    "mocks": []
@@ -1393,21 +1540,22 @@
      "q": "maths",
      "topics": [
       "Number system",
-      "HCF & LCM",
-      "Simplification",
-      "Percentage",
+      "Decimals & fractions",
+      "LCM & HCF",
       "Ratio & proportion",
-      "Average",
-      "Profit & loss, discount",
-      "Simple & compound interest",
-      "Time & work, pipes & cisterns",
-      "Time, speed & distance",
-      "Boats & streams",
-      "Mixture & alligation",
-      "Algebra",
-      "Geometry",
+      "Percentage",
       "Mensuration",
-      "Trigonometry, heights & distances"
+      "Time & work",
+      "Time & distance",
+      "Simple & compound interest",
+      "Profit & loss",
+      "Elementary algebra",
+      "Geometry & trigonometry",
+      "Elementary statistics",
+      "Square root",
+      "Age calculations",
+      "Calendar & clock",
+      "Pipes & cisterns"
      ],
      "ncert": [
       "fegp1",
@@ -1422,60 +1570,50 @@
     },
     {
      "name": "General Intelligence & Reasoning",
-     "nameHi": "रीज़निंग",
+     "nameHi": "सामान्य बुद्धि व रीज़निंग",
      "q": "reasoning",
      "topics": [
-      "Analogy",
-      "Classification (odd one out)",
-      "Series",
+      "Analogies",
+      "Alphabetical & number series",
       "Coding-decoding",
-      "Blood relations",
-      "Direction sense",
-      "Order & ranking",
-      "Syllogism",
-      "Venn diagrams",
       "Mathematical operations",
-      "Missing number",
-      "Paper folding & cutting",
-      "Mirror & water image",
-      "Embedded & counting figures",
-      "Dice & cube",
-      "Statement & conclusion"
-     ]
-    },
-    {
-     "name": "General Science",
-     "nameHi": "सामान्य विज्ञान",
-     "q": "general science",
-     "topics": [
-      "Physics (Class 10 level)",
-      "Chemistry (Class 10 level)",
-      "Biology (Class 10 level)"
+      "Relationships",
+      "Syllogism",
+      "Jumbling",
+      "Venn diagrams",
+      "Data interpretation & sufficiency",
+      "Conclusions & decision making",
+      "Similarities & differences",
+      "Analytical reasoning",
+      "Classification",
+      "Directions",
+      "Statements & assumptions"
      ],
-     "ncert": [
-      "fecu1",
-      "gecu1",
-      "hecu1",
-      "iesc1",
-      "jesc1"
-     ]
+     "ncert": null
     },
     {
      "name": "General Awareness",
-     "nameHi": "सामान्य ज्ञान",
-     "q": "gk gs",
+     "nameHi": "सामान्य जागरूकता",
+     "q": "gk",
      "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
-      "Geography",
+      "Current events",
+      "Games & sports",
+      "Art & culture of India",
+      "Indian literature",
+      "Monuments & places of India",
+      "History & freedom struggle",
+      "Physical, social & economic geography",
+      "Indian polity & governance",
+      "Space & nuclear programmes of India",
+      "UN & world organisations",
+      "Environmental issues",
+      "Computer basics",
+      "Abbreviations",
+      "Transport systems in India",
       "Indian economy",
-      "Physics",
-      "Chemistry",
-      "Biology",
-      "Static GK (books, awards, days…)",
-      "Current affairs",
-      "Computer basics"
+      "Famous personalities",
+      "Flagship government programmes",
+      "Flora & fauna of India"
      ],
      "ncert": [
       "fees1",
@@ -1502,6 +1640,23 @@
       "iesc1",
       "jesc1"
      ]
+    },
+    {
+     "name": "General Science (Group D, ALP)",
+     "nameHi": "सामान्य विज्ञान (ग्रुप D, ALP)",
+     "q": "general science",
+     "topics": [
+      "Physics (Class 10 level)",
+      "Chemistry (Class 10 level)",
+      "Life sciences (Class 10 level)"
+     ],
+     "ncert": [
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
     }
    ]
   },
@@ -1521,15 +1676,16 @@
    "mocks": [],
    "subjects": [
     {
-     "name": "History & Art and Culture",
-     "nameHi": "इतिहास व कला-संस्कृति",
+     "name": "Indian History & Art and Culture",
+     "nameHi": "भारतीय इतिहास व कला-संस्कृति",
      "q": "history",
      "topics": [
       "Ancient India",
       "Medieval India",
       "Modern India & freedom struggle",
       "Art & culture",
-      "World history"
+      "Post-independence India",
+      "World history (Mains GS-1)"
      ],
      "ncert": [
       "fees1",
@@ -1551,7 +1707,7 @@
       "Physical geography",
       "Indian geography",
       "World geography",
-      "Maps"
+      "Economic & human geography"
      ],
      "ncert": [
       "jess1",
@@ -1562,36 +1718,36 @@
      ]
     },
     {
-     "name": "Polity & Governance",
-     "nameHi": "राजव्यवस्था",
+     "name": "Indian Polity & Governance",
+     "nameHi": "भारतीय राजव्यवस्था व शासन",
      "q": "polity",
      "topics": [
       "Constitution",
-      "Parliament & state legislature",
+      "Parliament & state legislatures",
       "Executive & judiciary",
       "Federalism & local government",
-      "Rights & duties",
-      "Constitutional bodies"
+      "Constitutional & statutory bodies",
+      "Governance, rights issues, social justice"
      ],
      "ncert": [
       "jess4",
-      "keps2",
       "keps1",
-      "leps2",
-      "leps1"
+      "keps2",
+      "leps1",
+      "leps2"
      ]
     },
     {
-     "name": "Economy",
-     "nameHi": "अर्थव्यवस्था",
+     "name": "Indian Economy",
+     "nameHi": "भारतीय अर्थव्यवस्था",
      "q": "economy",
      "topics": [
-      "Basics of economy",
-      "Money & banking",
-      "Budget & taxation",
-      "Inflation",
-      "External sector",
-      "Government schemes"
+      "Growth & development",
+      "Budget & fiscal policy",
+      "Money, banking & inflation",
+      "Agriculture",
+      "Industry & infrastructure",
+      "External sector"
      ],
      "ncert": [
       "jess2",
@@ -1602,13 +1758,13 @@
     },
     {
      "name": "Environment & Ecology",
-     "nameHi": "पर्यावरण",
+     "nameHi": "पर्यावरण व पारिस्थितिकी",
      "q": "environment ecology",
      "topics": [
-      "Ecology basics",
-      "Biodiversity",
+      "Ecosystems",
+      "Biodiversity & conservation",
       "Climate change",
-      "Environmental laws & bodies"
+      "Environmental laws & conventions"
      ],
      "ncert": [
       "lebo1",
@@ -1617,13 +1773,13 @@
     },
     {
      "name": "Science & Technology",
-     "nameHi": "विज्ञान व तकनीक",
+     "nameHi": "विज्ञान व प्रौद्योगिकी",
      "q": "science and technology",
      "topics": [
-      "Basic science",
-      "Space & defence",
-      "Biotechnology",
-      "IT & emerging tech"
+      "Space",
+      "Defence technology",
+      "Biotechnology & health",
+      "IT, AI & emerging tech"
      ],
      "ncert": [
       "fecu1",
@@ -1634,26 +1790,74 @@
      ]
     },
     {
-     "name": "CSAT",
-     "nameHi": "CSAT",
+     "name": "International Relations & Internal Security (GS-2, GS-3)",
+     "nameHi": "अंतरराष्ट्रीय संबंध व आंतरिक सुरक्षा",
+     "q": "international relations",
+     "topics": [
+      "India & neighbours",
+      "Bilateral & global groupings",
+      "International institutions",
+      "Internal security challenges",
+      "Disaster management"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Ethics, Integrity & Aptitude (GS-4)",
+     "nameHi": "नीतिशास्त्र, सत्यनिष्ठा व अभिरुचि (GS-4)",
+     "q": "ethics gs4",
+     "topics": [
+      "Ethics & human interface",
+      "Attitude",
+      "Emotional intelligence",
+      "Thinkers & philosophers",
+      "Public service values",
+      "Probity in governance",
+      "Case studies"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "CSAT (Prelims Paper-II)",
+     "nameHi": "CSAT (प्रारंभिक पेपर-II)",
      "q": "csat",
      "topics": [
-      "Reading comprehension",
-      "Logical reasoning",
-      "Basic numeracy",
+      "Comprehension",
+      "Logical reasoning & analytical ability",
+      "Decision making & problem solving",
+      "Basic numeracy (Class 10 level)",
       "Data interpretation"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2"
      ]
+    },
+    {
+     "name": "Essay & Optional subject (Mains)",
+     "nameHi": "निबंध व वैकल्पिक विषय (मेन्स)",
+     "q": "upsc essay",
+     "topics": [
+      "Essay writing practice",
+      "Choose an optional subject",
+      "Answer-writing practice"
+     ],
+     "ncert": null
     },
     {
      "name": "Current Affairs",
      "nameHi": "करेंट अफेयर्स",
      "q": "current affairs",
      "topics": [
-      "National",
-      "International",
-      "Economy",
-      "Science & environment"
-     ]
+      "Daily newspaper",
+      "Monthly compilation",
+      "Government schemes",
+      "Reports & indices"
+     ],
+     "ncert": null
     }
    ],
    "pyq": [
@@ -1765,15 +1969,14 @@
    "mocks": [],
    "subjects": [
     {
-     "name": "History & Art and Culture",
-     "nameHi": "इतिहास व कला-संस्कृति",
+     "name": "History (with your state)",
+     "nameHi": "इतिहास (राज्य सहित)",
      "q": "history",
      "topics": [
       "Ancient India",
       "Medieval India",
       "Modern India & freedom struggle",
-      "Art & culture",
-      "World history"
+      "History & culture of your state"
      ],
      "ncert": [
       "fees1",
@@ -1788,14 +1991,13 @@
      ]
     },
     {
-     "name": "Geography",
-     "nameHi": "भूगोल",
+     "name": "Geography (with your state)",
+     "nameHi": "भूगोल (राज्य सहित)",
      "q": "geography",
      "topics": [
-      "Physical geography",
-      "Indian geography",
-      "World geography",
-      "Maps"
+      "India's physical geography",
+      "Indian economic geography",
+      "Geography of your state"
      ],
      "ncert": [
       "jess1",
@@ -1806,35 +2008,31 @@
      ]
     },
     {
-     "name": "Polity & Governance",
-     "nameHi": "राजव्यवस्था",
+     "name": "Indian Polity & Panchayati Raj",
+     "nameHi": "भारतीय राजव्यवस्था व पंचायती राज",
      "q": "polity",
      "topics": [
       "Constitution",
-      "Parliament & state legislature",
-      "Executive & judiciary",
-      "Federalism & local government",
-      "Rights & duties",
-      "Constitutional bodies"
+      "Union & state government",
+      "Panchayati Raj & local bodies",
+      "Your state's administration"
      ],
      "ncert": [
       "jess4",
-      "keps2",
       "keps1",
-      "leps2",
-      "leps1"
+      "keps2",
+      "leps1",
+      "leps2"
      ]
     },
     {
-     "name": "Economy",
-     "nameHi": "अर्थव्यवस्था",
+     "name": "Economy (India & your state)",
+     "nameHi": "अर्थव्यवस्था (भारत व राज्य)",
      "q": "economy",
      "topics": [
-      "Basics of economy",
-      "Money & banking",
-      "Budget & taxation",
-      "Inflation",
-      "External sector",
+      "Indian economy basics",
+      "Planning & development",
+      "Your state's economy, agriculture & industry",
       "Government schemes"
      ],
      "ncert": [
@@ -1845,29 +2043,13 @@
      ]
     },
     {
-     "name": "Environment & Ecology",
-     "nameHi": "पर्यावरण",
-     "q": "environment ecology",
+     "name": "General Science & Environment",
+     "nameHi": "सामान्य विज्ञान व पर्यावरण",
+     "q": "general science",
      "topics": [
-      "Ecology basics",
-      "Biodiversity",
-      "Climate change",
-      "Environmental laws & bodies"
-     ],
-     "ncert": [
-      "lebo1",
-      "kegy2"
-     ]
-    },
-    {
-     "name": "Science & Technology",
-     "nameHi": "विज्ञान व तकनीक",
-     "q": "science and technology",
-     "topics": [
-      "Basic science",
-      "Space & defence",
-      "Biotechnology",
-      "IT & emerging tech"
+      "Physics, chemistry, biology basics",
+      "Environment & ecology",
+      "Science & technology"
      ],
      "ncert": [
       "fecu1",
@@ -1882,11 +2064,41 @@
      "nameHi": "राज्य का सामान्य ज्ञान",
      "q": "state gk",
      "topics": [
-      "State history",
-      "State geography",
-      "State economy & schemes",
-      "State culture"
+      "Districts, rivers, minerals",
+      "Art, culture & festivals",
+      "Famous personalities",
+      "State schemes"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Aptitude / CSAT",
+     "nameHi": "अभिक्षमता / CSAT",
+     "q": "csat",
+     "topics": [
+      "Comprehension",
+      "Reasoning",
+      "Basic numeracy",
+      "Data interpretation"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2"
      ]
+    },
+    {
+     "name": "Current Affairs",
+     "nameHi": "करेंट अफेयर्स",
+     "q": "current affairs",
+     "topics": [
+      "National",
+      "Your state",
+      "International"
+     ],
+     "ncert": null
     }
    ],
    "pyq": [
@@ -1898,18 +2110,16 @@
    ]
   },
   {
-   "name": "Defence",
+   "name": "NDA",
    "match": [
-    "Defence",
     "NDA",
-    "CDS",
-    "AFCAT",
-    "Agniveer",
+    "Defence",
     "Army",
     "Navy",
-    "Air Force"
+    "Air Force",
+    "NDA / NA"
    ],
-   "query": "NDA CDS",
+   "query": "NDA exam",
    "official": [
     {
      "title": "UPSC — NDA & CDS notifications",
@@ -1930,16 +2140,17 @@
    "mocks": [],
    "subjects": [
     {
-     "name": "Mathematics",
-     "nameHi": "गणित",
-     "q": "maths",
+     "name": "Mathematics (Paper-I)",
+     "nameHi": "गणित (पेपर-I)",
+     "q": "nda maths",
      "topics": [
       "Algebra",
       "Matrices & determinants",
       "Trigonometry",
-      "Analytical geometry",
-      "Calculus",
-      "Vectors",
+      "2D & 3D analytical geometry",
+      "Differential calculus",
+      "Integral calculus & differential equations",
+      "Vector algebra",
       "Statistics & probability"
      ],
      "ncert": [
@@ -1949,19 +2160,21 @@
      ]
     },
     {
-     "name": "English",
-     "nameHi": "अंग्रेज़ी",
-     "q": "english",
+     "name": "English (GAT)",
+     "nameHi": "अंग्रेज़ी (GAT)",
+     "q": "nda english",
      "topics": [
       "Grammar & usage",
       "Vocabulary",
-      "Comprehension"
-     ]
+      "Comprehension",
+      "Cohesion in passages"
+     ],
+     "ncert": null
     },
     {
-     "name": "General Ability",
-     "nameHi": "सामान्य योग्यता",
-     "q": "general ability",
+     "name": "General Knowledge (GAT)",
+     "nameHi": "सामान्य ज्ञान (GAT)",
+     "q": "nda gat",
      "topics": [
       "Physics",
       "Chemistry",
@@ -1979,12 +2192,21 @@
       "fees1",
       "gees1",
       "gees2",
-      "hees1",
-      "jess3",
-      "jess1",
-      "kegy1",
-      "kegy2"
+      "hees1"
      ]
+    },
+    {
+     "name": "SSB interview",
+     "nameHi": "SSB इंटरव्यू",
+     "q": "ssb interview",
+     "topics": [
+      "Officer intelligence rating test",
+      "Picture perception & discussion test",
+      "Psychology tests",
+      "Group tasks",
+      "Personal interview"
+     ],
+     "ncert": null
     }
    ],
    "pyq": [
@@ -1994,6 +2216,365 @@
      "titleHi": "UPSC प्रश्न पत्र — NDA, CDS, CAPF आदि (आधिकारिक)"
     }
    ]
+  },
+  {
+   "name": "CDS",
+   "match": [
+    "CDS"
+   ],
+   "query": "CDS exam",
+   "official": [
+    {
+     "title": "UPSC — NDA & CDS notifications",
+     "url": "https://upsc.gov.in",
+     "titleHi": "UPSC — NDA व CDS अधिसूचना"
+    },
+    {
+     "title": "Join Indian Army",
+     "url": "https://joinindianarmy.nic.in",
+     "titleHi": "Join Indian Army"
+    },
+    {
+     "title": "Join Indian Navy",
+     "url": "https://www.joinindiannavy.gov.in",
+     "titleHi": "Join Indian Navy"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "cds english",
+     "topics": [
+      "Comprehension",
+      "Error spotting",
+      "Sentence arrangement",
+      "Synonyms & antonyms",
+      "Fill in the blanks"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "General Knowledge",
+     "nameHi": "सामान्य ज्ञान",
+     "q": "cds gk",
+     "topics": [
+      "History",
+      "Geography",
+      "Polity",
+      "Economy",
+      "General science",
+      "Current affairs",
+      "Defence-related GK"
+     ],
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    },
+    {
+     "name": "Elementary Mathematics (IMA, INA, AFA)",
+     "nameHi": "प्रारंभिक गणित (IMA, INA, AFA)",
+     "q": "cds maths",
+     "topics": [
+      "Arithmetic",
+      "Algebra",
+      "Trigonometry",
+      "Geometry",
+      "Mensuration",
+      "Statistics"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
+     ]
+    },
+    {
+     "name": "SSB interview",
+     "nameHi": "SSB इंटरव्यू",
+     "q": "ssb interview",
+     "topics": [
+      "Screening (OIR, PP&DT)",
+      "Psychology tests",
+      "Group tasks",
+      "Personal interview"
+     ],
+     "ncert": null
+    }
+   ],
+   "pyq": [
+    {
+     "title": "UPSC papers — NDA, CDS, CAPF and more (official)",
+     "url": "https://www.upsc.gov.in/exam-documents/question-papers/",
+     "titleHi": "UPSC प्रश्न पत्र — NDA, CDS, CAPF आदि (आधिकारिक)"
+    }
+   ]
+  },
+  {
+   "name": "AFCAT",
+   "match": [
+    "AFCAT"
+   ],
+   "query": "AFCAT exam",
+   "official": [
+    {
+     "title": "Indian Air Force — careers & AFCAT notices",
+     "url": "https://indianairforce.nic.in",
+     "titleHi": "भारतीय वायु सेना — करियर व AFCAT सूचनाएँ"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य जागरूकता",
+     "q": "afcat general awareness",
+     "topics": [
+      "History",
+      "Geography",
+      "Polity",
+      "Sports",
+      "Art & culture",
+      "Science",
+      "Defence",
+      "Current affairs"
+     ],
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    },
+    {
+     "name": "Verbal Ability in English",
+     "nameHi": "अंग्रेज़ी वर्बल एबिलिटी",
+     "q": "afcat english",
+     "topics": [
+      "Comprehension",
+      "Error detection",
+      "Sentence completion",
+      "Synonyms & antonyms",
+      "Vocabulary",
+      "Idioms & phrases"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Numerical Ability",
+     "nameHi": "संख्यात्मक योग्यता",
+     "q": "afcat maths",
+     "topics": [
+      "Decimal fractions",
+      "Time & work",
+      "Average",
+      "Profit & loss",
+      "Percentage",
+      "Ratio & proportion",
+      "Simple & compound interest",
+      "Time & distance"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2"
+     ]
+    },
+    {
+     "name": "Reasoning & Military Aptitude",
+     "nameHi": "रीज़निंग व सैन्य अभिक्षमता",
+     "q": "afcat reasoning",
+     "topics": [
+      "Verbal reasoning",
+      "Spatial ability",
+      "Figure series & analogy",
+      "Hidden figures"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "EKT (technical branch)",
+     "nameHi": "EKT (तकनीकी शाखा)",
+     "q": "afcat ekt",
+     "topics": [
+      "Mechanical / Electrical / Computer engineering basics"
+     ],
+     "ncert": null
+    }
+   ],
+   "pyq": []
+  },
+  {
+   "name": "Agniveer (Army)",
+   "match": [
+    "Agniveer",
+    "Agniveer (Army)",
+    "Agnipath"
+   ],
+   "query": "Agniveer army GD exam",
+   "official": [
+    {
+     "title": "Join Indian Army",
+     "url": "https://joinindianarmy.nic.in",
+     "titleHi": "Join Indian Army"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "General Knowledge",
+     "nameHi": "सामान्य ज्ञान",
+     "q": "agniveer gk",
+     "topics": [
+      "History",
+      "Geography",
+      "Polity",
+      "Sports",
+      "Defence GK",
+      "Current affairs"
+     ],
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    },
+    {
+     "name": "General Science",
+     "nameHi": "सामान्य विज्ञान",
+     "q": "agniveer science",
+     "topics": [
+      "Physics basics",
+      "Chemistry basics",
+      "Biology basics"
+     ],
+     "ncert": [
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    },
+    {
+     "name": "Mathematics",
+     "nameHi": "गणित",
+     "q": "agniveer maths",
+     "topics": [
+      "Number system",
+      "Percentage",
+      "Ratio",
+      "Average",
+      "Profit & loss",
+      "Simple & compound interest",
+      "Time & work",
+      "Mensuration",
+      "Algebra & geometry basics"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2"
+     ]
+    },
+    {
+     "name": "Logical Reasoning",
+     "nameHi": "तार्किक रीज़निंग",
+     "q": "agniveer reasoning",
+     "topics": [
+      "Series",
+      "Coding-decoding",
+      "Analogy",
+      "Classification",
+      "Direction sense"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Physical fitness test",
+     "nameHi": "शारीरिक फिटनेस टेस्ट",
+     "q": "agniveer running",
+     "topics": [
+      "1.6 km run",
+      "Pull-ups (beam)",
+      "9-feet ditch",
+      "Zig-zag balance"
+     ],
+     "ncert": null
+    }
+   ],
+   "pyq": []
   },
   {
    "name": "Police",
@@ -2025,40 +2606,17 @@
    ],
    "subjects": [
     {
-     "name": "Reasoning",
-     "nameHi": "रीज़निंग",
-     "q": "reasoning",
+     "name": "General Knowledge & Current Affairs",
+     "nameHi": "सामान्य ज्ञान व करेंट अफेयर्स",
+     "q": "police gk",
      "topics": [
-      "Analogy",
-      "Classification (odd one out)",
-      "Series",
-      "Coding-decoding",
-      "Blood relations",
-      "Direction sense",
-      "Order & ranking",
-      "Syllogism",
-      "Venn diagrams",
-      "Mathematical operations",
-      "Missing number",
-      "Paper folding & cutting"
-     ]
-    },
-    {
-     "name": "General Knowledge",
-     "nameHi": "सामान्य ज्ञान",
-     "q": "gk gs",
-     "topics": [
-      "Ancient & medieval history",
-      "Modern history",
-      "Indian polity",
+      "History",
       "Geography",
-      "Indian economy",
-      "Physics",
-      "Chemistry",
-      "Biology",
-      "Static GK (books, awards, days…)",
+      "Polity",
+      "Economy",
+      "Your state's GK",
       "Current affairs",
-      "Computer basics"
+      "Indian constitution basics"
      ],
      "ncert": [
       "fees1",
@@ -2087,48 +2645,65 @@
      ]
     },
     {
-     "name": "Elementary Maths",
-     "nameHi": "प्रारंभिक गणित",
+     "name": "Hindi / General Hindi",
+     "nameHi": "सामान्य हिंदी",
+     "q": "samanya hindi",
+     "topics": [
+      "Sandhi & samas",
+      "Paryayvachi & vilom",
+      "Muhavare & lokoktiyan",
+      "Vakya shuddhi",
+      "Ras, chhand, alankar"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Numerical & Mental Ability",
+     "nameHi": "संख्यात्मक व मानसिक योग्यता",
      "q": "maths",
      "topics": [
       "Number system",
-      "HCF & LCM",
-      "Simplification",
       "Percentage",
-      "Ratio & proportion",
+      "Ratio",
       "Average",
-      "Profit & loss, discount",
-      "Simple & compound interest",
-      "Time & work, pipes & cisterns",
-      "Time, speed & distance",
-      "Boats & streams",
-      "Mixture & alligation"
+      "Profit & loss",
+      "Interest",
+      "Time & work",
+      "Time & distance",
+      "Mensuration"
      ],
      "ncert": [
       "fegp1",
       "gegp1",
       "gegp2",
       "hegp1",
-      "hegp2",
-      "iemh1",
-      "iemh2",
-      "jemh1"
+      "hegp2"
      ]
     },
     {
-     "name": "English / Hindi",
-     "nameHi": "अंग्रेज़ी / हिंदी",
-     "q": "english hindi",
+     "name": "Mental Aptitude, IQ & Reasoning",
+     "nameHi": "मानसिक अभिरुचि, IQ व रीज़निंग",
+     "q": "reasoning",
      "topics": [
-      "Reading comprehension",
-      "Cloze test",
-      "Fill in the blanks",
-      "Error spotting",
-      "Sentence improvement",
-      "Para jumbles",
-      "Active & passive voice",
-      "Direct & indirect speech"
-     ]
+      "Analogy",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Public interest & law-and-order situations",
+      "Police job aptitude"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Physical tests (PET / PST)",
+     "nameHi": "शारीरिक परीक्षा (PET / PST)",
+     "q": "police running",
+     "topics": [
+      "Running (as per your state's rules)",
+      "Height & chest standards"
+     ],
+     "ncert": null
     }
    ],
    "mocks": []
@@ -2168,31 +2743,46 @@
      "nameHi": "बाल विकास व शिक्षाशास्त्र",
      "q": "child development pedagogy",
      "topics": [
-      "Child development",
-      "Inclusive education",
+      "Child development & principles",
+      "Learning theories (Piaget, Vygotsky, Kohlberg)",
+      "Inclusive education & children with special needs",
       "Learning & pedagogy",
-      "Learning theories"
-     ]
+      "Assessment (CCE)"
+     ],
+     "ncert": null
     },
     {
-     "name": "Language I & II",
-     "nameHi": "भाषा I व II",
-     "q": "language pedagogy hindi english",
+     "name": "Language I",
+     "nameHi": "भाषा I",
+     "q": "hindi pedagogy",
+     "topics": [
+      "Unseen passages",
+      "Language comprehension",
+      "Pedagogy of language development"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Language II",
+     "nameHi": "भाषा II",
+     "q": "english pedagogy",
      "topics": [
       "Comprehension",
       "Grammar",
-      "Language pedagogy"
-     ]
+      "Pedagogy of language development"
+     ],
+     "ncert": null
     },
     {
-     "name": "Mathematics & Pedagogy",
-     "nameHi": "गणित व शिक्षाशास्त्र",
+     "name": "Mathematics (Paper I & II)",
+     "nameHi": "गणित (पेपर I व II)",
      "q": "maths pedagogy",
      "topics": [
       "Number system",
       "Geometry & mensuration",
       "Data handling",
-      "Maths pedagogy"
+      "Algebra (Paper II)",
+      "Pedagogy of mathematics"
      ],
      "ncert": [
       "fegp1",
@@ -2203,19 +2793,48 @@
      ]
     },
     {
-     "name": "Environmental Studies / Science / Social Studies",
-     "nameHi": "पर्यावरण अध्ययन / विज्ञान / सामाजिक अध्ययन",
-     "q": "evs",
+     "name": "Environmental Studies (Paper I)",
+     "nameHi": "पर्यावरण अध्ययन (पेपर I)",
+     "q": "evs pedagogy",
      "topics": [
-      "EVS content",
-      "Science content",
-      "Social studies content",
-      "Pedagogy of the subject"
+      "Family & friends",
+      "Food, shelter, water, travel",
+      "Things we make and do",
+      "Pedagogy of EVS"
+     ],
+     "ncert": [
+      "fecu1",
+      "fees1"
+     ]
+    },
+    {
+     "name": "Science (Paper II)",
+     "nameHi": "विज्ञान (पेपर II)",
+     "q": "science pedagogy",
+     "topics": [
+      "Food & materials",
+      "The world of the living",
+      "Moving things, people & ideas",
+      "Natural phenomena & resources",
+      "Pedagogy of science"
      ],
      "ncert": [
       "fecu1",
       "gecu1",
-      "hecu1",
+      "hecu1"
+     ]
+    },
+    {
+     "name": "Social Studies (Paper II)",
+     "nameHi": "सामाजिक अध्ययन (पेपर II)",
+     "q": "social studies pedagogy",
+     "topics": [
+      "History",
+      "Geography",
+      "Social & political life",
+      "Pedagogy of social studies"
+     ],
+     "ncert": [
       "fees1",
       "gees1",
       "gees2",
@@ -2547,16 +3166,26 @@
      "nameHi": "भौतिकी",
      "q": "physics",
      "topics": [
-      "Units & measurement, kinematics",
-      "Laws of motion, work, energy",
-      "Rotational motion, gravitation",
-      "Properties of matter, thermodynamics",
+      "Units & measurement",
+      "Kinematics",
+      "Laws of motion",
+      "Work, energy & power",
+      "Rotational motion",
+      "Gravitation",
+      "Properties of solids & liquids",
+      "Thermodynamics",
+      "Kinetic theory of gases",
       "Oscillations & waves",
       "Electrostatics",
       "Current electricity",
-      "Magnetism & EMI, AC",
+      "Magnetic effects of current & magnetism",
+      "Electromagnetic induction & AC",
+      "Electromagnetic waves",
       "Optics",
-      "Modern physics"
+      "Dual nature of matter & radiation",
+      "Atoms & nuclei",
+      "Electronic devices",
+      "Experimental skills"
      ],
      "ncert": [
       "keph1",
@@ -2570,9 +3199,26 @@
      "nameHi": "रसायन",
      "q": "chemistry",
      "topics": [
-      "Physical chemistry",
-      "Inorganic chemistry",
-      "Organic chemistry"
+      "Some basic concepts (mole concept)",
+      "Atomic structure",
+      "Chemical bonding & molecular structure",
+      "Chemical thermodynamics",
+      "Solutions",
+      "Equilibrium",
+      "Redox reactions & electrochemistry",
+      "Chemical kinetics",
+      "Classification of elements & periodicity",
+      "p-block elements",
+      "d- and f-block elements",
+      "Coordination compounds",
+      "Purification & characterisation of organic compounds",
+      "Basic principles of organic chemistry",
+      "Hydrocarbons",
+      "Organic compounds containing halogens",
+      "Organic compounds containing oxygen",
+      "Organic compounds containing nitrogen",
+      "Biomolecules",
+      "Principles of practical chemistry"
      ],
      "ncert": [
       "kech1",
@@ -2586,17 +3232,20 @@
      "nameHi": "गणित",
      "q": "maths",
      "topics": [
-      "Sets, relations, functions",
+      "Sets, relations & functions",
       "Complex numbers & quadratic equations",
       "Matrices & determinants",
-      "Permutation, combination, binomial",
+      "Permutations & combinations",
+      "Binomial theorem",
       "Sequences & series",
-      "Limits, continuity, differentiation",
-      "Integration & differential equations",
+      "Limits, continuity & differentiability",
+      "Integral calculus",
+      "Differential equations",
       "Coordinate geometry",
-      "Vectors & 3D geometry",
-      "Trigonometry",
-      "Probability & statistics"
+      "Three-dimensional geometry",
+      "Vector algebra",
+      "Statistics & probability",
+      "Trigonometry"
      ],
      "ncert": [
       "kemh1",
@@ -2639,16 +3288,25 @@
      "nameHi": "भौतिकी",
      "q": "physics",
      "topics": [
-      "Units & measurement, kinematics",
-      "Laws of motion, work, energy",
-      "Rotational motion, gravitation",
-      "Properties of matter, thermodynamics",
+      "Physical world & measurement",
+      "Kinematics",
+      "Laws of motion",
+      "Work, energy & power",
+      "Rotational motion",
+      "Gravitation",
+      "Properties of bulk matter",
+      "Thermodynamics",
+      "Kinetic theory",
       "Oscillations & waves",
       "Electrostatics",
       "Current electricity",
-      "Magnetism & EMI, AC",
+      "Magnetic effects of current & magnetism",
+      "EMI & alternating current",
+      "Electromagnetic waves",
       "Optics",
-      "Modern physics"
+      "Dual nature of matter",
+      "Atoms & nuclei",
+      "Electronic devices"
      ],
      "ncert": [
       "keph1",
@@ -2662,9 +3320,26 @@
      "nameHi": "रसायन",
      "q": "chemistry",
      "topics": [
-      "Physical chemistry",
-      "Inorganic chemistry",
-      "Organic chemistry"
+      "Some basic concepts",
+      "Structure of atom",
+      "Classification of elements",
+      "Chemical bonding",
+      "Thermodynamics",
+      "Equilibrium",
+      "Redox reactions",
+      "Solutions",
+      "Electrochemistry",
+      "Chemical kinetics",
+      "p-block elements",
+      "d- and f-block elements",
+      "Coordination compounds",
+      "Organic chemistry: basic principles",
+      "Hydrocarbons",
+      "Haloalkanes & haloarenes",
+      "Alcohols, phenols & ethers",
+      "Aldehydes, ketones & carboxylic acids",
+      "Amines",
+      "Biomolecules"
      ],
      "ncert": [
       "kech1",
@@ -2674,20 +3349,50 @@
      ]
     },
     {
-     "name": "Biology",
-     "nameHi": "जीव विज्ञान",
-     "q": "biology",
+     "name": "Biology: Botany",
+     "nameHi": "जीव विज्ञान: वनस्पति विज्ञान",
+     "q": "botany",
      "topics": [
-      "Diversity of living world",
-      "Structural organisation",
-      "Cell structure & function",
-      "Plant physiology",
-      "Human physiology",
-      "Reproduction",
-      "Genetics & evolution",
-      "Biology & human welfare",
-      "Biotechnology",
-      "Ecology & environment"
+      "The living world & biological classification",
+      "Plant kingdom",
+      "Morphology & anatomy of flowering plants",
+      "Cell: the unit of life",
+      "Cell cycle & cell division",
+      "Photosynthesis",
+      "Respiration in plants",
+      "Plant growth & development",
+      "Sexual reproduction in flowering plants",
+      "Principles of inheritance & variation",
+      "Molecular basis of inheritance",
+      "Organisms & populations",
+      "Ecosystem",
+      "Biodiversity & conservation"
+     ],
+     "ncert": [
+      "kebo1",
+      "lebo1"
+     ]
+    },
+    {
+     "name": "Biology: Zoology",
+     "nameHi": "जीव विज्ञान: प्राणि विज्ञान",
+     "q": "zoology",
+     "topics": [
+      "Animal kingdom",
+      "Structural organisation in animals",
+      "Biomolecules",
+      "Breathing & exchange of gases",
+      "Body fluids & circulation",
+      "Excretory products",
+      "Locomotion & movement",
+      "Neural control & coordination",
+      "Chemical coordination",
+      "Human reproduction",
+      "Reproductive health",
+      "Evolution",
+      "Human health & disease",
+      "Microbes in human welfare",
+      "Biotechnology: principles & applications"
      ],
      "ncert": [
       "kebo1",
