@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 4,
  "general": {
   "books": [
    {
@@ -165,6 +165,13 @@
       "jesc1"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
+    }
    ]
   },
   {
@@ -301,6 +308,13 @@
       "iesc1",
       "jesc1"
      ]
+    }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
     }
    ]
   },
@@ -439,6 +453,13 @@
       "jesc1"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
+    }
    ]
   },
   {
@@ -562,7 +583,429 @@
       "Direct & indirect speech"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
+    }
    ]
+  },
+  {
+   "name": "SSC CPO",
+   "match": [
+    "SSC CPO",
+    "CPO"
+   ],
+   "query": "SSC CPO",
+   "official": [
+    {
+     "title": "SSC official website — notices, syllabus, exam calendar",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC आधिकारिक वेबसाइट — सूचना, सिलेबस, परीक्षा कैलेंडर"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Quantitative Aptitude",
+     "nameHi": "गणित (Quant)",
+     "q": "maths",
+     "topics": [
+      "Number system",
+      "HCF & LCM",
+      "Simplification",
+      "Percentage",
+      "Ratio & proportion",
+      "Average",
+      "Profit & loss, discount",
+      "Simple & compound interest",
+      "Time & work, pipes & cisterns",
+      "Time, speed & distance",
+      "Boats & streams",
+      "Mixture & alligation",
+      "Algebra",
+      "Geometry",
+      "Mensuration",
+      "Trigonometry, heights & distances",
+      "Data interpretation",
+      "Statistics"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
+     ]
+    },
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting",
+      "Mirror & water image",
+      "Embedded & counting figures",
+      "Dice & cube",
+      "Statement & conclusion"
+     ]
+    },
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Fill in the blanks",
+      "Error spotting",
+      "Sentence improvement",
+      "Para jumbles",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Synonyms & antonyms",
+      "One-word substitution",
+      "Idioms & phrases",
+      "Spelling correction"
+     ]
+    },
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य ज्ञान (GA)",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    }
+   ],
+   "mocks": []
+  },
+  {
+   "name": "SSC JE",
+   "match": [
+    "SSC JE",
+    "JE"
+   ],
+   "query": "SSC JE",
+   "official": [
+    {
+     "title": "SSC official website — notices, syllabus, exam calendar",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC आधिकारिक वेबसाइट — सूचना, सिलेबस, परीक्षा कैलेंडर"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting",
+      "Mirror & water image",
+      "Embedded & counting figures",
+      "Dice & cube",
+      "Statement & conclusion"
+     ]
+    },
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य ज्ञान (GA)",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    },
+    {
+     "name": "Civil Engineering",
+     "nameHi": "सिविल इंजीनियरिंग",
+     "q": "civil engineering",
+     "topics": [
+      "Building materials",
+      "Estimating & costing",
+      "Surveying",
+      "Soil mechanics",
+      "Hydraulics",
+      "Irrigation engineering",
+      "Transportation engineering",
+      "Environmental engineering",
+      "Theory of structures",
+      "Concrete technology",
+      "RCC design",
+      "Steel design"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Electrical Engineering",
+     "nameHi": "इलेक्ट्रिकल इंजीनियरिंग",
+     "q": "electrical engineering",
+     "topics": [
+      "Basic concepts",
+      "Circuit laws",
+      "Magnetic circuits",
+      "AC fundamentals",
+      "Measurement & instruments",
+      "Electrical machines",
+      "Synchronous machines",
+      "Generation, transmission & distribution",
+      "Estimation & costing",
+      "Utilisation of electrical energy",
+      "Basic electronics"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Mechanical Engineering",
+     "nameHi": "मैकेनिकल इंजीनियरिंग",
+     "q": "mechanical engineering",
+     "topics": [
+      "Theory of machines",
+      "Machine design",
+      "Engineering mechanics",
+      "Strength of materials",
+      "Thermodynamics",
+      "IC engines",
+      "Refrigeration & air conditioning",
+      "Fluid mechanics & machinery",
+      "Production engineering"
+     ],
+     "ncert": null
+    }
+   ],
+   "mocks": []
+  },
+  {
+   "name": "SSC Stenographer",
+   "match": [
+    "SSC Stenographer",
+    "Stenographer",
+    "Steno"
+   ],
+   "query": "SSC Stenographer",
+   "official": [
+    {
+     "title": "SSC official website — notices, syllabus, exam calendar",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC आधिकारिक वेबसाइट — सूचना, सिलेबस, परीक्षा कैलेंडर"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting",
+      "Mirror & water image",
+      "Embedded & counting figures",
+      "Dice & cube",
+      "Statement & conclusion"
+     ]
+    },
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य ज्ञान (GA)",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    },
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Fill in the blanks",
+      "Error spotting",
+      "Sentence improvement",
+      "Para jumbles",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Synonyms & antonyms",
+      "One-word substitution",
+      "Idioms & phrases",
+      "Spelling correction"
+     ]
+    },
+    {
+     "name": "Shorthand skill test",
+     "nameHi": "शॉर्टहैंड कौशल परीक्षा",
+     "q": "shorthand dictation",
+     "topics": [
+      "Shorthand theory",
+      "Dictation practice (80 / 100 wpm)",
+      "Transcription on computer",
+      "Typing speed & accuracy"
+     ],
+     "ncert": null
+    }
+   ],
+   "mocks": []
   },
   {
    "name": "Banking (IBPS/SBI)",
@@ -685,6 +1128,242 @@
      ]
     }
    ]
+  },
+  {
+   "name": "RBI / NABARD",
+   "match": [
+    "RBI / NABARD",
+    "RBI",
+    "NABARD"
+   ],
+   "query": "RBI Assistant",
+   "official": [
+    {
+     "title": "RBI — recruitment & vacancies",
+     "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+     "titleHi": "RBI — भर्ती व रिक्तियाँ"
+    },
+    {
+     "title": "NABARD — careers",
+     "url": "https://www.nabard.org/careers.aspx",
+     "titleHi": "NABARD — करियर"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Reasoning Ability",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Puzzles",
+      "Seating arrangement",
+      "Syllogism",
+      "Inequality",
+      "Blood relations",
+      "Direction sense",
+      "Coding-decoding",
+      "Order & ranking",
+      "Input-output",
+      "Data sufficiency",
+      "Alphanumeric series"
+     ]
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "nameHi": "गणित (Quant)",
+     "q": "maths",
+     "topics": [
+      "Simplification & approximation",
+      "Number series",
+      "Quadratic equations",
+      "Data interpretation",
+      "Percentage, ratio, average",
+      "Profit & loss, interest",
+      "Time & work, speed & distance",
+      "Mixture & alligation",
+      "Probability, permutation & combination",
+      "Data sufficiency"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
+     ]
+    },
+    {
+     "name": "English Language",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Error detection",
+      "Para jumbles",
+      "Fillers",
+      "Sentence rearrangement",
+      "Word usage"
+     ]
+    },
+    {
+     "name": "General / Banking Awareness",
+     "nameHi": "बैंकिंग जागरूकता",
+     "q": "banking awareness",
+     "topics": [
+      "Banking awareness",
+      "RBI & monetary policy",
+      "Financial awareness",
+      "Government schemes",
+      "Current affairs",
+      "Static GK"
+     ],
+     "books": [
+      {
+       "title": "RBI — official notifications and reports",
+       "url": "https://www.rbi.org.in",
+       "titleHi": "RBI — आधिकारिक सूचनाएँ"
+      }
+     ],
+     "ncert": [
+      "jess2",
+      "keec1",
+      "leec1",
+      "leec2"
+     ]
+    },
+    {
+     "name": "Computer Aptitude",
+     "nameHi": "कंप्यूटर",
+     "q": "computer awareness",
+     "topics": [
+      "Computer basics",
+      "MS Office",
+      "Internet & networking",
+      "Computer security"
+     ]
+    }
+   ],
+   "mocks": []
+  },
+  {
+   "name": "LIC / Insurance",
+   "match": [
+    "LIC / Insurance",
+    "LIC",
+    "Insurance",
+    "NIACL"
+   ],
+   "query": "LIC AAO",
+   "official": [
+    {
+     "title": "LIC — careers",
+     "url": "https://licindia.in/careers",
+     "titleHi": "LIC — करियर"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Reasoning Ability",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Puzzles",
+      "Seating arrangement",
+      "Syllogism",
+      "Inequality",
+      "Blood relations",
+      "Direction sense",
+      "Coding-decoding",
+      "Order & ranking",
+      "Input-output",
+      "Data sufficiency",
+      "Alphanumeric series"
+     ]
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "nameHi": "गणित (Quant)",
+     "q": "maths",
+     "topics": [
+      "Simplification & approximation",
+      "Number series",
+      "Quadratic equations",
+      "Data interpretation",
+      "Percentage, ratio, average",
+      "Profit & loss, interest",
+      "Time & work, speed & distance",
+      "Mixture & alligation",
+      "Probability, permutation & combination",
+      "Data sufficiency"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
+     ]
+    },
+    {
+     "name": "English Language",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Error detection",
+      "Para jumbles",
+      "Fillers",
+      "Sentence rearrangement",
+      "Word usage"
+     ]
+    },
+    {
+     "name": "General / Banking Awareness",
+     "nameHi": "बैंकिंग जागरूकता",
+     "q": "banking awareness",
+     "topics": [
+      "Banking awareness",
+      "RBI & monetary policy",
+      "Financial awareness",
+      "Government schemes",
+      "Current affairs",
+      "Static GK"
+     ],
+     "books": [
+      {
+       "title": "RBI — official notifications and reports",
+       "url": "https://www.rbi.org.in",
+       "titleHi": "RBI — आधिकारिक सूचनाएँ"
+      }
+     ],
+     "ncert": [
+      "jess2",
+      "keec1",
+      "leec1",
+      "leec2"
+     ]
+    },
+    {
+     "name": "Computer Aptitude",
+     "nameHi": "कंप्यूटर",
+     "q": "computer awareness",
+     "topics": [
+      "Computer basics",
+      "MS Office",
+      "Internet & networking",
+      "Computer security"
+     ]
+    }
+   ],
+   "mocks": []
   },
   {
    "name": "Railway (RRB)",
@@ -976,6 +1655,13 @@
       "Science & environment"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "UPSC previous question papers (official)",
+     "url": "https://www.upsc.gov.in/exam-documents/question-papers/",
+     "titleHi": "UPSC पिछले प्रश्न पत्र (आधिकारिक)"
+    }
    ]
   },
   {
@@ -984,7 +1670,98 @@
     "State PSC"
    ],
    "query": "State PSC",
-   "official": [],
+   "official": [
+    {
+     "title": "UPPSC (Uttar Pradesh)",
+     "url": "https://uppsc.up.nic.in",
+     "titleHi": "UPPSC (उत्तर प्रदेश)"
+    },
+    {
+     "title": "UPSSSC (Uttar Pradesh)",
+     "url": "https://upsssc.gov.in",
+     "titleHi": "UPSSSC (उत्तर प्रदेश)"
+    },
+    {
+     "title": "BPSC (Bihar)",
+     "url": "https://bpsc.bihar.gov.in",
+     "titleHi": "BPSC (बिहार)"
+    },
+    {
+     "title": "RPSC (Rajasthan)",
+     "url": "https://rpsc.rajasthan.gov.in",
+     "titleHi": "RPSC (राजस्थान)"
+    },
+    {
+     "title": "MPPSC (Madhya Pradesh)",
+     "url": "https://mppsc.mp.gov.in",
+     "titleHi": "MPPSC (मध्य प्रदेश)"
+    },
+    {
+     "title": "CGPSC (Chhattisgarh)",
+     "url": "https://psc.cg.gov.in",
+     "titleHi": "CGPSC (छत्तीसगढ़)"
+    },
+    {
+     "title": "HPSC (Haryana)",
+     "url": "https://hpsc.gov.in",
+     "titleHi": "HPSC (हरियाणा)"
+    },
+    {
+     "title": "PPSC (Punjab)",
+     "url": "https://ppsc.gov.in",
+     "titleHi": "PPSC (पंजाब)"
+    },
+    {
+     "title": "HPPSC (Himachal Pradesh)",
+     "url": "https://hppsc.hp.gov.in",
+     "titleHi": "HPPSC (हिमाचल प्रदेश)"
+    },
+    {
+     "title": "JPSC (Jharkhand)",
+     "url": "https://jpsc.gov.in",
+     "titleHi": "JPSC (झारखंड)"
+    },
+    {
+     "title": "OPSC (Odisha)",
+     "url": "https://opsc.gov.in",
+     "titleHi": "OPSC (ओडिशा)"
+    },
+    {
+     "title": "GPSC (Gujarat)",
+     "url": "https://gpsc.gujarat.gov.in",
+     "titleHi": "GPSC (गुजरात)"
+    },
+    {
+     "title": "MPSC (Maharashtra)",
+     "url": "https://mpsc.gov.in",
+     "titleHi": "MPSC (महाराष्ट्र)"
+    },
+    {
+     "title": "KPSC (Karnataka)",
+     "url": "https://kpsc.kar.nic.in",
+     "titleHi": "KPSC (कर्नाटक)"
+    },
+    {
+     "title": "TNPSC (Tamil Nadu)",
+     "url": "https://www.tnpsc.gov.in",
+     "titleHi": "TNPSC (तमिलनाडु)"
+    },
+    {
+     "title": "APPSC (Andhra Pradesh)",
+     "url": "https://psc.ap.gov.in",
+     "titleHi": "APPSC (आंध्र प्रदेश)"
+    },
+    {
+     "title": "Kerala PSC",
+     "url": "https://keralapsc.gov.in",
+     "titleHi": "केरल PSC"
+    },
+    {
+     "title": "JKSSB (Jammu & Kashmir)",
+     "url": "https://jkssb.nic.in",
+     "titleHi": "JKSSB (जम्मू-कश्मीर)"
+    }
+   ],
    "mocks": [],
    "subjects": [
     {
@@ -1111,12 +1888,26 @@
       "State culture"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "UPSC previous question papers (official)",
+     "url": "https://www.upsc.gov.in/exam-documents/question-papers/",
+     "titleHi": "UPSC पिछले प्रश्न पत्र (आधिकारिक)"
+    }
    ]
   },
   {
    "name": "Defence",
    "match": [
-    "Defence"
+    "Defence",
+    "NDA",
+    "CDS",
+    "AFCAT",
+    "Agniveer",
+    "Army",
+    "Navy",
+    "Air Force"
    ],
    "query": "NDA CDS",
    "official": [
@@ -1195,14 +1986,162 @@
       "kegy2"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "UPSC papers — NDA, CDS, CAPF and more (official)",
+     "url": "https://www.upsc.gov.in/exam-documents/question-papers/",
+     "titleHi": "UPSC प्रश्न पत्र — NDA, CDS, CAPF आदि (आधिकारिक)"
+    }
    ]
+  },
+  {
+   "name": "Police",
+   "match": [
+    "Police",
+    "Constable",
+    "UP Police",
+    "Delhi Police"
+   ],
+   "query": "Police Constable",
+   "official": [
+    {
+     "title": "UP Police Recruitment Board",
+     "url": "https://uppbpb.gov.in",
+     "titleHi": "उत्तर प्रदेश पुलिस भर्ती बोर्ड"
+    },
+    {
+     "title": "SSC — Delhi Police and CAPF exams",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC — दिल्ली पुलिस व CAPF परीक्षाएँ"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "SSC notice board — answer keys (with the questions) are posted here after each exam",
+     "url": "https://ssc.gov.in/home/notice-board",
+     "titleHi": "SSC सूचना पट्ट — हर परीक्षा के बाद उत्तर कुंजी (प्रश्नों सहित) यहाँ आती है"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting"
+     ]
+    },
+    {
+     "name": "General Knowledge",
+     "nameHi": "सामान्य ज्ञान",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
+     ]
+    },
+    {
+     "name": "Elementary Maths",
+     "nameHi": "प्रारंभिक गणित",
+     "q": "maths",
+     "topics": [
+      "Number system",
+      "HCF & LCM",
+      "Simplification",
+      "Percentage",
+      "Ratio & proportion",
+      "Average",
+      "Profit & loss, discount",
+      "Simple & compound interest",
+      "Time & work, pipes & cisterns",
+      "Time, speed & distance",
+      "Boats & streams",
+      "Mixture & alligation"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
+     ]
+    },
+    {
+     "name": "English / Hindi",
+     "nameHi": "अंग्रेज़ी / हिंदी",
+     "q": "english hindi",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Fill in the blanks",
+      "Error spotting",
+      "Sentence improvement",
+      "Para jumbles",
+      "Active & passive voice",
+      "Direct & indirect speech"
+     ]
+    }
+   ],
+   "mocks": []
   },
   {
    "name": "Teaching (CTET/TET)",
    "match": [
     "Teaching (CTET/TET)",
     "CTET",
-    "TET"
+    "TET",
+    "KVS",
+    "DSSSB",
+    "Teaching"
    ],
    "query": "CTET",
    "official": [
@@ -1210,6 +2149,16 @@
      "title": "CTET official website",
      "url": "https://ctet.nic.in",
      "titleHi": "CTET आधिकारिक वेबसाइट"
+    },
+    {
+     "title": "KVS (Kendriya Vidyalaya Sangathan) — recruitment",
+     "url": "https://kvs.gov.in",
+     "titleHi": "केंद्रीय विद्यालय संगठन — भर्ती"
+    },
+    {
+     "title": "DSSSB (Delhi) — teacher recruitment",
+     "url": "https://dsssb.delhi.gov.in",
+     "titleHi": "DSSSB (दिल्ली) — शिक्षक भर्ती"
     }
    ],
    "mocks": [],
@@ -1273,7 +2222,304 @@
       "hees1"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "CTET official site — notices and answer keys",
+     "url": "https://ctet.nic.in",
+     "titleHi": "CTET आधिकारिक साइट — सूचनाएँ व उत्तर कुंजी"
+    }
    ]
+  },
+  {
+   "name": "UGC NET",
+   "match": [
+    "UGC NET",
+    "NET",
+    "UGC"
+   ],
+   "query": "UGC NET Paper 1",
+   "official": [
+    {
+     "title": "UGC NET official site (NTA)",
+     "url": "https://ugcnet.nta.nic.in",
+     "titleHi": "UGC NET आधिकारिक साइट (NTA)"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "UGC NET official site — question papers & answer keys are posted in public notices",
+     "url": "https://ugcnet.nta.nic.in",
+     "titleHi": "UGC NET आधिकारिक साइट — प्रश्न पत्र व उत्तर कुंजी सार्वजनिक सूचनाओं में आती हैं"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Paper 1: Teaching & Research Aptitude",
+     "nameHi": "पेपर 1: शिक्षण व शोध अभिक्षमता",
+     "q": "paper 1",
+     "topics": [
+      "Teaching aptitude",
+      "Research aptitude",
+      "Reading comprehension",
+      "Communication",
+      "Mathematical reasoning & aptitude",
+      "Logical reasoning",
+      "Data interpretation",
+      "Information & communication technology (ICT)",
+      "People, development & environment",
+      "Higher education system"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Paper 2: Your subject",
+     "nameHi": "पेपर 2: आपका विषय",
+     "q": "paper 2",
+     "topics": [
+      "Download your subject's syllabus from the UGC NET site",
+      "Make unit-wise notes",
+      "Solve previous papers unit by unit"
+     ],
+     "ncert": null
+    }
+   ],
+   "mocks": []
+  },
+  {
+   "name": "CUET",
+   "match": [
+    "CUET",
+    "CUET UG"
+   ],
+   "query": "CUET UG",
+   "official": [
+    {
+     "title": "CUET (UG) official site (NTA)",
+     "url": "https://cuet.nta.nic.in",
+     "titleHi": "CUET (UG) आधिकारिक साइट (NTA)"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "CUET (UG) official site — question papers & answer keys are posted in public notices",
+     "url": "https://cuet.nta.nic.in",
+     "titleHi": "CUET (UG) आधिकारिक साइट — प्रश्न पत्र व उत्तर कुंजी सार्वजनिक सूचनाओं में आती हैं"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "General Test",
+     "nameHi": "सामान्य परीक्षा",
+     "q": "general test",
+     "topics": [
+      "General knowledge",
+      "Current affairs",
+      "General mental ability",
+      "Numerical ability",
+      "Quantitative reasoning",
+      "Logical & analytical reasoning"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Languages",
+     "nameHi": "भाषाएँ",
+     "q": "english language",
+     "topics": [
+      "Reading comprehension",
+      "Vocabulary",
+      "Synonyms & antonyms",
+      "Grammar",
+      "Literary aptitude"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Domain subjects",
+     "nameHi": "डोमेन विषय",
+     "q": "domain subjects",
+     "topics": [
+      "Class 12 NCERT syllabus of your chosen subjects"
+     ],
+     "ncert": [
+      "lemh1",
+      "lemh2",
+      "leph1",
+      "leph2",
+      "lech1",
+      "lech2",
+      "lebo1",
+      "leec1",
+      "leec2",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy1",
+      "legy2",
+      "leps1",
+      "leps2"
+     ]
+    }
+   ],
+   "mocks": []
+  },
+  {
+   "name": "CLAT",
+   "match": [
+    "CLAT",
+    "Law"
+   ],
+   "query": "CLAT",
+   "official": [
+    {
+     "title": "Consortium of NLUs — CLAT official site",
+     "url": "https://consortiumofnlus.ac.in",
+     "titleHi": "NLU कंसोर्टियम — CLAT आधिकारिक साइट"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "CLAT official site — past papers and answer keys",
+     "url": "https://consortiumofnlus.ac.in",
+     "titleHi": "CLAT आधिकारिक साइट — पिछले पेपर व उत्तर कुंजी"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "English Language",
+     "nameHi": "अंग्रेज़ी भाषा",
+     "q": "english comprehension",
+     "topics": [
+      "Reading comprehension passages",
+      "Inference & main idea",
+      "Vocabulary in context"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Current Affairs & GK",
+     "nameHi": "करेंट अफेयर्स व सामान्य ज्ञान",
+     "q": "current affairs",
+     "topics": [
+      "National & international news",
+      "Arts & culture",
+      "Historical events of importance"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Legal Reasoning",
+     "nameHi": "विधिक तर्क",
+     "q": "legal reasoning",
+     "topics": [
+      "Legal principles & facts",
+      "Constitution basics",
+      "Contracts & torts basics",
+      "Criminal law basics"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Logical Reasoning",
+     "nameHi": "तार्किक तर्क",
+     "q": "logical reasoning",
+     "topics": [
+      "Arguments & assumptions",
+      "Inferences",
+      "Strengthen / weaken",
+      "Analogies & relationships"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Quantitative Techniques",
+     "nameHi": "मात्रात्मक तकनीक",
+     "q": "quantitative techniques",
+     "topics": [
+      "Ratio & proportion",
+      "Percentages",
+      "Basic algebra",
+      "Mensuration",
+      "Data interpretation"
+     ],
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2"
+     ]
+    }
+   ],
+   "mocks": []
+  },
+  {
+   "name": "CAT",
+   "match": [
+    "CAT",
+    "MBA"
+   ],
+   "query": "CAT",
+   "official": [
+    {
+     "title": "CAT official site (IIMs)",
+     "url": "https://iimcat.ac.in",
+     "titleHi": "CAT आधिकारिक साइट (IIM)"
+    }
+   ],
+   "pyq": [
+    {
+     "title": "CAT official site — sample papers and notices",
+     "url": "https://iimcat.ac.in",
+     "titleHi": "CAT आधिकारिक साइट — सैंपल पेपर व सूचनाएँ"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Verbal Ability & Reading Comprehension",
+     "nameHi": "वर्बल एबिलिटी व पठन",
+     "q": "varc",
+     "topics": [
+      "Reading comprehension",
+      "Para jumbles",
+      "Para summary",
+      "Odd sentence out"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Data Interpretation & Logical Reasoning",
+     "nameHi": "DI व लॉजिकल रीज़निंग",
+     "q": "dilr",
+     "topics": [
+      "Tables & charts",
+      "Caselets",
+      "Arrangements",
+      "Games & tournaments",
+      "Venn diagrams"
+     ],
+     "ncert": null
+    },
+    {
+     "name": "Quantitative Ability",
+     "nameHi": "क्वांटिटेटिव एबिलिटी",
+     "q": "quantitative aptitude",
+     "topics": [
+      "Arithmetic",
+      "Algebra",
+      "Geometry & mensuration",
+      "Number system",
+      "Modern maths (P&C, probability)"
+     ],
+     "ncert": [
+      "iemh1",
+      "jemh1",
+      "kemh1"
+     ]
+    }
+   ],
+   "mocks": []
   },
   {
    "name": "JEE",
@@ -1358,6 +2604,13 @@
       "lemh2"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "JEE Main official site — question papers & answer keys are posted in public notices",
+     "url": "https://jeemain.nta.nic.in",
+     "titleHi": "JEE Main आधिकारिक साइट — प्रश्न पत्र व उत्तर कुंजी सार्वजनिक सूचनाओं में आती हैं"
+    }
    ]
   },
   {
@@ -1441,6 +2694,13 @@
       "lebo1"
      ]
     }
+   ],
+   "pyq": [
+    {
+     "title": "NEET (UG) official site — question papers & answer keys are posted in public notices",
+     "url": "https://neet.nta.nic.in",
+     "titleHi": "NEET (UG) आधिकारिक साइट — प्रश्न पत्र व उत्तर कुंजी सार्वजनिक सूचनाओं में आती हैं"
+    }
    ]
   },
   {
@@ -1523,6 +2783,18 @@
       "jhks1",
       "jhsp1"
      ]
+    }
+   ],
+   "pyq": [
+    {
+     "title": "CBSE previous question papers (official)",
+     "url": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+     "titleHi": "CBSE पिछले प्रश्न पत्र (आधिकारिक)"
+    },
+    {
+     "title": "CBSE sample papers & marking schemes (official)",
+     "url": "https://cbseacademic.nic.in",
+     "titleHi": "CBSE सैंपल पेपर व अंक योजना (आधिकारिक)"
     }
    ]
   }
@@ -1967,6 +3239,8065 @@
    "title": "Sparsh 2 (Hindi)",
    "titleHi": "स्पर्श 2 (हिंदी)",
    "chapters": 14
+  }
+ ],
+ "ncertAll": [
+  {
+   "code": "aemr1",
+   "cls": 1,
+   "subject": "English",
+   "title": "Mridang",
+   "chapters": 9
+  },
+  {
+   "code": "aejm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (English)",
+   "chapters": 13
+  },
+  {
+   "code": "ahjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Hindi)",
+   "chapters": 13
+  },
+  {
+   "code": "amrjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Marathi)",
+   "chapters": 13
+  },
+  {
+   "code": "asijm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Sindhi)",
+   "chapters": 13
+  },
+  {
+   "code": "apjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Punjabi)",
+   "chapters": 13
+  },
+  {
+   "code": "agjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Gujarati)",
+   "chapters": 13
+  },
+  {
+   "code": "ayjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Malayalam)",
+   "chapters": 13
+  },
+  {
+   "code": "akjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Konkani)",
+   "chapters": 13
+  },
+  {
+   "code": "aajm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Assamese)",
+   "chapters": 13
+  },
+  {
+   "code": "aijm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Maithili)",
+   "chapters": 13
+  },
+  {
+   "code": "aojm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Bodo)",
+   "chapters": 13
+  },
+  {
+   "code": "askjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Sanskrit)",
+   "chapters": 13
+  },
+  {
+   "code": "aorjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Oriya)",
+   "chapters": 13
+  },
+  {
+   "code": "abnjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Bengali)",
+   "chapters": 13
+  },
+  {
+   "code": "asnjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Santhali)",
+   "chapters": 13
+  },
+  {
+   "code": "amnjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Manipuri)",
+   "chapters": 13
+  },
+  {
+   "code": "aujm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Urdu)",
+   "chapters": 13
+  },
+  {
+   "code": "anpjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Nepali)",
+   "chapters": 13
+  },
+  {
+   "code": "atljm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Telugu)",
+   "chapters": 13
+  },
+  {
+   "code": "aknjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Kannada)",
+   "chapters": 13
+  },
+  {
+   "code": "atmjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Tamil)",
+   "chapters": 13
+  },
+  {
+   "code": "adgjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Dogri)",
+   "chapters": 13
+  },
+  {
+   "code": "aksjm1",
+   "cls": 1,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Kashmiri)",
+   "chapters": 13
+  },
+  {
+   "code": "ahsr1",
+   "cls": 1,
+   "subject": "Hindi",
+   "title": "Sarangi",
+   "chapters": 19
+  },
+  {
+   "code": "aush1",
+   "cls": 1,
+   "subject": "Urdu",
+   "title": "Shahnai",
+   "chapters": 18
+  },
+  {
+   "code": "bejm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (English)",
+   "chapters": 11
+  },
+  {
+   "code": "bhjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Hindi)",
+   "chapters": 11
+  },
+  {
+   "code": "basjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Assamese)",
+   "chapters": 11
+  },
+  {
+   "code": "bpnjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Punjabi)",
+   "chapters": 11
+  },
+  {
+   "code": "bgjjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Gujarati)",
+   "chapters": 11
+  },
+  {
+   "code": "bmljm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Malayalam)",
+   "chapters": 11
+  },
+  {
+   "code": "bmtjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Maithli)",
+   "chapters": 11
+  },
+  {
+   "code": "bbdjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Bodo)",
+   "chapters": 11
+  },
+  {
+   "code": "bmrjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Marathi)",
+   "chapters": 11
+  },
+  {
+   "code": "bsijm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Sindhi)",
+   "chapters": 11
+  },
+  {
+   "code": "bbnjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Bengali)",
+   "chapters": 11
+  },
+  {
+   "code": "bskjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Sanskrit)",
+   "chapters": 11
+  },
+  {
+   "code": "bnpjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Nepali)",
+   "chapters": 11
+  },
+  {
+   "code": "borjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Oriya)",
+   "chapters": 11
+  },
+  {
+   "code": "bmnjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Manipuri)",
+   "chapters": 11
+  },
+  {
+   "code": "bujm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Urdu)",
+   "chapters": 11
+  },
+  {
+   "code": "bsnjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Santhali)",
+   "chapters": 11
+  },
+  {
+   "code": "bkojm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Konkani)",
+   "chapters": 11
+  },
+  {
+   "code": "bknjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Kannada)",
+   "chapters": 11
+  },
+  {
+   "code": "btmjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Tamil)",
+   "chapters": 11
+  },
+  {
+   "code": "btljm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Telugu)",
+   "chapters": 11
+  },
+  {
+   "code": "bdgjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Dogri)",
+   "chapters": 11
+  },
+  {
+   "code": "bksjm1",
+   "cls": 2,
+   "subject": "Mathematics",
+   "title": "Joyful Mathematics (Kashmiri)",
+   "chapters": 11
+  },
+  {
+   "code": "bhsr1",
+   "cls": 2,
+   "subject": "Hindi",
+   "title": "Sarangi",
+   "chapters": 26
+  },
+  {
+   "code": "bemr1",
+   "cls": 2,
+   "subject": "English",
+   "title": "Mridang",
+   "chapters": 13
+  },
+  {
+   "code": "bush1",
+   "cls": 2,
+   "subject": "Urdu",
+   "title": "Shahnai",
+   "chapters": 19
+  },
+  {
+   "code": "chhn1",
+   "cls": 3,
+   "subject": "Hindi",
+   "title": "Rimjhim",
+   "chapters": 13
+  },
+  {
+   "code": "ceap1",
+   "cls": 3,
+   "subject": "Environmental Studies",
+   "title": "Looking Around",
+   "chapters": 24
+  },
+  {
+   "code": "chap1",
+   "cls": 3,
+   "subject": "Environmental Studies",
+   "title": "Aas Pass",
+   "chapters": 24
+  },
+  {
+   "code": "cuap1",
+   "cls": 3,
+   "subject": "Environmental Studies",
+   "title": "Aas Pass(urdu)",
+   "chapters": 24
+  },
+  {
+   "code": "ceen1",
+   "cls": 3,
+   "subject": "English",
+   "title": "Marigold",
+   "chapters": 10
+  },
+  {
+   "code": "cemh1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Mathematics",
+   "chapters": 14
+  },
+  {
+   "code": "chmh1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Ganit",
+   "chapters": 14
+  },
+  {
+   "code": "curi1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Riyazi Ka Jadoo III(Urdu)",
+   "chapters": 14
+  },
+  {
+   "code": "culb1",
+   "cls": 3,
+   "subject": "Urdu",
+   "title": "Ibtedai Urdu",
+   "chapters": 20
+  },
+  {
+   "code": "cemm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela",
+   "chapters": 14
+  },
+  {
+   "code": "chmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Ganit Mela",
+   "chapters": 14
+  },
+  {
+   "code": "cumm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Riyazi Mela",
+   "chapters": 14
+  },
+  {
+   "code": "casmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Assamese)",
+   "chapters": 14
+  },
+  {
+   "code": "cbnmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Bengali)",
+   "chapters": 14
+  },
+  {
+   "code": "cbdmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Bodo)",
+   "chapters": 14
+  },
+  {
+   "code": "cdgmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Dogri)",
+   "chapters": 14
+  },
+  {
+   "code": "cgjmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Gujarati)",
+   "chapters": 14
+  },
+  {
+   "code": "cknmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Kannada)",
+   "chapters": 14
+  },
+  {
+   "code": "cmtmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Maithili)",
+   "chapters": 14
+  },
+  {
+   "code": "cmlmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Malayalam)",
+   "chapters": 14
+  },
+  {
+   "code": "cmnmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Manipuri)",
+   "chapters": 14
+  },
+  {
+   "code": "cnpmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Nepali)",
+   "chapters": 14
+  },
+  {
+   "code": "cormm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Odia)",
+   "chapters": 14
+  },
+  {
+   "code": "cpnmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Punjabi)",
+   "chapters": 14
+  },
+  {
+   "code": "csnmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Santhali)",
+   "chapters": 14
+  },
+  {
+   "code": "ctmmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Tamil)",
+   "chapters": 14
+  },
+  {
+   "code": "ctlmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Telugu)",
+   "chapters": 14
+  },
+  {
+   "code": "cskmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Sanskrit)",
+   "chapters": 14
+  },
+  {
+   "code": "cmrmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Marathi)",
+   "chapters": 14
+  },
+  {
+   "code": "ckomm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Konkani)",
+   "chapters": 14
+  },
+  {
+   "code": "csimm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Sindhi)",
+   "chapters": 14
+  },
+  {
+   "code": "cksmm1",
+   "cls": 3,
+   "subject": "Mathematics",
+   "title": "Maths Mela (Kashmiri)",
+   "chapters": 14
+  },
+  {
+   "code": "chve1",
+   "cls": 3,
+   "subject": "Hindi",
+   "title": "Veena",
+   "chapters": 18
+  },
+  {
+   "code": "cust1",
+   "cls": 3,
+   "subject": "Urdu",
+   "title": "Sitar",
+   "chapters": 19
+  },
+  {
+   "code": "cesa1",
+   "cls": 3,
+   "subject": "English",
+   "title": "Santoor",
+   "chapters": 12
+  },
+  {
+   "code": "ceev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World",
+   "chapters": 12
+  },
+  {
+   "code": "chev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Hamara Adhbhut Sansar",
+   "chapters": 12
+  },
+  {
+   "code": "cuev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Hamari Hairat Angez Duniya",
+   "chapters": 12
+  },
+  {
+   "code": "cbnev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Bengali)",
+   "chapters": 12
+  },
+  {
+   "code": "corev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Odia)",
+   "chapters": 12
+  },
+  {
+   "code": "cmrev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Marathi)",
+   "chapters": 12
+  },
+  {
+   "code": "cnpev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Nepali)",
+   "chapters": 12
+  },
+  {
+   "code": "ctlev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Telugu)",
+   "chapters": 12
+  },
+  {
+   "code": "cgjev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Gujrati)",
+   "chapters": 12
+  },
+  {
+   "code": "cmnev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Manipuri)",
+   "chapters": 12
+  },
+  {
+   "code": "cskev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Sanskrit)",
+   "chapters": 12
+  },
+  {
+   "code": "casev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Assamese)",
+   "chapters": 12
+  },
+  {
+   "code": "cbdev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Bodo)",
+   "chapters": 12
+  },
+  {
+   "code": "cpnev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Punjabi)",
+   "chapters": 12
+  },
+  {
+   "code": "cmlev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Malayalam)",
+   "chapters": 12
+  },
+  {
+   "code": "cmtev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Maithili)",
+   "chapters": 12
+  },
+  {
+   "code": "cdgev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Dogri)",
+   "chapters": 12
+  },
+  {
+   "code": "cknev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Kannada)",
+   "chapters": 12
+  },
+  {
+   "code": "csnev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Santhali)",
+   "chapters": 12
+  },
+  {
+   "code": "ctmev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Tamil)",
+   "chapters": 12
+  },
+  {
+   "code": "csiev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Sindhi)",
+   "chapters": 12
+  },
+  {
+   "code": "cksev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Kashmiri)",
+   "chapters": 12
+  },
+  {
+   "code": "ckoev1",
+   "cls": 3,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Konkani)",
+   "chapters": 12
+  },
+  {
+   "code": "cebu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I",
+   "chapters": 20
+  },
+  {
+   "code": "chbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Hindi)",
+   "chapters": 20
+  },
+  {
+   "code": "cubu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Urdu)",
+   "chapters": 20
+  },
+  {
+   "code": "cbnbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Bengali)",
+   "chapters": 20
+  },
+  {
+   "code": "cmtbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Maithili)",
+   "chapters": 20
+  },
+  {
+   "code": "cmnbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Manipuri)",
+   "chapters": 20
+  },
+  {
+   "code": "cmrbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Marathi)",
+   "chapters": 20
+  },
+  {
+   "code": "cnpbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Nepali)",
+   "chapters": 20
+  },
+  {
+   "code": "cpnbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Punjabi)",
+   "chapters": 20
+  },
+  {
+   "code": "cbdbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Bodo)",
+   "chapters": 20
+  },
+  {
+   "code": "cgjbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Gujarati)",
+   "chapters": 20
+  },
+  {
+   "code": "cdgbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Dogri)",
+   "chapters": 20
+  },
+  {
+   "code": "ckobu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Konkani)",
+   "chapters": 20
+  },
+  {
+   "code": "csnbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Santhali)",
+   "chapters": 20
+  },
+  {
+   "code": "ctmbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Tamil)",
+   "chapters": 20
+  },
+  {
+   "code": "ctlbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Telugu)",
+   "chapters": 20
+  },
+  {
+   "code": "casbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Assamese)",
+   "chapters": 20
+  },
+  {
+   "code": "cknbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Kannada)",
+   "chapters": 20
+  },
+  {
+   "code": "cskbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Sanskrit)",
+   "chapters": 20
+  },
+  {
+   "code": "cmlbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Malayalam)",
+   "chapters": 20
+  },
+  {
+   "code": "corbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Odia)",
+   "chapters": 20
+  },
+  {
+   "code": "csibu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Sindhi)",
+   "chapters": 20
+  },
+  {
+   "code": "cksbu1",
+   "cls": 3,
+   "subject": "Arts",
+   "title": "Bansuri I (Kashmiri)",
+   "chapters": 20
+  },
+  {
+   "code": "ceky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga",
+   "chapters": 7
+  },
+  {
+   "code": "chky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Hindi)",
+   "chapters": 7
+  },
+  {
+   "code": "cmlky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Malayalam)",
+   "chapters": 7
+  },
+  {
+   "code": "cbnky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Bengali)",
+   "chapters": 7
+  },
+  {
+   "code": "cgjky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Gujarati)",
+   "chapters": 7
+  },
+  {
+   "code": "cknky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Kannada)",
+   "chapters": 7
+  },
+  {
+   "code": "ckoky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Konkani)",
+   "chapters": 7
+  },
+  {
+   "code": "cmnky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Manipuri)",
+   "chapters": 7
+  },
+  {
+   "code": "cnpky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Nepali)",
+   "chapters": 7
+  },
+  {
+   "code": "corky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Odia)",
+   "chapters": 7
+  },
+  {
+   "code": "casky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Assamese)",
+   "chapters": 7
+  },
+  {
+   "code": "cdgky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Dogri)",
+   "chapters": 7
+  },
+  {
+   "code": "cpnky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Punjabi)",
+   "chapters": 7
+  },
+  {
+   "code": "cskky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Sanskrit)",
+   "chapters": 7
+  },
+  {
+   "code": "csnky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Santhali)",
+   "chapters": 7
+  },
+  {
+   "code": "ctmky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Tamil)",
+   "chapters": 7
+  },
+  {
+   "code": "cmrky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Marathi)",
+   "chapters": 7
+  },
+  {
+   "code": "cbdky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Bodo)",
+   "chapters": 7
+  },
+  {
+   "code": "ctlky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Telugu)",
+   "chapters": 7
+  },
+  {
+   "code": "cmtky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Maithili)",
+   "chapters": 7
+  },
+  {
+   "code": "cuky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Urdu)",
+   "chapters": 7
+  },
+  {
+   "code": "csiky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Sindhi)",
+   "chapters": 7
+  },
+  {
+   "code": "cksky1",
+   "cls": 3,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Kashmiri)",
+   "chapters": 7
+  },
+  {
+   "code": "demh1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela",
+   "chapters": 14
+  },
+  {
+   "code": "dhmh1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Ganit Mela",
+   "chapters": 14
+  },
+  {
+   "code": "duri1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Riyazi Mela",
+   "chapters": 14
+  },
+  {
+   "code": "demm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela",
+   "chapters": 14
+  },
+  {
+   "code": "dhmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Ganit Mela",
+   "chapters": 14
+  },
+  {
+   "code": "dumm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Riyazi Mela",
+   "chapters": 14
+  },
+  {
+   "code": "dmtmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Maithili)",
+   "chapters": 14
+  },
+  {
+   "code": "dpnmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Punjabi)",
+   "chapters": 14
+  },
+  {
+   "code": "dgjmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Gujarati)",
+   "chapters": 14
+  },
+  {
+   "code": "ddgmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Dogri)",
+   "chapters": 14
+  },
+  {
+   "code": "dnpmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Nepali)",
+   "chapters": 14
+  },
+  {
+   "code": "dmnmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Manipuri)",
+   "chapters": 14
+  },
+  {
+   "code": "dasmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Assamese)",
+   "chapters": 14
+  },
+  {
+   "code": "dsimm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Sindhi)",
+   "chapters": 14
+  },
+  {
+   "code": "dormm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Odia)",
+   "chapters": 14
+  },
+  {
+   "code": "dbdmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Bodo)",
+   "chapters": 14
+  },
+  {
+   "code": "dbnmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Bengali)",
+   "chapters": 14
+  },
+  {
+   "code": "dmrmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Marathi)",
+   "chapters": 14
+  },
+  {
+   "code": "dknmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Kannada)",
+   "chapters": 14
+  },
+  {
+   "code": "dmlmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Malayalam)",
+   "chapters": 14
+  },
+  {
+   "code": "dskmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Sanskrit)",
+   "chapters": 14
+  },
+  {
+   "code": "dtmmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Tamil)",
+   "chapters": 14
+  },
+  {
+   "code": "dsnmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Santhali)",
+   "chapters": 14
+  },
+  {
+   "code": "dtlmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Telugu)",
+   "chapters": 14
+  },
+  {
+   "code": "dkomm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Konkani)",
+   "chapters": 14
+  },
+  {
+   "code": "dksmm1",
+   "cls": 4,
+   "subject": "Mathematics",
+   "title": "Math Mela (Kashmiri)",
+   "chapters": 14
+  },
+  {
+   "code": "dhhn1",
+   "cls": 4,
+   "subject": "Hindi",
+   "title": "Veena",
+   "chapters": 14
+  },
+  {
+   "code": "dhve1",
+   "cls": 4,
+   "subject": "Hindi",
+   "title": "Veena",
+   "chapters": 13
+  },
+  {
+   "code": "deap1",
+   "cls": 4,
+   "subject": "Environmental Studies",
+   "title": "Looking Around(EVS)",
+   "chapters": 27
+  },
+  {
+   "code": "dhap1",
+   "cls": 4,
+   "subject": "Environmental Studies",
+   "title": "Aas Paas",
+   "chapters": 27
+  },
+  {
+   "code": "duap1",
+   "cls": 4,
+   "subject": "Environmental Studies",
+   "title": "Aas Paas(Urdu)",
+   "chapters": 27
+  },
+  {
+   "code": "deev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World",
+   "chapters": 10
+  },
+  {
+   "code": "dhev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Hamara Adhbhut Sansar",
+   "chapters": 10
+  },
+  {
+   "code": "duev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Hamari Hairatangez Duniya",
+   "chapters": 10
+  },
+  {
+   "code": "dpev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Punjabi)",
+   "chapters": 10
+  },
+  {
+   "code": "dgjev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Gujarati)",
+   "chapters": 10
+  },
+  {
+   "code": "dknev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Kannada)",
+   "chapters": 10
+  },
+  {
+   "code": "dskev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Sanskrit)",
+   "chapters": 10
+  },
+  {
+   "code": "dkoev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Konkani)",
+   "chapters": 10
+  },
+  {
+   "code": "dbnev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Bengali)",
+   "chapters": 10
+  },
+  {
+   "code": "dorev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Odia)",
+   "chapters": 10
+  },
+  {
+   "code": "dmrev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Marathi)",
+   "chapters": 10
+  },
+  {
+   "code": "dmlev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Malayalam)",
+   "chapters": 10
+  },
+  {
+   "code": "dbdev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Bodo)",
+   "chapters": 10
+  },
+  {
+   "code": "dnpev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Nepali)",
+   "chapters": 10
+  },
+  {
+   "code": "dasev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Assamese)",
+   "chapters": 10
+  },
+  {
+   "code": "ddgev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Dogri)",
+   "chapters": 10
+  },
+  {
+   "code": "dmnev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Manipuri)",
+   "chapters": 10
+  },
+  {
+   "code": "dtmev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Tamil)",
+   "chapters": 10
+  },
+  {
+   "code": "dksev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Kashmiri)",
+   "chapters": 10
+  },
+  {
+   "code": "dtlev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Telugu)",
+   "chapters": 10
+  },
+  {
+   "code": "dsiev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Sindhi)",
+   "chapters": 10
+  },
+  {
+   "code": "dsnev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Santhali)",
+   "chapters": 10
+  },
+  {
+   "code": "dmtev1",
+   "cls": 4,
+   "subject": "The World Around Us",
+   "title": "Our Wondrous World (Maithili)",
+   "chapters": 10
+  },
+  {
+   "code": "deen1",
+   "cls": 4,
+   "subject": "English",
+   "title": "Santoor",
+   "chapters": 9
+  },
+  {
+   "code": "desa1",
+   "cls": 4,
+   "subject": "English",
+   "title": "Santoor",
+   "chapters": 12
+  },
+  {
+   "code": "debu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri",
+   "chapters": 18
+  },
+  {
+   "code": "dhbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Hindi)",
+   "chapters": 18
+  },
+  {
+   "code": "dubu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Urdu)",
+   "chapters": 18
+  },
+  {
+   "code": "dorbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Odia)",
+   "chapters": 18
+  },
+  {
+   "code": "dgjbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Gujarati)",
+   "chapters": 18
+  },
+  {
+   "code": "dpnbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Punjabi)",
+   "chapters": 18
+  },
+  {
+   "code": "dsibu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Sindhi)",
+   "chapters": 18
+  },
+  {
+   "code": "dtmbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Tamil)",
+   "chapters": 18
+  },
+  {
+   "code": "dbdbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Bodo)",
+   "chapters": 18
+  },
+  {
+   "code": "dnpbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Nepali)",
+   "chapters": 18
+  },
+  {
+   "code": "dkobu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Konkani)",
+   "chapters": 18
+  },
+  {
+   "code": "dasbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Assamese)",
+   "chapters": 18
+  },
+  {
+   "code": "dbnbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Bengali)",
+   "chapters": 18
+  },
+  {
+   "code": "ddgbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Dogri)",
+   "chapters": 18
+  },
+  {
+   "code": "dmnbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Manipuri)",
+   "chapters": 18
+  },
+  {
+   "code": "dskbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Sanskrit)",
+   "chapters": 18
+  },
+  {
+   "code": "dmlbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Malayalam)",
+   "chapters": 18
+  },
+  {
+   "code": "dknbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Kannada)",
+   "chapters": 18
+  },
+  {
+   "code": "dksbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Kashmiri)",
+   "chapters": 18
+  },
+  {
+   "code": "dmtbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Maithili)",
+   "chapters": 18
+  },
+  {
+   "code": "dmrbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Marathi)",
+   "chapters": 18
+  },
+  {
+   "code": "dsnbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Santhali)",
+   "chapters": 18
+  },
+  {
+   "code": "dtlbu1",
+   "cls": 4,
+   "subject": "Arts",
+   "title": "Bansuri I (Telugu)",
+   "chapters": 18
+  },
+  {
+   "code": "deky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga",
+   "chapters": 3
+  },
+  {
+   "code": "dhky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Hindi)",
+   "chapters": 3
+  },
+  {
+   "code": "dorky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Odia)",
+   "chapters": 3
+  },
+  {
+   "code": "dgjky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Gujarati)",
+   "chapters": 3
+  },
+  {
+   "code": "dbnky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Bengali)",
+   "chapters": 3
+  },
+  {
+   "code": "dasky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Assamese)",
+   "chapters": 3
+  },
+  {
+   "code": "dtmky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Tamil)",
+   "chapters": 3
+  },
+  {
+   "code": "dpnky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Punjabi)",
+   "chapters": 3
+  },
+  {
+   "code": "dmrky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Marathi)",
+   "chapters": 3
+  },
+  {
+   "code": "dtlky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Telugu)",
+   "chapters": 3
+  },
+  {
+   "code": "ddgky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Dogri)",
+   "chapters": 3
+  },
+  {
+   "code": "dknky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Kannada)",
+   "chapters": 3
+  },
+  {
+   "code": "dnpky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Nepali)",
+   "chapters": 3
+  },
+  {
+   "code": "dskky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Sanskrit)",
+   "chapters": 3
+  },
+  {
+   "code": "dksky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Kashmiri)",
+   "chapters": 3
+  },
+  {
+   "code": "dmlky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Malayalam)",
+   "chapters": 3
+  },
+  {
+   "code": "dmnky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Manipuri)",
+   "chapters": 3
+  },
+  {
+   "code": "dbdky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Bodo)",
+   "chapters": 3
+  },
+  {
+   "code": "dmtky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Maithili)",
+   "chapters": 3
+  },
+  {
+   "code": "dkoky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Konkani)",
+   "chapters": 3
+  },
+  {
+   "code": "dsiky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Sindhi)",
+   "chapters": 3
+  },
+  {
+   "code": "dsnky1",
+   "cls": 4,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga (Santhali)",
+   "chapters": 3
+  },
+  {
+   "code": "dulb1",
+   "cls": 4,
+   "subject": "Urdu",
+   "title": "Ibtedai Urdu IV",
+   "chapters": 22
+  },
+  {
+   "code": "dust1",
+   "cls": 4,
+   "subject": "Urdu",
+   "title": "Sitaar",
+   "chapters": 14
+  },
+  {
+   "code": "eemm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela",
+   "chapters": 15
+  },
+  {
+   "code": "ehmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Ganit Mela",
+   "chapters": 15
+  },
+  {
+   "code": "eumm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Riyazi Mela",
+   "chapters": 15
+  },
+  {
+   "code": "etmmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Tamil)",
+   "chapters": 15
+  },
+  {
+   "code": "emrmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Marathi)",
+   "chapters": 15
+  },
+  {
+   "code": "eormm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Odia)",
+   "chapters": 15
+  },
+  {
+   "code": "epnmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Punjabi)",
+   "chapters": 15
+  },
+  {
+   "code": "emnmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Manipuri)",
+   "chapters": 15
+  },
+  {
+   "code": "eknmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Kannada)",
+   "chapters": 15
+  },
+  {
+   "code": "enpmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Nepali)",
+   "chapters": 15
+  },
+  {
+   "code": "ekomm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Konkani)",
+   "chapters": 15
+  },
+  {
+   "code": "easmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Assamese)",
+   "chapters": 15
+  },
+  {
+   "code": "ebdmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Bodo)",
+   "chapters": 15
+  },
+  {
+   "code": "ebnmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Bengali)",
+   "chapters": 15
+  },
+  {
+   "code": "edgmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Dogri)",
+   "chapters": 15
+  },
+  {
+   "code": "emlmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Malayalam)",
+   "chapters": 15
+  },
+  {
+   "code": "etlmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Telugu)",
+   "chapters": 15
+  },
+  {
+   "code": "eksmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Kashmiri)",
+   "chapters": 15
+  },
+  {
+   "code": "egjmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Gujarati)",
+   "chapters": 15
+  },
+  {
+   "code": "esimm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Sindhi)",
+   "chapters": 15
+  },
+  {
+   "code": "esnmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Santhali)",
+   "chapters": 15
+  },
+  {
+   "code": "emtmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Maithili)",
+   "chapters": 15
+  },
+  {
+   "code": "eskmm1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Mela (Sanskrit)",
+   "chapters": 15
+  },
+  {
+   "code": "ehve1",
+   "cls": 5,
+   "subject": "Hindi",
+   "title": "Veena",
+   "chapters": 12
+  },
+  {
+   "code": "eesa1",
+   "cls": 5,
+   "subject": "English",
+   "title": "Santoor",
+   "chapters": 10
+  },
+  {
+   "code": "eeev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World",
+   "chapters": 10
+  },
+  {
+   "code": "ehev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Hamara Adbhut Sansar",
+   "chapters": 10
+  },
+  {
+   "code": "euev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Hamari Hairatangez Duniya",
+   "chapters": 10
+  },
+  {
+   "code": "eorev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Odia)",
+   "chapters": 10
+  },
+  {
+   "code": "egjev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Gujarati)",
+   "chapters": 10
+  },
+  {
+   "code": "esnev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Santhali)",
+   "chapters": 10
+  },
+  {
+   "code": "edgev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Dogri)",
+   "chapters": 10
+  },
+  {
+   "code": "emlev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Malayalam)",
+   "chapters": 10
+  },
+  {
+   "code": "eskev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Sanskrit)",
+   "chapters": 10
+  },
+  {
+   "code": "ebnev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Bengali)",
+   "chapters": 10
+  },
+  {
+   "code": "enpev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Nepali)",
+   "chapters": 10
+  },
+  {
+   "code": "eknev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Kannada)",
+   "chapters": 10
+  },
+  {
+   "code": "epnev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Punjabi)",
+   "chapters": 10
+  },
+  {
+   "code": "etmev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Tamil)",
+   "chapters": 10
+  },
+  {
+   "code": "emnev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Manipuri)",
+   "chapters": 10
+  },
+  {
+   "code": "emrev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Marathi)",
+   "chapters": 10
+  },
+  {
+   "code": "etlev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Telugu)",
+   "chapters": 10
+  },
+  {
+   "code": "easev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Assamese)",
+   "chapters": 10
+  },
+  {
+   "code": "eksev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Kashmiri)",
+   "chapters": 10
+  },
+  {
+   "code": "ebdev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Bodo)",
+   "chapters": 10
+  },
+  {
+   "code": "emtev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Maithili)",
+   "chapters": 10
+  },
+  {
+   "code": "ekoev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Konkani)",
+   "chapters": 10
+  },
+  {
+   "code": "esiev1",
+   "cls": 5,
+   "subject": "The World Around Us",
+   "title": "Our Wonderous World (Sindhi)",
+   "chapters": 10
+  },
+  {
+   "code": "eebu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri",
+   "chapters": 19
+  },
+  {
+   "code": "ehbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Hindi)",
+   "chapters": 19
+  },
+  {
+   "code": "eubu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Urdu)",
+   "chapters": 19
+  },
+  {
+   "code": "egjbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Gujarati)",
+   "chapters": 19
+  },
+  {
+   "code": "emtbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Maithili)",
+   "chapters": 19
+  },
+  {
+   "code": "eorbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Odia)",
+   "chapters": 19
+  },
+  {
+   "code": "epnbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Punjabi)",
+   "chapters": 19
+  },
+  {
+   "code": "eknbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Kannada)",
+   "chapters": 19
+  },
+  {
+   "code": "ebnbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Bengali)",
+   "chapters": 19
+  },
+  {
+   "code": "edgbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Dogri)",
+   "chapters": 19
+  },
+  {
+   "code": "etmbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Tamil)",
+   "chapters": 19
+  },
+  {
+   "code": "eksbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Kashmiri)",
+   "chapters": 19
+  },
+  {
+   "code": "enpbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Nepali)",
+   "chapters": 19
+  },
+  {
+   "code": "easbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Assamese)",
+   "chapters": 19
+  },
+  {
+   "code": "eskbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Sanskrit)",
+   "chapters": 19
+  },
+  {
+   "code": "emrbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Marathi)",
+   "chapters": 19
+  },
+  {
+   "code": "esibu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Sindhi)",
+   "chapters": 19
+  },
+  {
+   "code": "etlbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Telugu)",
+   "chapters": 19
+  },
+  {
+   "code": "emnbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Manipuri)",
+   "chapters": 19
+  },
+  {
+   "code": "emlbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Malayalam)",
+   "chapters": 19
+  },
+  {
+   "code": "ebdbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Bodo)",
+   "chapters": 19
+  },
+  {
+   "code": "esnbu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Santhali)",
+   "chapters": 19
+  },
+  {
+   "code": "ekobu1",
+   "cls": 5,
+   "subject": "Arts",
+   "title": "Bansuri (Konkani)",
+   "chapters": 19
+  },
+  {
+   "code": "eeky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga",
+   "chapters": 3
+  },
+  {
+   "code": "eorky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Odia)",
+   "chapters": 3
+  },
+  {
+   "code": "epnky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Punjabi)",
+   "chapters": 3
+  },
+  {
+   "code": "eknky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Kannada)",
+   "chapters": 3
+  },
+  {
+   "code": "ebnky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Bengali)",
+   "chapters": 3
+  },
+  {
+   "code": "etmky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Tamil)",
+   "chapters": 3
+  },
+  {
+   "code": "enpky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Nepali)",
+   "chapters": 3
+  },
+  {
+   "code": "emtky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Maithili)",
+   "chapters": 3
+  },
+  {
+   "code": "emnky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Manipuri)",
+   "chapters": 3
+  },
+  {
+   "code": "etlky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Telugu)",
+   "chapters": 3
+  },
+  {
+   "code": "egjky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Gujarati)",
+   "chapters": 3
+  },
+  {
+   "code": "easky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Assamese)",
+   "chapters": 3
+  },
+  {
+   "code": "ekoky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Sanskrit)",
+   "chapters": 3
+  },
+  {
+   "code": "eskky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Sanskrit)",
+   "chapters": 3
+  },
+  {
+   "code": "ebdky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Bodo)",
+   "chapters": 3
+  },
+  {
+   "code": "edgky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Dogri)",
+   "chapters": 3
+  },
+  {
+   "code": "eksky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Kashmiri)",
+   "chapters": 3
+  },
+  {
+   "code": "emrky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Marathi)",
+   "chapters": 3
+  },
+  {
+   "code": "esnky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Santhali)",
+   "chapters": 3
+  },
+  {
+   "code": "esiky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Sindhi)",
+   "chapters": 3
+  },
+  {
+   "code": "emlky1",
+   "cls": 5,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yoga(Malayalam)",
+   "chapters": 3
+  },
+  {
+   "code": "eust1",
+   "cls": 5,
+   "subject": "Urdu",
+   "title": "Sitaar",
+   "chapters": 18
+  },
+  {
+   "code": "eemh1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Math Magic",
+   "chapters": 14
+  },
+  {
+   "code": "ehmh1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Ganit",
+   "chapters": 14
+  },
+  {
+   "code": "euma1",
+   "cls": 5,
+   "subject": "Mathematics",
+   "title": "Riyazi Ka Jadoo(Urdu)",
+   "chapters": 14
+  },
+  {
+   "code": "ehhn1",
+   "cls": 5,
+   "subject": "Hindi",
+   "title": "Rimjhim",
+   "chapters": 18
+  },
+  {
+   "code": "eeen1",
+   "cls": 5,
+   "subject": "English",
+   "title": "Marigold",
+   "chapters": 10
+  },
+  {
+   "code": "ehap1",
+   "cls": 5,
+   "subject": "Environmental Studies",
+   "title": "Aas Pass",
+   "chapters": 22
+  },
+  {
+   "code": "eeap1",
+   "cls": 5,
+   "subject": "Environmental Studies",
+   "title": "Looking Around",
+   "chapters": 22
+  },
+  {
+   "code": "eulb1",
+   "cls": 5,
+   "subject": "Urdu",
+   "title": "Ibtedai Urdu Class V",
+   "chapters": 22
+  },
+  {
+   "code": "fhml1",
+   "cls": 6,
+   "subject": "Hindi",
+   "title": "Malhar",
+   "chapters": 13
+  },
+  {
+   "code": "fekb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh",
+   "chapters": 6
+  },
+  {
+   "code": "fhkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Hindi)",
+   "chapters": 6
+  },
+  {
+   "code": "fbnkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Bengali)",
+   "chapters": 6
+  },
+  {
+   "code": "fbdkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Bodo)",
+   "chapters": 6
+  },
+  {
+   "code": "fdgkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Dogri)",
+   "chapters": 6
+  },
+  {
+   "code": "fkokb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Konkani)",
+   "chapters": 6
+  },
+  {
+   "code": "forkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Odia)",
+   "chapters": 6
+  },
+  {
+   "code": "fpnkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Punjabi)",
+   "chapters": 6
+  },
+  {
+   "code": "fmlkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Malayalam)",
+   "chapters": 6
+  },
+  {
+   "code": "fknkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Kannada)",
+   "chapters": 6
+  },
+  {
+   "code": "fmnkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Manipuri)",
+   "chapters": 6
+  },
+  {
+   "code": "ftmkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Tamil)",
+   "chapters": 6
+  },
+  {
+   "code": "fgjkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Gujarati)",
+   "chapters": 6
+  },
+  {
+   "code": "fmtkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Maithili)",
+   "chapters": 6
+  },
+  {
+   "code": "faskb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Assamese)",
+   "chapters": 6
+  },
+  {
+   "code": "fnpkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Nepali)",
+   "chapters": 6
+  },
+  {
+   "code": "fskkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Sanskrit)",
+   "chapters": 6
+  },
+  {
+   "code": "fkskb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Kashmiri)",
+   "chapters": 6
+  },
+  {
+   "code": "fmrkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Marathi)",
+   "chapters": 6
+  },
+  {
+   "code": "ftlkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Telugu)",
+   "chapters": 6
+  },
+  {
+   "code": "fsnkb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Santhali)",
+   "chapters": 6
+  },
+  {
+   "code": "fsikb1",
+   "cls": 6,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Sindhi)",
+   "chapters": 6
+  },
+  {
+   "code": "feky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra",
+   "chapters": 5
+  },
+  {
+   "code": "fhky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Hindi)",
+   "chapters": 5
+  },
+  {
+   "code": "fbnky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Bengali)",
+   "chapters": 5
+  },
+  {
+   "code": "fpnky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Punjabi)",
+   "chapters": 5
+  },
+  {
+   "code": "fasky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Assamese)",
+   "chapters": 5
+  },
+  {
+   "code": "ftmky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Tamil)",
+   "chapters": 5
+  },
+  {
+   "code": "fnpky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Nepali)",
+   "chapters": 5
+  },
+  {
+   "code": "forky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Odia)",
+   "chapters": 5
+  },
+  {
+   "code": "fdgky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Dogri)",
+   "chapters": 5
+  },
+  {
+   "code": "ftlky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Telugu)",
+   "chapters": 5
+  },
+  {
+   "code": "fkoky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Konkani)",
+   "chapters": 5
+  },
+  {
+   "code": "fknky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Kannada)",
+   "chapters": 5
+  },
+  {
+   "code": "fmlky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Malayalam)",
+   "chapters": 5
+  },
+  {
+   "code": "fbdky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Bodo)",
+   "chapters": 5
+  },
+  {
+   "code": "fksky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Kashmiri)",
+   "chapters": 5
+  },
+  {
+   "code": "fmnky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Manipuri)",
+   "chapters": 5
+  },
+  {
+   "code": "fmrky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Marathi)",
+   "chapters": 5
+  },
+  {
+   "code": "fskky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Sanskrit)",
+   "chapters": 5
+  },
+  {
+   "code": "fsnky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Santhali)",
+   "chapters": 5
+  },
+  {
+   "code": "fsiky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Sindhi)",
+   "chapters": 5
+  },
+  {
+   "code": "fmtky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Maithili)",
+   "chapters": 5
+  },
+  {
+   "code": "fgjky1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Gujarati)",
+   "chapters": 5
+  },
+  {
+   "code": "fukl1",
+   "cls": 6,
+   "subject": "Physical Education and Well Being",
+   "title": "Jismani Taleem aur Tandurusti",
+   "chapters": 5
+  },
+  {
+   "code": "fepr1",
+   "cls": 6,
+   "subject": "English",
+   "title": "Poorvi",
+   "chapters": 5
+  },
+  {
+   "code": "fegp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash",
+   "chapters": 10
+  },
+  {
+   "code": "fhgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Hindi)",
+   "chapters": 10
+  },
+  {
+   "code": "forgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Odia)",
+   "chapters": 10
+  },
+  {
+   "code": "fbdgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Bodo)",
+   "chapters": 10
+  },
+  {
+   "code": "fmlgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Malayalam)",
+   "chapters": 10
+  },
+  {
+   "code": "fpngp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Punjabi)",
+   "chapters": 10
+  },
+  {
+   "code": "fskgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Sanskrit)",
+   "chapters": 10
+  },
+  {
+   "code": "fkngp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Kannada)",
+   "chapters": 10
+  },
+  {
+   "code": "ftmgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Tamil)",
+   "chapters": 10
+  },
+  {
+   "code": "fmrgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Marathi)",
+   "chapters": 10
+  },
+  {
+   "code": "fbngp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Bengali)",
+   "chapters": 10
+  },
+  {
+   "code": "ftlgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Telugu)",
+   "chapters": 10
+  },
+  {
+   "code": "fmtgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Maithili)",
+   "chapters": 10
+  },
+  {
+   "code": "fdggp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Dogri)",
+   "chapters": 10
+  },
+  {
+   "code": "fnpgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Nepali)",
+   "chapters": 10
+  },
+  {
+   "code": "fugp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Urdu)",
+   "chapters": 10
+  },
+  {
+   "code": "fasgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Assamese)",
+   "chapters": 10
+  },
+  {
+   "code": "fgjgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Gujarati)",
+   "chapters": 10
+  },
+  {
+   "code": "fmngp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Manipuri)",
+   "chapters": 10
+  },
+  {
+   "code": "fkogp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Konkani)",
+   "chapters": 10
+  },
+  {
+   "code": "fsngp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Santhali)",
+   "chapters": 10
+  },
+  {
+   "code": "fsigp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Sindhi)",
+   "chapters": 10
+  },
+  {
+   "code": "fksgp1",
+   "cls": 6,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash (Kashmiri)",
+   "chapters": 10
+  },
+  {
+   "code": "fees1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond",
+   "chapters": 14
+  },
+  {
+   "code": "fhes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Samaj Ka Aadhyan: Bharat or uske aage",
+   "chapters": 14
+  },
+  {
+   "code": "fknes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Kannada)",
+   "chapters": 14
+  },
+  {
+   "code": "fkses1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Kashmiri)",
+   "chapters": 14
+  },
+  {
+   "code": "fores1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Odia)",
+   "chapters": 14
+  },
+  {
+   "code": "fmnes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Manipuri)",
+   "chapters": 14
+  },
+  {
+   "code": "fmres1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Marathi)",
+   "chapters": 14
+  },
+  {
+   "code": "fpnes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Punjabi)",
+   "chapters": 14
+  },
+  {
+   "code": "fdges1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Dogri)",
+   "chapters": 14
+  },
+  {
+   "code": "fgjes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Gujrati)",
+   "chapters": 14
+  },
+  {
+   "code": "fmles1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Malayalam)",
+   "chapters": 14
+  },
+  {
+   "code": "fskes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Sanskrit)",
+   "chapters": 14
+  },
+  {
+   "code": "fbnes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Bengali)",
+   "chapters": 14
+  },
+  {
+   "code": "fbdes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Bodo)",
+   "chapters": 14
+  },
+  {
+   "code": "fmtes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Maithili)",
+   "chapters": 14
+  },
+  {
+   "code": "fnpes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Nepali)",
+   "chapters": 14
+  },
+  {
+   "code": "ftmes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Tamil)",
+   "chapters": 14
+  },
+  {
+   "code": "ftles1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Telugu)",
+   "chapters": 14
+  },
+  {
+   "code": "fues1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Muashre Ki Daryaft Hindustan aur Us Se Aage (Urdu)",
+   "chapters": 14
+  },
+  {
+   "code": "fsnes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Santhali)",
+   "chapters": 14
+  },
+  {
+   "code": "fases1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Assamese)",
+   "chapters": 14
+  },
+  {
+   "code": "fkoes1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Konkani)",
+   "chapters": 14
+  },
+  {
+   "code": "fsies1",
+   "cls": 6,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond (Sindhi)",
+   "chapters": 14
+  },
+  {
+   "code": "fsde1",
+   "cls": 6,
+   "subject": "Sanskrit",
+   "title": "Deepakam",
+   "chapters": 16
+  },
+  {
+   "code": "fecu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity",
+   "chapters": 12
+  },
+  {
+   "code": "fhcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Jigyasa",
+   "chapters": 12
+  },
+  {
+   "code": "fucu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Tajassus",
+   "chapters": 12
+  },
+  {
+   "code": "fmlcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Malayalam)",
+   "chapters": 12
+  },
+  {
+   "code": "ftmcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Tamil)",
+   "chapters": 12
+  },
+  {
+   "code": "fkncu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Kannada)",
+   "chapters": 12
+  },
+  {
+   "code": "fmtcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Maithili)",
+   "chapters": 12
+  },
+  {
+   "code": "fpncu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Punjabi)",
+   "chapters": 12
+  },
+  {
+   "code": "fbncu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Bengali)",
+   "chapters": 12
+  },
+  {
+   "code": "forcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Odia)",
+   "chapters": 12
+  },
+  {
+   "code": "fkocu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Konkani)",
+   "chapters": 12
+  },
+  {
+   "code": "fmncu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Manipuri)",
+   "chapters": 12
+  },
+  {
+   "code": "fnpcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Nepali)",
+   "chapters": 12
+  },
+  {
+   "code": "fskcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Sanskrit)",
+   "chapters": 12
+  },
+  {
+   "code": "ftlcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Telugu)",
+   "chapters": 12
+  },
+  {
+   "code": "fascu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Assamese)",
+   "chapters": 12
+  },
+  {
+   "code": "fmrcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Marathi)",
+   "chapters": 12
+  },
+  {
+   "code": "fbdcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Bodo)",
+   "chapters": 12
+  },
+  {
+   "code": "fdgcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Dogri)",
+   "chapters": 12
+  },
+  {
+   "code": "fgjcu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Gujarati)",
+   "chapters": 12
+  },
+  {
+   "code": "fsncu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Santhali)",
+   "chapters": 12
+  },
+  {
+   "code": "fkscu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Kashmiri)",
+   "chapters": 12
+  },
+  {
+   "code": "fsicu1",
+   "cls": 6,
+   "subject": "Science",
+   "title": "Curiosity (Sindhi)",
+   "chapters": 12
+  },
+  {
+   "code": "fekr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I",
+   "chapters": 22
+  },
+  {
+   "code": "fhkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Hindi)",
+   "chapters": 22
+  },
+  {
+   "code": "fbnkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Bengali)",
+   "chapters": 22
+  },
+  {
+   "code": "fkokr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Konkani)",
+   "chapters": 22
+  },
+  {
+   "code": "fbdkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Bodo)",
+   "chapters": 22
+  },
+  {
+   "code": "fmtkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Maithili)",
+   "chapters": 22
+  },
+  {
+   "code": "fmnkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Manipuri)",
+   "chapters": 22
+  },
+  {
+   "code": "faskr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Assamese)",
+   "chapters": 22
+  },
+  {
+   "code": "fdgkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Dogri)",
+   "chapters": 22
+  },
+  {
+   "code": "forkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Odia)",
+   "chapters": 22
+  },
+  {
+   "code": "ftmkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Tamil)",
+   "chapters": 22
+  },
+  {
+   "code": "fgjkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Gujarati)",
+   "chapters": 22
+  },
+  {
+   "code": "fknkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Kannada)",
+   "chapters": 22
+  },
+  {
+   "code": "fmlkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Malayalam)",
+   "chapters": 22
+  },
+  {
+   "code": "fmrkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Marathi)",
+   "chapters": 22
+  },
+  {
+   "code": "fskkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Sanskrit)",
+   "chapters": 22
+  },
+  {
+   "code": "fnpkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Nepali)",
+   "chapters": 22
+  },
+  {
+   "code": "fpnkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Punjabi)",
+   "chapters": 22
+  },
+  {
+   "code": "ftlkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Telugu)",
+   "chapters": 22
+  },
+  {
+   "code": "fkskr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Kashmiri)",
+   "chapters": 22
+  },
+  {
+   "code": "fsikr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Sindhi)",
+   "chapters": 22
+  },
+  {
+   "code": "fsnkr1",
+   "cls": 6,
+   "subject": "Arts",
+   "title": "Kriti I (Santhali)",
+   "chapters": 22
+  },
+  {
+   "code": "fuky1",
+   "cls": 6,
+   "subject": "Urdu",
+   "title": "Khayal",
+   "chapters": 14
+  },
+  {
+   "code": "fpunjabi1",
+   "cls": 6,
+   "subject": "Punjabi",
+   "title": "Satluj",
+   "chapters": 19
+  },
+  {
+   "code": "fsanthali1",
+   "cls": 6,
+   "subject": "Santhali",
+   "title": "Sobornakha",
+   "chapters": 11
+  },
+  {
+   "code": "ftami1",
+   "cls": 6,
+   "subject": "Tamil",
+   "title": "Tamil",
+   "chapters": 13
+  },
+  {
+   "code": "fmaly1",
+   "cls": 6,
+   "subject": "Malayalam",
+   "title": "Malayalam",
+   "chapters": 10
+  },
+  {
+   "code": "fnepa1",
+   "cls": 6,
+   "subject": "Nepali",
+   "title": "Nepali",
+   "chapters": 13
+  },
+  {
+   "code": "fkannada1",
+   "cls": 6,
+   "subject": "Kannada",
+   "title": "Kannada",
+   "chapters": 11
+  },
+  {
+   "code": "fmargod1",
+   "cls": 6,
+   "subject": "Marathi",
+   "title": "Marathi",
+   "chapters": 10
+  },
+  {
+   "code": "gegp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash",
+   "chapters": 8
+  },
+  {
+   "code": "gegp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II",
+   "chapters": 7
+  },
+  {
+   "code": "ghgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Hindi)",
+   "chapters": 8
+  },
+  {
+   "code": "gugp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Urdu)",
+   "chapters": 8
+  },
+  {
+   "code": "ghgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Hindi)",
+   "chapters": 7
+  },
+  {
+   "code": "gbngp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Bengali)",
+   "chapters": 8
+  },
+  {
+   "code": "ggjgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Gujarati)",
+   "chapters": 8
+  },
+  {
+   "code": "gpngp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Punjabi)",
+   "chapters": 8
+  },
+  {
+   "code": "gnpgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Nepali)",
+   "chapters": 8
+  },
+  {
+   "code": "gdggp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Dogri)",
+   "chapters": 8
+  },
+  {
+   "code": "gtmgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Tamil)",
+   "chapters": 8
+  },
+  {
+   "code": "gtlgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Telugu)",
+   "chapters": 8
+  },
+  {
+   "code": "gmrgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Marathi)",
+   "chapters": 8
+  },
+  {
+   "code": "gkngp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Kannada)",
+   "chapters": 8
+  },
+  {
+   "code": "gbdgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Bodo)",
+   "chapters": 8
+  },
+  {
+   "code": "gorgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Odia)",
+   "chapters": 8
+  },
+  {
+   "code": "gasgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Assamese)",
+   "chapters": 8
+  },
+  {
+   "code": "gkogp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Konkani)",
+   "chapters": 8
+  },
+  {
+   "code": "gmngp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Manipuri)",
+   "chapters": 8
+  },
+  {
+   "code": "gskgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Sanskrit)",
+   "chapters": 8
+  },
+  {
+   "code": "gsigp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Sindhi)",
+   "chapters": 8
+  },
+  {
+   "code": "gksgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Kashmiri)",
+   "chapters": 8
+  },
+  {
+   "code": "gmtgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Maithili)",
+   "chapters": 8
+  },
+  {
+   "code": "gmlgp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash(Malayalam)",
+   "chapters": 8
+  },
+  {
+   "code": "gsngp1",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Gujarati)",
+   "chapters": 8
+  },
+  {
+   "code": "ggjgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Gujarati)",
+   "chapters": 7
+  },
+  {
+   "code": "gkngp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Kannada)",
+   "chapters": 7
+  },
+  {
+   "code": "gmrgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Marathi)",
+   "chapters": 7
+  },
+  {
+   "code": "gorgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Odia)",
+   "chapters": 7
+  },
+  {
+   "code": "gpngp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Punjabi)",
+   "chapters": 7
+  },
+  {
+   "code": "gasgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Assamese)",
+   "chapters": 7
+  },
+  {
+   "code": "gbngp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Bengali)",
+   "chapters": 7
+  },
+  {
+   "code": "gtmgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Tamil)",
+   "chapters": 7
+  },
+  {
+   "code": "gmlgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Malayalam)",
+   "chapters": 7
+  },
+  {
+   "code": "gtlgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Telugu)",
+   "chapters": 7
+  },
+  {
+   "code": "gdggp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Dogri)",
+   "chapters": 7
+  },
+  {
+   "code": "gbdgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Bodo)",
+   "chapters": 7
+  },
+  {
+   "code": "gnpgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Nepali)",
+   "chapters": 7
+  },
+  {
+   "code": "gsigp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Sindhi)",
+   "chapters": 7
+  },
+  {
+   "code": "gmngp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Manipuri)",
+   "chapters": 7
+  },
+  {
+   "code": "gmtgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Maithili)",
+   "chapters": 7
+  },
+  {
+   "code": "gkogp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Konkani)",
+   "chapters": 7
+  },
+  {
+   "code": "gskgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Sanskrit)",
+   "chapters": 7
+  },
+  {
+   "code": "gsngp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Santhali)",
+   "chapters": 7
+  },
+  {
+   "code": "gksgp2",
+   "cls": 7,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash II (Kashmiri)",
+   "chapters": 7
+  },
+  {
+   "code": "gekr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti",
+   "chapters": 20
+  },
+  {
+   "code": "ghkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Hindi)",
+   "chapters": 20
+  },
+  {
+   "code": "gbnkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Bengali)",
+   "chapters": 20
+  },
+  {
+   "code": "gpnkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Punjabi)",
+   "chapters": 20
+  },
+  {
+   "code": "gskkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Sanskrit)",
+   "chapters": 20
+  },
+  {
+   "code": "gknkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Kannada)",
+   "chapters": 20
+  },
+  {
+   "code": "gorkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Odia)",
+   "chapters": 20
+  },
+  {
+   "code": "gmrkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Marathi)",
+   "chapters": 20
+  },
+  {
+   "code": "gdgkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Dogri)",
+   "chapters": 20
+  },
+  {
+   "code": "gbdkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Bodo)",
+   "chapters": 20
+  },
+  {
+   "code": "ggjkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Gujarati)",
+   "chapters": 20
+  },
+  {
+   "code": "gkokr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Konkani)",
+   "chapters": 20
+  },
+  {
+   "code": "gaskr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Assamese)",
+   "chapters": 20
+  },
+  {
+   "code": "gmtkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Maithili)",
+   "chapters": 20
+  },
+  {
+   "code": "gsnkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Santhali)",
+   "chapters": 20
+  },
+  {
+   "code": "gtmkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Tamil)",
+   "chapters": 20
+  },
+  {
+   "code": "gnpkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Nepali)",
+   "chapters": 20
+  },
+  {
+   "code": "gsikr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Sindhi)",
+   "chapters": 20
+  },
+  {
+   "code": "gmnkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Manipuri)",
+   "chapters": 20
+  },
+  {
+   "code": "gmlkr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Malayalam)",
+   "chapters": 20
+  },
+  {
+   "code": "gkskr1",
+   "cls": 7,
+   "subject": "Arts",
+   "title": "Kriti I (Kashmiri)",
+   "chapters": 20
+  },
+  {
+   "code": "ghml1",
+   "cls": 7,
+   "subject": "Hindi",
+   "title": "Malhar",
+   "chapters": 10
+  },
+  {
+   "code": "gsde1",
+   "cls": 7,
+   "subject": "Sanskrit",
+   "title": "Deepakam",
+   "chapters": 15
+  },
+  {
+   "code": "gecu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity",
+   "chapters": 12
+  },
+  {
+   "code": "ghcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Jigyasa",
+   "chapters": 12
+  },
+  {
+   "code": "gucu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Tajassus",
+   "chapters": 12
+  },
+  {
+   "code": "gmrcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Marathi)",
+   "chapters": 12
+  },
+  {
+   "code": "gorcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Odia)",
+   "chapters": 12
+  },
+  {
+   "code": "gbncu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Bengali)",
+   "chapters": 12
+  },
+  {
+   "code": "gpncu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Punjabi)",
+   "chapters": 12
+  },
+  {
+   "code": "gascu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Assamese)",
+   "chapters": 12
+  },
+  {
+   "code": "gtmcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Tamil)",
+   "chapters": 12
+  },
+  {
+   "code": "gnpcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Nepali)",
+   "chapters": 12
+  },
+  {
+   "code": "gmncu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Manipuri)",
+   "chapters": 12
+  },
+  {
+   "code": "gtlcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Telugu)",
+   "chapters": 12
+  },
+  {
+   "code": "gbdcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Bodo)",
+   "chapters": 12
+  },
+  {
+   "code": "gsncu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Santhali)",
+   "chapters": 12
+  },
+  {
+   "code": "gkncu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Kannada)",
+   "chapters": 12
+  },
+  {
+   "code": "gdgcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Dogri)",
+   "chapters": 12
+  },
+  {
+   "code": "gkocu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Konkani)",
+   "chapters": 12
+  },
+  {
+   "code": "gkscu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Kashmiri)",
+   "chapters": 12
+  },
+  {
+   "code": "gmlcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Malayalam)",
+   "chapters": 12
+  },
+  {
+   "code": "gmtcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Maithili)",
+   "chapters": 12
+  },
+  {
+   "code": "gskcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Sanskrit)",
+   "chapters": 12
+  },
+  {
+   "code": "gsicu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Sindhi)",
+   "chapters": 12
+  },
+  {
+   "code": "ggjcu1",
+   "cls": 7,
+   "subject": "Science",
+   "title": "Curiosity (Gujarati)",
+   "chapters": 12
+  },
+  {
+   "code": "gepr1",
+   "cls": 7,
+   "subject": "English",
+   "title": "Poorvi",
+   "chapters": 5
+  },
+  {
+   "code": "gees1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I",
+   "chapters": 12
+  },
+  {
+   "code": "ghes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Samaj Ka Aadhyan: Bharat or uske aage Part I",
+   "chapters": 12
+  },
+  {
+   "code": "gees2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II",
+   "chapters": 8
+  },
+  {
+   "code": "ghes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Samaj Ka Aadhyan: Bharat or uske aage Part II",
+   "chapters": 8
+  },
+  {
+   "code": "gues1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Muashrey ki Daryaft Hindustan aur Uske age Part I",
+   "chapters": 12
+  },
+  {
+   "code": "gues2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Muashrey ki Daryaft Hindustan aur Uske age Part II",
+   "chapters": 8
+  },
+  {
+   "code": "gores1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Odia)",
+   "chapters": 12
+  },
+  {
+   "code": "gmres1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Marathi)",
+   "chapters": 12
+  },
+  {
+   "code": "gpnes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Punjabi)",
+   "chapters": 12
+  },
+  {
+   "code": "gkoes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Konkani)",
+   "chapters": 12
+  },
+  {
+   "code": "gmles1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Malayalam)",
+   "chapters": 12
+  },
+  {
+   "code": "gknes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Kannada)",
+   "chapters": 12
+  },
+  {
+   "code": "gdges1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Dogri)",
+   "chapters": 12
+  },
+  {
+   "code": "gmnes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Manipuri)",
+   "chapters": 12
+  },
+  {
+   "code": "gnpes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Nepali)",
+   "chapters": 12
+  },
+  {
+   "code": "gskes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Sanskrit)",
+   "chapters": 12
+  },
+  {
+   "code": "gmtes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Maithili)",
+   "chapters": 12
+  },
+  {
+   "code": "gases1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Assamese)",
+   "chapters": 12
+  },
+  {
+   "code": "gbnes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Bengali)",
+   "chapters": 12
+  },
+  {
+   "code": "gbdes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Bodo)",
+   "chapters": 12
+  },
+  {
+   "code": "ggjes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Gujarati)",
+   "chapters": 12
+  },
+  {
+   "code": "gtmes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Tamil)",
+   "chapters": 12
+  },
+  {
+   "code": "gsnes1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Santhali)",
+   "chapters": 12
+  },
+  {
+   "code": "gsies1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Sindhi)",
+   "chapters": 12
+  },
+  {
+   "code": "gtles1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Telugu)",
+   "chapters": 12
+  },
+  {
+   "code": "gkses1",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Kashmiri)",
+   "chapters": 12
+  },
+  {
+   "code": "ggjes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Gujarati)",
+   "chapters": 8
+  },
+  {
+   "code": "gknes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Kannada)",
+   "chapters": 8
+  },
+  {
+   "code": "gores2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Odia)",
+   "chapters": 8
+  },
+  {
+   "code": "gpnes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Punjabi)",
+   "chapters": 8
+  },
+  {
+   "code": "gbnes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Bengali)",
+   "chapters": 8
+  },
+  {
+   "code": "gtmes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Tamil)",
+   "chapters": 8
+  },
+  {
+   "code": "gmles2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Malayalam)",
+   "chapters": 8
+  },
+  {
+   "code": "gases2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Assamese)",
+   "chapters": 8
+  },
+  {
+   "code": "gmres2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Marathi)",
+   "chapters": 8
+  },
+  {
+   "code": "gtles2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Telugu)",
+   "chapters": 8
+  },
+  {
+   "code": "gskes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Sanskrit)",
+   "chapters": 8
+  },
+  {
+   "code": "gkoes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Konkani)",
+   "chapters": 8
+  },
+  {
+   "code": "gmnes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Manipuri)",
+   "chapters": 8
+  },
+  {
+   "code": "gsies2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Sindhi)",
+   "chapters": 8
+  },
+  {
+   "code": "gnpes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Nepali)",
+   "chapters": 8
+  },
+  {
+   "code": "gbdes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Bodo)",
+   "chapters": 8
+  },
+  {
+   "code": "gkses2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Kashmiri)",
+   "chapters": 8
+  },
+  {
+   "code": "gsnes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Santhali)",
+   "chapters": 8
+  },
+  {
+   "code": "gdges2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Dogri)",
+   "chapters": 8
+  },
+  {
+   "code": "gmtes2",
+   "cls": 7,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II (Maithili)",
+   "chapters": 8
+  },
+  {
+   "code": "geky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra",
+   "chapters": 6
+  },
+  {
+   "code": "gukl1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Urdu)",
+   "chapters": 6
+  },
+  {
+   "code": "ghky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Hindi)",
+   "chapters": 6
+  },
+  {
+   "code": "gpnky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Punjabi)",
+   "chapters": 6
+  },
+  {
+   "code": "gdgky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Dogri)",
+   "chapters": 6
+  },
+  {
+   "code": "gsnky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Santhali)",
+   "chapters": 6
+  },
+  {
+   "code": "gmlky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Malayalam)",
+   "chapters": 6
+  },
+  {
+   "code": "ggjky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Gujarati)",
+   "chapters": 6
+  },
+  {
+   "code": "gorky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Odia)",
+   "chapters": 6
+  },
+  {
+   "code": "gbnky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Bengali)",
+   "chapters": 6
+  },
+  {
+   "code": "gmrky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Marathi)",
+   "chapters": 6
+  },
+  {
+   "code": "gkoky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Konkani)",
+   "chapters": 6
+  },
+  {
+   "code": "gbdky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Bodo)",
+   "chapters": 6
+  },
+  {
+   "code": "gskky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Sanskrit)",
+   "chapters": 6
+  },
+  {
+   "code": "gknky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Kannada)",
+   "chapters": 6
+  },
+  {
+   "code": "gtmky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Tamil)",
+   "chapters": 6
+  },
+  {
+   "code": "gtlky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Telugu)",
+   "chapters": 6
+  },
+  {
+   "code": "gmnky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Manipuri)",
+   "chapters": 6
+  },
+  {
+   "code": "gnpky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Nepali)",
+   "chapters": 6
+  },
+  {
+   "code": "gasky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Assamese)",
+   "chapters": 6
+  },
+  {
+   "code": "gksky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Kashmiri)",
+   "chapters": 6
+  },
+  {
+   "code": "gmtky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Maithili)",
+   "chapters": 6
+  },
+  {
+   "code": "gsiky1",
+   "cls": 7,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Sindhi)",
+   "chapters": 6
+  },
+  {
+   "code": "gekb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh",
+   "chapters": 7
+  },
+  {
+   "code": "ghkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Hindi)",
+   "chapters": 7
+  },
+  {
+   "code": "gtlkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Telugu)",
+   "chapters": 7
+  },
+  {
+   "code": "gorkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Odia)",
+   "chapters": 7
+  },
+  {
+   "code": "gpnkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Punjabi)",
+   "chapters": 7
+  },
+  {
+   "code": "ggjkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Gujarati)",
+   "chapters": 7
+  },
+  {
+   "code": "gtmkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Tamil)",
+   "chapters": 7
+  },
+  {
+   "code": "gdgkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Dogri)",
+   "chapters": 7
+  },
+  {
+   "code": "gknkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Kannada)",
+   "chapters": 7
+  },
+  {
+   "code": "gnpkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Nepali)",
+   "chapters": 7
+  },
+  {
+   "code": "gskkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Sanskrit)",
+   "chapters": 7
+  },
+  {
+   "code": "gmlkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Malayalam)",
+   "chapters": 7
+  },
+  {
+   "code": "gkokb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Konkani)",
+   "chapters": 7
+  },
+  {
+   "code": "gbnkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Bengali)",
+   "chapters": 7
+  },
+  {
+   "code": "gbdkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Bodo)",
+   "chapters": 7
+  },
+  {
+   "code": "gkskb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Kashmiri)",
+   "chapters": 7
+  },
+  {
+   "code": "gmtkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Maithili)",
+   "chapters": 7
+  },
+  {
+   "code": "gmrkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Marathi)",
+   "chapters": 7
+  },
+  {
+   "code": "gsnkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Santhali)",
+   "chapters": 7
+  },
+  {
+   "code": "gaskb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Assamese)",
+   "chapters": 7
+  },
+  {
+   "code": "gmnkb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Manipuri)",
+   "chapters": 7
+  },
+  {
+   "code": "gsikb1",
+   "cls": 7,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Sindhi)",
+   "chapters": 7
+  },
+  {
+   "code": "guky1",
+   "cls": 7,
+   "subject": "Urdu",
+   "title": "Khayal",
+   "chapters": 14
+  },
+  {
+   "code": "hegp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I",
+   "chapters": 7
+  },
+  {
+   "code": "hegp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II",
+   "chapters": 7
+  },
+  {
+   "code": "hhgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Hindi)",
+   "chapters": 7
+  },
+  {
+   "code": "hhgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II (Hindi)",
+   "chapters": 7
+  },
+  {
+   "code": "hugp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Urdu)",
+   "chapters": 7
+  },
+  {
+   "code": "hpngp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Punjabi)",
+   "chapters": 7
+  },
+  {
+   "code": "hmtgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Maithili)",
+   "chapters": 7
+  },
+  {
+   "code": "hmrgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Marathi)",
+   "chapters": 7
+  },
+  {
+   "code": "hbngp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Bengali)",
+   "chapters": 7
+  },
+  {
+   "code": "hbdgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Bodo)",
+   "chapters": 7
+  },
+  {
+   "code": "hnpgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Nepali)",
+   "chapters": 7
+  },
+  {
+   "code": "horgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Odia)",
+   "chapters": 7
+  },
+  {
+   "code": "hkngp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Kannada)",
+   "chapters": 7
+  },
+  {
+   "code": "htlgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Telugu)",
+   "chapters": 7
+  },
+  {
+   "code": "hdggp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Dogri)",
+   "chapters": 7
+  },
+  {
+   "code": "hkogp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Konkani)",
+   "chapters": 7
+  },
+  {
+   "code": "htmgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Tamil)",
+   "chapters": 7
+  },
+  {
+   "code": "hksgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Kashmiri)",
+   "chapters": 7
+  },
+  {
+   "code": "hmngp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Manipuri)",
+   "chapters": 7
+  },
+  {
+   "code": "hskgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Sanskrit)",
+   "chapters": 7
+  },
+  {
+   "code": "hsngp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Santhali)",
+   "chapters": 7
+  },
+  {
+   "code": "hmlgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Malayalam)",
+   "chapters": 7
+  },
+  {
+   "code": "hsigp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Sindhi)",
+   "chapters": 7
+  },
+  {
+   "code": "hasgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Assamese)",
+   "chapters": 7
+  },
+  {
+   "code": "hgjgp1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part I (Gujarati)",
+   "chapters": 7
+  },
+  {
+   "code": "hkngp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Kannada)",
+   "chapters": 7
+  },
+  {
+   "code": "horgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Odia)",
+   "chapters": 7
+  },
+  {
+   "code": "hpngp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Punjabi)",
+   "chapters": 7
+  },
+  {
+   "code": "hgjgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Gujarati)",
+   "chapters": 7
+  },
+  {
+   "code": "htmgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Tamil)",
+   "chapters": 7
+  },
+  {
+   "code": "hmlgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Malayalam)",
+   "chapters": 7
+  },
+  {
+   "code": "hasgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Assamese)",
+   "chapters": 7
+  },
+  {
+   "code": "hmrgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Marathi)",
+   "chapters": 7
+  },
+  {
+   "code": "htlgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Telugu)",
+   "chapters": 7
+  },
+  {
+   "code": "hbngp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Bengali)",
+   "chapters": 7
+  },
+  {
+   "code": "hsngp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Santhali)",
+   "chapters": 7
+  },
+  {
+   "code": "hsigp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Sindhi)",
+   "chapters": 7
+  },
+  {
+   "code": "hmngp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Manipuri)",
+   "chapters": 7
+  },
+  {
+   "code": "hbdgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Bodo)",
+   "chapters": 7
+  },
+  {
+   "code": "hdggp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Dogri)",
+   "chapters": 7
+  },
+  {
+   "code": "hskgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Sanskrit)",
+   "chapters": 7
+  },
+  {
+   "code": "hnpgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Nepali)",
+   "chapters": 7
+  },
+  {
+   "code": "hkogp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Konkani)",
+   "chapters": 7
+  },
+  {
+   "code": "hksgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Kashmiri)",
+   "chapters": 7
+  },
+  {
+   "code": "hmtgp2",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganita Prakash Part II(Maithili)",
+   "chapters": 7
+  },
+  {
+   "code": "hekr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti",
+   "chapters": 19
+  },
+  {
+   "code": "hhkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Hindi)",
+   "chapters": 19
+  },
+  {
+   "code": "hukr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Urdu)",
+   "chapters": 19
+  },
+  {
+   "code": "hmrkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Marathi)",
+   "chapters": 19
+  },
+  {
+   "code": "htmkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Tamil)",
+   "chapters": 19
+  },
+  {
+   "code": "hpnkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Punjabi)",
+   "chapters": 19
+  },
+  {
+   "code": "hnpkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Nepali)",
+   "chapters": 19
+  },
+  {
+   "code": "horkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Odia)",
+   "chapters": 19
+  },
+  {
+   "code": "hdgkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Dogri)",
+   "chapters": 19
+  },
+  {
+   "code": "hknkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Kannada)",
+   "chapters": 19
+  },
+  {
+   "code": "hmlkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Malayalam)",
+   "chapters": 19
+  },
+  {
+   "code": "hbdkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Bodo)",
+   "chapters": 19
+  },
+  {
+   "code": "hbnkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Bengali)",
+   "chapters": 19
+  },
+  {
+   "code": "htlkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Telugu)",
+   "chapters": 19
+  },
+  {
+   "code": "haskr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Assamese)",
+   "chapters": 19
+  },
+  {
+   "code": "hkskr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Kashmiri)",
+   "chapters": 19
+  },
+  {
+   "code": "hskkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Sanskrit)",
+   "chapters": 19
+  },
+  {
+   "code": "hgjkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Gujarati)",
+   "chapters": 19
+  },
+  {
+   "code": "hkokr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Konkani)",
+   "chapters": 19
+  },
+  {
+   "code": "hsnkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Santhali)",
+   "chapters": 19
+  },
+  {
+   "code": "hmtkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Maithili)",
+   "chapters": 19
+  },
+  {
+   "code": "hmnkr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Manipuri)",
+   "chapters": 19
+  },
+  {
+   "code": "hsikr1",
+   "cls": 8,
+   "subject": "Arts",
+   "title": "Kriti (Sindhi)",
+   "chapters": 19
+  },
+  {
+   "code": "hhml1",
+   "cls": 8,
+   "subject": "Hindi",
+   "title": "Malhar",
+   "chapters": 10
+  },
+  {
+   "code": "hsde1",
+   "cls": 8,
+   "subject": "Sanskrit",
+   "title": "Deepakam",
+   "chapters": 16
+  },
+  {
+   "code": "hecu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity",
+   "chapters": 13
+  },
+  {
+   "code": "hhcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Jigyasa",
+   "chapters": 13
+  },
+  {
+   "code": "hucu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Tajassus",
+   "chapters": 13
+  },
+  {
+   "code": "hpncu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Punjabi)",
+   "chapters": 13
+  },
+  {
+   "code": "htmcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Tamil)",
+   "chapters": 13
+  },
+  {
+   "code": "horcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Odia)",
+   "chapters": 13
+  },
+  {
+   "code": "hascu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Assamese)",
+   "chapters": 13
+  },
+  {
+   "code": "hmrcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Marathi)",
+   "chapters": 13
+  },
+  {
+   "code": "hbncu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Bengali)",
+   "chapters": 13
+  },
+  {
+   "code": "hdgcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Dogri)",
+   "chapters": 13
+  },
+  {
+   "code": "htlcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Telugu)",
+   "chapters": 13
+  },
+  {
+   "code": "hbdcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Bodo)",
+   "chapters": 13
+  },
+  {
+   "code": "hgjcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Gujarati)",
+   "chapters": 13
+  },
+  {
+   "code": "hmncu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Manipuri)",
+   "chapters": 13
+  },
+  {
+   "code": "hskcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Sanskrit)",
+   "chapters": 13
+  },
+  {
+   "code": "hmlcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Malayalam)",
+   "chapters": 13
+  },
+  {
+   "code": "hkncu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Kannada)",
+   "chapters": 13
+  },
+  {
+   "code": "hkocu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Konkani)",
+   "chapters": 13
+  },
+  {
+   "code": "hmtcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Maithili)",
+   "chapters": 13
+  },
+  {
+   "code": "hnpcu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Nepali)",
+   "chapters": 13
+  },
+  {
+   "code": "hsncu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Santhali)",
+   "chapters": 13
+  },
+  {
+   "code": "hsicu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Sindhi)",
+   "chapters": 13
+  },
+  {
+   "code": "hkscu1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Curiosity (Kashmiri)",
+   "chapters": 13
+  },
+  {
+   "code": "hepr1",
+   "cls": 8,
+   "subject": "English",
+   "title": "Poorvi",
+   "chapters": 5
+  },
+  {
+   "code": "hees1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I",
+   "chapters": 7
+  },
+  {
+   "code": "hhes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Samaj Ka Aadhyan: Bharat or uske aage Part I",
+   "chapters": 7
+  },
+  {
+   "code": "hues1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Muashrey ki Daryaft Hindustan Aur Uske Age Part I",
+   "chapters": 7
+  },
+  {
+   "code": "hees2",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part II",
+   "chapters": 8
+  },
+  {
+   "code": "hores1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Odia)",
+   "chapters": 7
+  },
+  {
+   "code": "hskes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Sanskrit)",
+   "chapters": 7
+  },
+  {
+   "code": "hmles1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Malayalam)",
+   "chapters": 7
+  },
+  {
+   "code": "hpnes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Punjabi)",
+   "chapters": 7
+  },
+  {
+   "code": "hgjes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Gujarati)",
+   "chapters": 7
+  },
+  {
+   "code": "hbnes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Bengali)",
+   "chapters": 7
+  },
+  {
+   "code": "htmes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Tamil)",
+   "chapters": 7
+  },
+  {
+   "code": "hnpes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Nepali)",
+   "chapters": 7
+  },
+  {
+   "code": "hmnes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Manipuri)",
+   "chapters": 7
+  },
+  {
+   "code": "hknes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Kannada)",
+   "chapters": 7
+  },
+  {
+   "code": "hmres1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Marathi)",
+   "chapters": 7
+  },
+  {
+   "code": "hdges1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Dogri)",
+   "chapters": 7
+  },
+  {
+   "code": "hases1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Assamese)",
+   "chapters": 7
+  },
+  {
+   "code": "hkoes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Konkani)",
+   "chapters": 7
+  },
+  {
+   "code": "hmtes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Maithili)",
+   "chapters": 7
+  },
+  {
+   "code": "hbdes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Bodo)",
+   "chapters": 7
+  },
+  {
+   "code": "hkses1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Kashmiri)",
+   "chapters": 7
+  },
+  {
+   "code": "hsnes1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Santhali)",
+   "chapters": 7
+  },
+  {
+   "code": "htles1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Telugu)",
+   "chapters": 7
+  },
+  {
+   "code": "hsies1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Exploring Society India and Beyond Part I (Sindhi)",
+   "chapters": 7
+  },
+  {
+   "code": "heky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra",
+   "chapters": 6
+  },
+  {
+   "code": "hhky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra ( Hindi)",
+   "chapters": 6
+  },
+  {
+   "code": "huky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Urdu)",
+   "chapters": 6
+  },
+  {
+   "code": "hpnky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Punjabi)",
+   "chapters": 6
+  },
+  {
+   "code": "hmrky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Marathi)",
+   "chapters": 6
+  },
+  {
+   "code": "horky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Odia)",
+   "chapters": 6
+  },
+  {
+   "code": "hmlky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Malayalam)",
+   "chapters": 6
+  },
+  {
+   "code": "hgjky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Gujarati)",
+   "chapters": 6
+  },
+  {
+   "code": "hskky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Sanskrit)",
+   "chapters": 6
+  },
+  {
+   "code": "hnpky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Nepali)",
+   "chapters": 6
+  },
+  {
+   "code": "htmky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Tamil)",
+   "chapters": 6
+  },
+  {
+   "code": "hbnky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Bengali)",
+   "chapters": 6
+  },
+  {
+   "code": "hdgky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Dogri)",
+   "chapters": 6
+  },
+  {
+   "code": "hbdky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Bodo)",
+   "chapters": 6
+  },
+  {
+   "code": "hknky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Kannada)",
+   "chapters": 6
+  },
+  {
+   "code": "htlky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Telugu)",
+   "chapters": 6
+  },
+  {
+   "code": "hmnky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Manipuri)",
+   "chapters": 6
+  },
+  {
+   "code": "hmtky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Maithili)",
+   "chapters": 6
+  },
+  {
+   "code": "hasky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Assamese)",
+   "chapters": 6
+  },
+  {
+   "code": "hksky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Kashmiri)",
+   "chapters": 6
+  },
+  {
+   "code": "hkoky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Konkani)",
+   "chapters": 6
+  },
+  {
+   "code": "hsiky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Sindhi)",
+   "chapters": 6
+  },
+  {
+   "code": "hsnky1",
+   "cls": 8,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Yatra (Santhali)",
+   "chapters": 6
+  },
+  {
+   "code": "hekb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh",
+   "chapters": 7
+  },
+  {
+   "code": "hhkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh (Hindi)",
+   "chapters": 7
+  },
+  {
+   "code": "hgjkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Gujarati)",
+   "chapters": 7
+  },
+  {
+   "code": "hbdkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Bodo)",
+   "chapters": 7
+  },
+  {
+   "code": "horkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Odia)",
+   "chapters": 7
+  },
+  {
+   "code": "htlkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Telugu)",
+   "chapters": 7
+  },
+  {
+   "code": "hskkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Sanskrit)",
+   "chapters": 7
+  },
+  {
+   "code": "hpnkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Punjabi)",
+   "chapters": 7
+  },
+  {
+   "code": "hnpkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Nepali)",
+   "chapters": 7
+  },
+  {
+   "code": "hmrkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Marathi)",
+   "chapters": 7
+  },
+  {
+   "code": "hknkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Kannada)",
+   "chapters": 7
+  },
+  {
+   "code": "htmkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Tamil)",
+   "chapters": 7
+  },
+  {
+   "code": "hdgkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Dogri)",
+   "chapters": 7
+  },
+  {
+   "code": "hkokb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Konkani)",
+   "chapters": 7
+  },
+  {
+   "code": "hmtkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Maithili)",
+   "chapters": 7
+  },
+  {
+   "code": "hmlkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Malayalam)",
+   "chapters": 7
+  },
+  {
+   "code": "hmnkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Manipuri)",
+   "chapters": 7
+  },
+  {
+   "code": "hsnkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Santhali)",
+   "chapters": 7
+  },
+  {
+   "code": "hbnkb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Bengali)",
+   "chapters": 7
+  },
+  {
+   "code": "haskb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Assamese)",
+   "chapters": 7
+  },
+  {
+   "code": "hsikb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Sindhi)",
+   "chapters": 7
+  },
+  {
+   "code": "hkskb1",
+   "cls": 8,
+   "subject": "Vocational Education",
+   "title": "Kaushal Bodh(Kashmiri)",
+   "chapters": 7
+  },
+  {
+   "code": "hukl1",
+   "cls": 8,
+   "subject": "Urdu",
+   "title": "Khayal",
+   "chapters": 21
+  },
+  {
+   "code": "class4",
+   "cls": 8,
+   "subject": "Other",
+   "title": "Class 8",
+   "chapters": 1
+  },
+  {
+   "code": "hehd1",
+   "cls": 8,
+   "subject": "English",
+   "title": "Honeydew",
+   "chapters": 8
+  },
+  {
+   "code": "heih1",
+   "cls": 8,
+   "subject": "English",
+   "title": "It So Happend",
+   "chapters": 8
+  },
+  {
+   "code": "hemh1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Mathematics",
+   "chapters": 13
+  },
+  {
+   "code": "hhmh1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Ganit",
+   "chapters": 13
+  },
+  {
+   "code": "huhi1",
+   "cls": 8,
+   "subject": "Mathematics",
+   "title": "Riyazi(Urdu)",
+   "chapters": 16
+  },
+  {
+   "code": "hhsk1",
+   "cls": 8,
+   "subject": "Sanskrit",
+   "title": "Ruchira",
+   "chapters": 14
+  },
+  {
+   "code": "hhvs1",
+   "cls": 8,
+   "subject": "Hindi",
+   "title": "Vasant",
+   "chapters": 13
+  },
+  {
+   "code": "hhdv1",
+   "cls": 8,
+   "subject": "Hindi",
+   "title": "Durva",
+   "chapters": 19
+  },
+  {
+   "code": "hhbk1",
+   "cls": 8,
+   "subject": "Hindi",
+   "title": "Bharat Ki Khoj",
+   "chapters": 9
+  },
+  {
+   "code": "hhsb1",
+   "cls": 8,
+   "subject": "Hindi",
+   "title": "Sanshipt Budhcharit",
+   "chapters": 5
+  },
+  {
+   "code": "hesc1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Science",
+   "chapters": 13
+  },
+  {
+   "code": "hhsc1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Vigyan",
+   "chapters": 13
+  },
+  {
+   "code": "huse1",
+   "cls": 8,
+   "subject": "Science",
+   "title": "Science(Urdu)",
+   "chapters": 18
+  },
+  {
+   "code": "hess4",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Resource And Development(Geography)",
+   "chapters": 5
+  },
+  {
+   "code": "hhss4",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Sansadhan Avam Vikas(Bhugol)",
+   "chapters": 5
+  },
+  {
+   "code": "hess3",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Social And Political Life",
+   "chapters": 8
+  },
+  {
+   "code": "hhss3",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Samajik Avam Rajnatik Jeevan",
+   "chapters": 8
+  },
+  {
+   "code": "hess2",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Our Pasts III",
+   "chapters": 8
+  },
+  {
+   "code": "hugy1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Wasayel aur Taraqqui(Urdu)",
+   "chapters": 6
+  },
+  {
+   "code": "huss1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Samaji Aur Siyasi Zindagi(Urdu)",
+   "chapters": 10
+  },
+  {
+   "code": "huhm1",
+   "cls": 8,
+   "subject": "Social Science",
+   "title": "Hamare Maazi III (Urdu)",
+   "chapters": 8
+  },
+  {
+   "code": "huaz1",
+   "cls": 8,
+   "subject": "Urdu",
+   "title": "Apni Zaban",
+   "chapters": 22
+  },
+  {
+   "code": "huug1",
+   "cls": 8,
+   "subject": "Urdu",
+   "title": "Urdu Guldasta (Supl)",
+   "chapters": 9
+  },
+  {
+   "code": "hudp1",
+   "cls": 8,
+   "subject": "Urdu",
+   "title": "Door Pass",
+   "chapters": 20
+  },
+  {
+   "code": "hujp1",
+   "cls": 8,
+   "subject": "Urdu",
+   "title": "Jaan Pahechan",
+   "chapters": 20
+  },
+  {
+   "code": "iebe1",
+   "cls": 9,
+   "subject": "English",
+   "title": "Kaveri",
+   "chapters": 8
+  },
+  {
+   "code": "ihga1",
+   "cls": 9,
+   "subject": "Hindi",
+   "title": "Ganga",
+   "chapters": 12
+  },
+  {
+   "code": "ihsh1",
+   "cls": 9,
+   "subject": "Sanskrit",
+   "title": "Sharada",
+   "chapters": 16
+  },
+  {
+   "code": "isanskritr21",
+   "cls": 9,
+   "subject": "Sanskrit",
+   "title": "Risikulya(R2)",
+   "chapters": 10
+  },
+  {
+   "code": "iemh1",
+   "cls": 9,
+   "subject": "Mathematics",
+   "title": "Ganita Manjari",
+   "chapters": 8
+  },
+  {
+   "code": "iemh2",
+   "cls": 9,
+   "subject": "Mathematics",
+   "title": "Ganita Manjari PART II",
+   "chapters": 6
+  },
+  {
+   "code": "ihmh1",
+   "cls": 9,
+   "subject": "Mathematics",
+   "title": "Ganita Manjari (Hindi)",
+   "chapters": 8
+  },
+  {
+   "code": "iumh1",
+   "cls": 9,
+   "subject": "Mathematics",
+   "title": "Ganit Manjari (Urdu)",
+   "chapters": 8
+  },
+  {
+   "code": "iesc1",
+   "cls": 9,
+   "subject": "Science",
+   "title": "Exploration",
+   "chapters": 13
+  },
+  {
+   "code": "ihsc1",
+   "cls": 9,
+   "subject": "Science",
+   "title": "Anveshan",
+   "chapters": 13
+  },
+  {
+   "code": "iuju1",
+   "cls": 9,
+   "subject": "Urdu",
+   "title": "Jamuna",
+   "chapters": 15
+  },
+  {
+   "code": "iest1",
+   "cls": 9,
+   "subject": "Social Science",
+   "title": "Understanding Society India and Beyond PART I",
+   "chapters": 9
+  },
+  {
+   "code": "iest2",
+   "cls": 9,
+   "subject": "Social Science",
+   "title": "Understanding Society India and Beyond PART II",
+   "chapters": 6
+  },
+  {
+   "code": "iehp1",
+   "cls": 9,
+   "subject": "Physical Education and Well Being",
+   "title": "Khel Praveen",
+   "chapters": 6
+  },
+  {
+   "code": "iekv1",
+   "cls": 9,
+   "subject": "Skill Education",
+   "title": "Kaushal Vikas",
+   "chapters": 12
+  },
+  {
+   "code": "ievc1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Cashier",
+   "chapters": 5
+  },
+  {
+   "code": "ieva1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Store Operations Assistant",
+   "chapters": 4
+  },
+  {
+   "code": "ievs1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Solanceous Crop Cultivator",
+   "chapters": 5
+  },
+  {
+   "code": "ievt1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Assistant Beauty Therapist",
+   "chapters": 3
+  },
+  {
+   "code": "ievw1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Animal Health Workers (Agriculture)",
+   "chapters": 4
+  },
+  {
+   "code": "ieve1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Hand Embroiderer (Addawala)",
+   "chapters": 5
+  },
+  {
+   "code": "ievh1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Hand Embroiderer",
+   "chapters": 5
+  },
+  {
+   "code": "iepg1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Plumber General",
+   "chapters": 5
+  },
+  {
+   "code": "ieeo1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "IT Domestic Data Entry Operator",
+   "chapters": 5
+  },
+  {
+   "code": "iees1",
+   "cls": 9,
+   "subject": "Vocational Education",
+   "title": "Employability Skill",
+   "chapters": 5
+  },
+  {
+   "code": "iemr1",
+   "cls": 9,
+   "subject": "Arts",
+   "title": "Madhurima",
+   "chapters": 17
+  },
+  {
+   "code": "jemh1",
+   "cls": 10,
+   "subject": "Mathematics",
+   "title": "Mathematics",
+   "chapters": 14
+  },
+  {
+   "code": "jhmh1",
+   "cls": 10,
+   "subject": "Mathematics",
+   "title": "Ganit",
+   "chapters": 14
+  },
+  {
+   "code": "jumh1",
+   "cls": 10,
+   "subject": "Mathematics",
+   "title": "Riyazi",
+   "chapters": 15
+  },
+  {
+   "code": "jesc1",
+   "cls": 10,
+   "subject": "Science",
+   "title": "Science",
+   "chapters": 13
+  },
+  {
+   "code": "jhsc1",
+   "cls": 10,
+   "subject": "Science",
+   "title": "Vigyan",
+   "chapters": 13
+  },
+  {
+   "code": "jusc1",
+   "cls": 10,
+   "subject": "Science",
+   "title": "Science(Urdu)",
+   "chapters": 16
+  },
+  {
+   "code": "jhks1",
+   "cls": 10,
+   "subject": "Hindi",
+   "title": "Kshitij 2",
+   "chapters": 12
+  },
+  {
+   "code": "jhsp1",
+   "cls": 10,
+   "subject": "Hindi",
+   "title": "Sparsh",
+   "chapters": 14
+  },
+  {
+   "code": "jhsy1",
+   "cls": 10,
+   "subject": "Hindi",
+   "title": "Sanchayan Bhag 2",
+   "chapters": 3
+  },
+  {
+   "code": "jhkr1",
+   "cls": 10,
+   "subject": "Hindi",
+   "title": "Kritika",
+   "chapters": 3
+  },
+  {
+   "code": "jeff1",
+   "cls": 10,
+   "subject": "English",
+   "title": "First Flight",
+   "chapters": 9
+  },
+  {
+   "code": "jefp1",
+   "cls": 10,
+   "subject": "English",
+   "title": "Foot Prints Without feet Supp. Reader",
+   "chapters": 9
+  },
+  {
+   "code": "jewe2",
+   "cls": 10,
+   "subject": "English",
+   "title": "Words and Expressions 2",
+   "chapters": 9
+  },
+  {
+   "code": "jess1",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Contemporary India",
+   "chapters": 7
+  },
+  {
+   "code": "jhss1",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Samkalin Bharat",
+   "chapters": 7
+  },
+  {
+   "code": "juss1",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Aasri Hindustan II",
+   "chapters": 7
+  },
+  {
+   "code": "jess2",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Understanding Economic Development",
+   "chapters": 5
+  },
+  {
+   "code": "jhss2",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Arthik Vikas ki Samajh",
+   "chapters": 5
+  },
+  {
+   "code": "juss2",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Maashi Taraqqui Ki Samajh",
+   "chapters": 5
+  },
+  {
+   "code": "jess3",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "India and the Contemporary World II",
+   "chapters": 5
+  },
+  {
+   "code": "jhss3",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Bharat Aur Samakalin Vishav 2",
+   "chapters": 5
+  },
+  {
+   "code": "juss3",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Hindustan Aur Asri Duniya",
+   "chapters": 5
+  },
+  {
+   "code": "jess4",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Democratic Politics",
+   "chapters": 5
+  },
+  {
+   "code": "jhss4",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Loktantrik Rajniti",
+   "chapters": 5
+  },
+  {
+   "code": "juss4",
+   "cls": 10,
+   "subject": "Social Science",
+   "title": "Jamhuri Siyasat II",
+   "chapters": 8
+  },
+  {
+   "code": "jhsk1",
+   "cls": 10,
+   "subject": "Sanskrit",
+   "title": "Shemushi",
+   "chapters": 10
+  },
+  {
+   "code": "jhva1",
+   "cls": 10,
+   "subject": "Sanskrit",
+   "title": "Vyakaranavithi",
+   "chapters": 12
+  },
+  {
+   "code": "jsab1",
+   "cls": 10,
+   "subject": "Sanskrit",
+   "title": "Abhyaswaan Bhav II",
+   "chapters": 14
+  },
+  {
+   "code": "juge1",
+   "cls": 10,
+   "subject": "Urdu",
+   "title": "Gulzar e Urdu",
+   "chapters": 12
+  },
+  {
+   "code": "june1",
+   "cls": 10,
+   "subject": "Urdu",
+   "title": "Nawa e Urdu",
+   "chapters": 14
+  },
+  {
+   "code": "jujp1",
+   "cls": 10,
+   "subject": "Urdu",
+   "title": "Jaan Pahechan",
+   "chapters": 22
+  },
+  {
+   "code": "judp1",
+   "cls": 10,
+   "subject": "Urdu",
+   "title": "Door Paas",
+   "chapters": 19
+  },
+  {
+   "code": "jusr1",
+   "cls": 10,
+   "subject": "Urdu",
+   "title": "Sab Rang",
+   "chapters": 9
+  },
+  {
+   "code": "jehp1",
+   "cls": 10,
+   "subject": "Health and Physical Education",
+   "title": "Health and Physical Education",
+   "chapters": 13
+  },
+  {
+   "code": "khsk1",
+   "cls": 11,
+   "subject": "Sanskrit",
+   "title": "Bhaswati",
+   "chapters": 11
+  },
+  {
+   "code": "khsk2",
+   "cls": 11,
+   "subject": "Sanskrit",
+   "title": "Shashwati",
+   "chapters": 11
+  },
+  {
+   "code": "keac1",
+   "cls": 11,
+   "subject": "Accountancy",
+   "title": "Financial Accounting I",
+   "chapters": 7
+  },
+  {
+   "code": "khac1",
+   "cls": 11,
+   "subject": "Accountancy",
+   "title": "Lekhashastra I",
+   "chapters": 7
+  },
+  {
+   "code": "keac2",
+   "cls": 11,
+   "subject": "Accountancy",
+   "title": "Accountancy II",
+   "chapters": 2
+  },
+  {
+   "code": "khac2",
+   "cls": 11,
+   "subject": "Accountancy",
+   "title": "Lekhashastra II",
+   "chapters": 2
+  },
+  {
+   "code": "kuac1",
+   "cls": 11,
+   "subject": "Accountancy",
+   "title": "Khatadari I(Urdu)",
+   "chapters": 8
+  },
+  {
+   "code": "kuac2",
+   "cls": 11,
+   "subject": "Accountancy",
+   "title": "Khatadari II(Urdu)",
+   "chapters": 5
+  },
+  {
+   "code": "kebs1",
+   "cls": 11,
+   "subject": "Business Studies",
+   "title": "Business Studies",
+   "chapters": 11
+  },
+  {
+   "code": "khbs1",
+   "cls": 11,
+   "subject": "Business Studies",
+   "title": "Vyavsay Adhyanan",
+   "chapters": 11
+  },
+  {
+   "code": "kubs1",
+   "cls": 11,
+   "subject": "Business Studies",
+   "title": "Karobari Mutalah I",
+   "chapters": 11
+  },
+  {
+   "code": "kech1",
+   "cls": 11,
+   "subject": "Chemistry",
+   "title": "Chemistry Part I",
+   "chapters": 6
+  },
+  {
+   "code": "khch1",
+   "cls": 11,
+   "subject": "Chemistry",
+   "title": "Rasayan Vigyan bhag I",
+   "chapters": 6
+  },
+  {
+   "code": "kuch1",
+   "cls": 11,
+   "subject": "Chemistry",
+   "title": "Keemiya I",
+   "chapters": 7
+  },
+  {
+   "code": "kech2",
+   "cls": 11,
+   "subject": "Chemistry",
+   "title": "Chemistry Part II",
+   "chapters": 3
+  },
+  {
+   "code": "khch2",
+   "cls": 11,
+   "subject": "Chemistry",
+   "title": "Rasayan Vigyan bhag II",
+   "chapters": 3
+  },
+  {
+   "code": "kuch2",
+   "cls": 11,
+   "subject": "Chemistry",
+   "title": "Keemiya II",
+   "chapters": 7
+  },
+  {
+   "code": "kemh1",
+   "cls": 11,
+   "subject": "Mathematics",
+   "title": "Mathematics",
+   "chapters": 14
+  },
+  {
+   "code": "khmh1",
+   "cls": 11,
+   "subject": "Mathematics",
+   "title": "Ganit",
+   "chapters": 14
+  },
+  {
+   "code": "kumh1",
+   "cls": 11,
+   "subject": "Mathematics",
+   "title": "Riyazi I",
+   "chapters": 16
+  },
+  {
+   "code": "kepc1",
+   "cls": 11,
+   "subject": "Vocational Education",
+   "title": "Floriculturist Protected Cultivation",
+   "chapters": 5
+  },
+  {
+   "code": "kevt1",
+   "cls": 11,
+   "subject": "Vocational Education",
+   "title": "Vision Technician",
+   "chapters": 7
+  },
+  {
+   "code": "keoc1",
+   "cls": 11,
+   "subject": "Vocational Education",
+   "title": "Floriculturist",
+   "chapters": 6
+  },
+  {
+   "code": "keda1",
+   "cls": 11,
+   "subject": "Vocational Education",
+   "title": "General Duty Assistant",
+   "chapters": 5
+  },
+  {
+   "code": "kedf1",
+   "cls": 11,
+   "subject": "Vocational Education",
+   "title": "Dairy Farmer Enterpreneur",
+   "chapters": 4
+  },
+  {
+   "code": "kefc1",
+   "cls": 11,
+   "subject": "Vocational Education",
+   "title": "Floriculturist",
+   "chapters": 6
+  },
+  {
+   "code": "kebo1",
+   "cls": 11,
+   "subject": "Biology",
+   "title": "Biology",
+   "chapters": 19
+  },
+  {
+   "code": "khbo1",
+   "cls": 11,
+   "subject": "Biology",
+   "title": "Jeev Vigyan",
+   "chapters": 19
+  },
+  {
+   "code": "kubo1",
+   "cls": 11,
+   "subject": "Biology",
+   "title": "Hayatiyaat",
+   "chapters": 22
+  },
+  {
+   "code": "kehe1",
+   "cls": 11,
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part I",
+   "chapters": 7
+  },
+  {
+   "code": "kehe2",
+   "cls": 11,
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part II",
+   "chapters": 4
+  },
+  {
+   "code": "khhe1",
+   "cls": 11,
+   "subject": "Home Science",
+   "title": "Manav Paristhitiki evm pariwar vigyan Bhag I",
+   "chapters": 7
+  },
+  {
+   "code": "khhe2",
+   "cls": 11,
+   "subject": "Home Science",
+   "title": "Manav Paristhitiki evm pariwar vigyan Bhag II",
+   "chapters": 5
+  },
+  {
+   "code": "kuim1",
+   "cls": 11,
+   "subject": "Home Science",
+   "title": "Insani Mahauliyat aur Uloom e Khandandari I",
+   "chapters": 10
+  },
+  {
+   "code": "kuim2",
+   "cls": 11,
+   "subject": "Home Science",
+   "title": "Insani Mahauliyat aur Uloom e Khandandari Part II",
+   "chapters": 9
+  },
+  {
+   "code": "kepy1",
+   "cls": 11,
+   "subject": "Psychology",
+   "title": "Introduction to Psychology",
+   "chapters": 8
+  },
+  {
+   "code": "khpy1",
+   "cls": 11,
+   "subject": "Psychology",
+   "title": "Manovigyan",
+   "chapters": 8
+  },
+  {
+   "code": "kupy1",
+   "cls": 11,
+   "subject": "Psychology",
+   "title": "Nafsiyaat",
+   "chapters": 9
+  },
+  {
+   "code": "keec1",
+   "cls": 11,
+   "subject": "Economics",
+   "title": "Indian Economic Development",
+   "chapters": 8
+  },
+  {
+   "code": "kest1",
+   "cls": 11,
+   "subject": "Economics",
+   "title": "Statistics for Economics",
+   "chapters": 8
+  },
+  {
+   "code": "khst1",
+   "cls": 11,
+   "subject": "Economics",
+   "title": "Sankhyiki",
+   "chapters": 8
+  },
+  {
+   "code": "khec1",
+   "cls": 11,
+   "subject": "Economics",
+   "title": "Bhartiya Airthryavstha Ka Vikas",
+   "chapters": 8
+  },
+  {
+   "code": "kuec1",
+   "cls": 11,
+   "subject": "Economics",
+   "title": "Hindustan Ki Moaashi Tarraqqi(Urdu)",
+   "chapters": 10
+  },
+  {
+   "code": "kusc1",
+   "cls": 11,
+   "subject": "Economics",
+   "title": "Shumariyaat Bar e Mushiyat(Urdu)",
+   "chapters": 9
+  },
+  {
+   "code": "kegy2",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Fundamental of Physical Geography",
+   "chapters": 14
+  },
+  {
+   "code": "khgy2",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Bhautique Bhugol ke Mool Sidhant",
+   "chapters": 14
+  },
+  {
+   "code": "kugy1",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Hindustan Tabi'i Mahaul (Urdu)",
+   "chapters": 7
+  },
+  {
+   "code": "kegy3",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Pratical Work in Geography",
+   "chapters": 6
+  },
+  {
+   "code": "khgy3",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Bhugol Main Prayogatmak Karya",
+   "chapters": 6
+  },
+  {
+   "code": "kegy1",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "India Physical Environment",
+   "chapters": 6
+  },
+  {
+   "code": "khgy1",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Bhart Bhautik Paryabaran",
+   "chapters": 6
+  },
+  {
+   "code": "kugy3",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Jughrafia Mein Aamli Kam (Urdu)",
+   "chapters": 8
+  },
+  {
+   "code": "kugm1",
+   "cls": 11,
+   "subject": "Geography",
+   "title": "Tabi'i Jughraiya Ka Mubadiyat (Urdu)",
+   "chapters": 16
+  },
+  {
+   "code": "keph1",
+   "cls": 11,
+   "subject": "Physics",
+   "title": "Physics Part I",
+   "chapters": 7
+  },
+  {
+   "code": "khph1",
+   "cls": 11,
+   "subject": "Physics",
+   "title": "Bhautiki I",
+   "chapters": 7
+  },
+  {
+   "code": "kuph1",
+   "cls": 11,
+   "subject": "Physics",
+   "title": "Tabiyaat I",
+   "chapters": 8
+  },
+  {
+   "code": "keph2",
+   "cls": 11,
+   "subject": "Physics",
+   "title": "Physics Part II",
+   "chapters": 7
+  },
+  {
+   "code": "khph2",
+   "cls": 11,
+   "subject": "Physics",
+   "title": "Bhautiki II",
+   "chapters": 7
+  },
+  {
+   "code": "kuph2",
+   "cls": 11,
+   "subject": "Physics",
+   "title": "Tabiyaat II",
+   "chapters": 7
+  },
+  {
+   "code": "khat1",
+   "cls": 11,
+   "subject": "Hindi",
+   "title": "Antra",
+   "chapters": 16
+  },
+  {
+   "code": "khar1",
+   "cls": 11,
+   "subject": "Hindi",
+   "title": "Aroh",
+   "chapters": 16
+  },
+  {
+   "code": "khvt1",
+   "cls": 11,
+   "subject": "Hindi",
+   "title": "Vitan",
+   "chapters": 5
+  },
+  {
+   "code": "khan1",
+   "cls": 11,
+   "subject": "Hindi",
+   "title": "Antral",
+   "chapters": 2
+  },
+  {
+   "code": "kesy1",
+   "cls": 11,
+   "subject": "Sociology",
+   "title": "Introducing Sociology",
+   "chapters": 5
+  },
+  {
+   "code": "khsy1",
+   "cls": 11,
+   "subject": "Sociology",
+   "title": "Samaj Shastra Parichay I",
+   "chapters": 5
+  },
+  {
+   "code": "kusy1",
+   "cls": 11,
+   "subject": "Sociology",
+   "title": "Samajiyaat Ka Tarf",
+   "chapters": 5
+  },
+  {
+   "code": "kesy2",
+   "cls": 11,
+   "subject": "Sociology",
+   "title": "Understanding Society",
+   "chapters": 5
+  },
+  {
+   "code": "khsy2",
+   "cls": 11,
+   "subject": "Sociology",
+   "title": "Samaj ka Bodh",
+   "chapters": 5
+  },
+  {
+   "code": "kusy2",
+   "cls": 11,
+   "subject": "Sociology",
+   "title": "Mutala e Muashira",
+   "chapters": 5
+  },
+  {
+   "code": "keww1",
+   "cls": 11,
+   "subject": "English",
+   "title": "Woven Words",
+   "chapters": 27
+  },
+  {
+   "code": "kehb1",
+   "cls": 11,
+   "subject": "English",
+   "title": "Hornbill",
+   "chapters": 14
+  },
+  {
+   "code": "kesp1",
+   "cls": 11,
+   "subject": "English",
+   "title": "Snapshots Suppl.Reader English",
+   "chapters": 5
+  },
+  {
+   "code": "keps1",
+   "cls": 11,
+   "subject": "Political Science",
+   "title": "Political Theory",
+   "chapters": 8
+  },
+  {
+   "code": "khps1",
+   "cls": 11,
+   "subject": "Political Science",
+   "title": "Raajneeti Sidhant",
+   "chapters": 8
+  },
+  {
+   "code": "kups1",
+   "cls": 11,
+   "subject": "Political Science",
+   "title": "Hindustani Aain aur Kaam",
+   "chapters": 10
+  },
+  {
+   "code": "keps2",
+   "cls": 11,
+   "subject": "Political Science",
+   "title": "India Constitution at Work",
+   "chapters": 10
+  },
+  {
+   "code": "khps2",
+   "cls": 11,
+   "subject": "Political Science",
+   "title": "Bharat ka Samvidhan Sidhant aur Vyavhar",
+   "chapters": 10
+  },
+  {
+   "code": "kups2",
+   "cls": 11,
+   "subject": "Political Science",
+   "title": "Siyasi Nazaria",
+   "chapters": 10
+  },
+  {
+   "code": "kehs1",
+   "cls": 11,
+   "subject": "History",
+   "title": "Themes in World History",
+   "chapters": 7
+  },
+  {
+   "code": "khhs1",
+   "cls": 11,
+   "subject": "History",
+   "title": "Vishwa Itihas Ke Kuch Vishay",
+   "chapters": 7
+  },
+  {
+   "code": "kuta1",
+   "cls": 11,
+   "subject": "History",
+   "title": "Tareekh e Alam per Mabni Mauzuaat Part I",
+   "chapters": 11
+  },
+  {
+   "code": "kehc1",
+   "cls": 11,
+   "subject": "Heritage Crafts",
+   "title": "Living Craft Traditions of India",
+   "chapters": 10
+  },
+  {
+   "code": "kuhc1",
+   "cls": 11,
+   "subject": "Heritage Crafts",
+   "title": "Hindustan me Dastkari Ki Riwayat",
+   "chapters": 10
+  },
+  {
+   "code": "kegd1",
+   "cls": 11,
+   "subject": "Graphics design",
+   "title": "The story of graphic design",
+   "chapters": 8
+  },
+  {
+   "code": "khgd1",
+   "cls": 11,
+   "subject": "Graphics design",
+   "title": "graphic design ek kahani",
+   "chapters": 8
+  },
+  {
+   "code": "kect1",
+   "cls": 11,
+   "subject": "Computers and Communication Technology",
+   "title": "CCT Part I",
+   "chapters": 8
+  },
+  {
+   "code": "kect2",
+   "cls": 11,
+   "subject": "Computers and Communication Technology",
+   "title": "CCT Part II",
+   "chapters": 6
+  },
+  {
+   "code": "khct1",
+   "cls": 11,
+   "subject": "Computers and Communication Technology",
+   "title": "Computer aur Sanchar Prodhogiki Part I",
+   "chapters": 8
+  },
+  {
+   "code": "khct2",
+   "cls": 11,
+   "subject": "Computers and Communication Technology",
+   "title": "Computer aur Sanchar Prodhogiki Part II",
+   "chapters": 6
+  },
+  {
+   "code": "kuct1",
+   "cls": 11,
+   "subject": "Computers and Communication Technology",
+   "title": "Computer Aur Muwaslati Technology I",
+   "chapters": 8
+  },
+  {
+   "code": "kuct2",
+   "cls": 11,
+   "subject": "Computers and Communication Technology",
+   "title": "Computer Aur Muwaslati Technology II",
+   "chapters": 6
+  },
+  {
+   "code": "kefa1",
+   "cls": 11,
+   "subject": "Fine Art",
+   "title": "An Introduction to Indian Art Part I",
+   "chapters": 8
+  },
+  {
+   "code": "khfa1",
+   "cls": 11,
+   "subject": "Fine Art",
+   "title": "Bhartiya Kala ka parichay",
+   "chapters": 8
+  },
+  {
+   "code": "kuna1",
+   "cls": 11,
+   "subject": "Urdu",
+   "title": "Nai Awaz",
+   "chapters": 20
+  },
+  {
+   "code": "kudh1",
+   "cls": 11,
+   "subject": "Urdu",
+   "title": "Dhanak",
+   "chapters": 27
+  },
+  {
+   "code": "kuga1",
+   "cls": 11,
+   "subject": "Urdu",
+   "title": "Gulistan e Adab",
+   "chapters": 22
+  },
+  {
+   "code": "kuku1",
+   "cls": 11,
+   "subject": "Urdu",
+   "title": "Khyabane Urdu",
+   "chapters": 15
+  },
+  {
+   "code": "khsr1",
+   "cls": 11,
+   "subject": "Creative Writing and Translation",
+   "title": "Srijan",
+   "chapters": 4
+  },
+  {
+   "code": "kucw1",
+   "cls": 11,
+   "subject": "Creative Writing and Translation",
+   "title": "Takhleequi Jauhar",
+   "chapters": 4
+  },
+  {
+   "code": "keip1",
+   "cls": 11,
+   "subject": "Informatics Practices",
+   "title": "Informatics Practices",
+   "chapters": 8
+  },
+  {
+   "code": "kebt1",
+   "cls": 11,
+   "subject": "Biotechnology",
+   "title": "Biotechnology",
+   "chapters": 12
+  },
+  {
+   "code": "kecs1",
+   "cls": 11,
+   "subject": "Computer Science",
+   "title": "Computer Science",
+   "chapters": 11
+  },
+  {
+   "code": "kucs1",
+   "cls": 11,
+   "subject": "Computer Science",
+   "title": "Computer Science Urdu",
+   "chapters": 11
+  },
+  {
+   "code": "kehp1",
+   "cls": 11,
+   "subject": "Health and Physical Education",
+   "title": "Health and Physical Education",
+   "chapters": 11
+  },
+  {
+   "code": "keks1",
+   "cls": 11,
+   "subject": "Knowledge Traditions Practices of India",
+   "title": "Knowledge Traditions Practices of India",
+   "chapters": 9
+  },
+  {
+   "code": "khtp1",
+   "cls": 11,
+   "subject": "Sangeet",
+   "title": "Tabla evam Pakhawaj",
+   "chapters": 8
+  },
+  {
+   "code": "khgv1",
+   "cls": 11,
+   "subject": "Sangeet",
+   "title": "Hindustani Sangeet Gayan Evam Vadan",
+   "chapters": 10
+  },
+  {
+   "code": "leac1",
+   "cls": 12,
+   "subject": "Accountancy",
+   "title": "Accountancy I",
+   "chapters": 4
+  },
+  {
+   "code": "leac2",
+   "cls": 12,
+   "subject": "Accountancy",
+   "title": "Accountancy Part II",
+   "chapters": 6
+  },
+  {
+   "code": "lhac1",
+   "cls": 12,
+   "subject": "Accountancy",
+   "title": "Lekhashastra Part I",
+   "chapters": 4
+  },
+  {
+   "code": "lhac2",
+   "cls": 12,
+   "subject": "Accountancy",
+   "title": "Lekhashastra Part II",
+   "chapters": 5
+  },
+  {
+   "code": "leca1",
+   "cls": 12,
+   "subject": "Accountancy",
+   "title": "Computerised Accounting System",
+   "chapters": 4
+  },
+  {
+   "code": "luac1",
+   "cls": 12,
+   "subject": "Accountancy",
+   "title": "Khatadari I(Urdu)",
+   "chapters": 5
+  },
+  {
+   "code": "luac2",
+   "cls": 12,
+   "subject": "Accountancy",
+   "title": "Khatadari II(Urdu)",
+   "chapters": 6
+  },
+  {
+   "code": "lemh1",
+   "cls": 12,
+   "subject": "Mathematics",
+   "title": "Mathematics Part I",
+   "chapters": 6
+  },
+  {
+   "code": "lemh2",
+   "cls": 12,
+   "subject": "Mathematics",
+   "title": "Mathematics Part II",
+   "chapters": 7
+  },
+  {
+   "code": "lhmh1",
+   "cls": 12,
+   "subject": "Mathematics",
+   "title": "Ganit I",
+   "chapters": 6
+  },
+  {
+   "code": "lhmh2",
+   "cls": 12,
+   "subject": "Mathematics",
+   "title": "Ganit II",
+   "chapters": 7
+  },
+  {
+   "code": "lumh1",
+   "cls": 12,
+   "subject": "Mathematics",
+   "title": "Riyazi I",
+   "chapters": 6
+  },
+  {
+   "code": "lumh2",
+   "cls": 12,
+   "subject": "Mathematics",
+   "title": "Riyazi II",
+   "chapters": 7
+  },
+  {
+   "code": "leph1",
+   "cls": 12,
+   "subject": "Physics",
+   "title": "Physics Part I",
+   "chapters": 8
+  },
+  {
+   "code": "leph2",
+   "cls": 12,
+   "subject": "Physics",
+   "title": "Physics Part II",
+   "chapters": 6
+  },
+  {
+   "code": "lhph1",
+   "cls": 12,
+   "subject": "Physics",
+   "title": "Bhautiki I",
+   "chapters": 8
+  },
+  {
+   "code": "lhph2",
+   "cls": 12,
+   "subject": "Physics",
+   "title": "Bhautiki II",
+   "chapters": 6
+  },
+  {
+   "code": "luph1",
+   "cls": 12,
+   "subject": "Physics",
+   "title": "Tabiyaat I",
+   "chapters": 8
+  },
+  {
+   "code": "luph2",
+   "cls": 12,
+   "subject": "Physics",
+   "title": "Tabiyaat II",
+   "chapters": 6
+  },
+  {
+   "code": "lhat1",
+   "cls": 12,
+   "subject": "Hindi",
+   "title": "Antra",
+   "chapters": 21
+  },
+  {
+   "code": "lhar1",
+   "cls": 12,
+   "subject": "Hindi",
+   "title": "Aroh",
+   "chapters": 15
+  },
+  {
+   "code": "lhvt1",
+   "cls": 12,
+   "subject": "Hindi",
+   "title": "Vitan",
+   "chapters": 3
+  },
+  {
+   "code": "lhan1",
+   "cls": 12,
+   "subject": "Hindi",
+   "title": "Antral Bhag 2",
+   "chapters": 3
+  },
+  {
+   "code": "lekl1",
+   "cls": 12,
+   "subject": "English",
+   "title": "Kaliedoscope",
+   "chapters": 21
+  },
+  {
+   "code": "lefl1",
+   "cls": 12,
+   "subject": "English",
+   "title": "Flamingo",
+   "chapters": 13
+  },
+  {
+   "code": "levt1",
+   "cls": 12,
+   "subject": "English",
+   "title": "Vistas",
+   "chapters": 6
+  },
+  {
+   "code": "lebt1",
+   "cls": 12,
+   "subject": "Biotechnology",
+   "title": "Biotechnology",
+   "chapters": 13
+  },
+  {
+   "code": "lebo1",
+   "cls": 12,
+   "subject": "Biology",
+   "title": "Biology",
+   "chapters": 13
+  },
+  {
+   "code": "lhbo1",
+   "cls": 12,
+   "subject": "Biology",
+   "title": "Jeev Vigyan",
+   "chapters": 13
+  },
+  {
+   "code": "lubo1",
+   "cls": 12,
+   "subject": "Biology",
+   "title": "Hayatiyaat",
+   "chapters": 16
+  },
+  {
+   "code": "lehs1",
+   "cls": 12,
+   "subject": "History",
+   "title": "Themes in Indian History I",
+   "chapters": 4
+  },
+  {
+   "code": "lhhs1",
+   "cls": 12,
+   "subject": "History",
+   "title": "Bharatiya Itihas ke kuchh Vishay I",
+   "chapters": 4
+  },
+  {
+   "code": "lehs2",
+   "cls": 12,
+   "subject": "History",
+   "title": "Themes in Indian History II",
+   "chapters": 4
+  },
+  {
+   "code": "lhhs2",
+   "cls": 12,
+   "subject": "History",
+   "title": "Bharatiya Itihas ke kuchh Vishay II",
+   "chapters": 4
+  },
+  {
+   "code": "lehs3",
+   "cls": 12,
+   "subject": "History",
+   "title": "Themes in Indian History III",
+   "chapters": 4
+  },
+  {
+   "code": "lhhs3",
+   "cls": 12,
+   "subject": "History",
+   "title": "Bharatiya Itihas ke kuchh Vishay III",
+   "chapters": 4
+  },
+  {
+   "code": "luth1",
+   "cls": 12,
+   "subject": "History",
+   "title": "Tareekh e Hind ke Mauzuaat I(Urdu)",
+   "chapters": 4
+  },
+  {
+   "code": "luth2",
+   "cls": 12,
+   "subject": "History",
+   "title": "Tareekh e Hind ke Mauzuaat II(Urdu)",
+   "chapters": 4
+  },
+  {
+   "code": "luth3",
+   "cls": 12,
+   "subject": "History",
+   "title": "Tareekh e Hind ke Mauzuaat III(Urdu)",
+   "chapters": 4
+  },
+  {
+   "code": "legy1",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Fundamentals of Human Geography",
+   "chapters": 8
+  },
+  {
+   "code": "legy3",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Practical Work in Geography Part II",
+   "chapters": 4
+  },
+  {
+   "code": "lhgy1",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Manav Bhugol Ke Mool Sidhant",
+   "chapters": 8
+  },
+  {
+   "code": "lhgy3",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Bhugol main peryojnatmak pryogatmak karye",
+   "chapters": 4
+  },
+  {
+   "code": "legy2",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "India People And Economy",
+   "chapters": 9
+  },
+  {
+   "code": "lhgy2",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Bharat log aur arthvyasastha(Bhugol)",
+   "chapters": 9
+  },
+  {
+   "code": "lufh1",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Insani Jughrafia Ke Buniyadi Usool(Urdu)",
+   "chapters": 10
+  },
+  {
+   "code": "lugy1",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Hindustan Awam Aur Maishat(Urdu)",
+   "chapters": 12
+  },
+  {
+   "code": "lugy3",
+   "cls": 12,
+   "subject": "Geography",
+   "title": "Jughrafia Mein Aamli Kam(Urdu)",
+   "chapters": 6
+  },
+  {
+   "code": "lepy1",
+   "cls": 12,
+   "subject": "Psychology",
+   "title": "Psychology",
+   "chapters": 7
+  },
+  {
+   "code": "lhpy1",
+   "cls": 12,
+   "subject": "Psychology",
+   "title": "Manovigyan",
+   "chapters": 7
+  },
+  {
+   "code": "lupy1",
+   "cls": 12,
+   "subject": "Psychology",
+   "title": "Nafsiat(Urdu)",
+   "chapters": 9
+  },
+  {
+   "code": "lesy1",
+   "cls": 12,
+   "subject": "Sociology",
+   "title": "Indian Society",
+   "chapters": 7
+  },
+  {
+   "code": "lhsy1",
+   "cls": 12,
+   "subject": "Sociology",
+   "title": "Bhartiya Samaj",
+   "chapters": 7
+  },
+  {
+   "code": "lesy2",
+   "cls": 12,
+   "subject": "Sociology",
+   "title": "Social Change and Development in India",
+   "chapters": 8
+  },
+  {
+   "code": "lhsy2",
+   "cls": 12,
+   "subject": "Sociology",
+   "title": "Bharat main Samajik Parivartan aur Vikas",
+   "chapters": 8
+  },
+  {
+   "code": "luis1",
+   "cls": 12,
+   "subject": "Sociology",
+   "title": "Hindustani Samaj(Urdu)",
+   "chapters": 7
+  },
+  {
+   "code": "lusy2",
+   "cls": 12,
+   "subject": "Sociology",
+   "title": "Hindustan Mein Samaji Tabdili Aur Taraqqi(Urdu)",
+   "chapters": 8
+  },
+  {
+   "code": "lech1",
+   "cls": 12,
+   "subject": "Chemistry",
+   "title": "Chemistry I",
+   "chapters": 5
+  },
+  {
+   "code": "lech2",
+   "cls": 12,
+   "subject": "Chemistry",
+   "title": "Chemistry II",
+   "chapters": 5
+  },
+  {
+   "code": "lhch1",
+   "cls": 12,
+   "subject": "Chemistry",
+   "title": "Rasayan vigyan bhag I",
+   "chapters": 5
+  },
+  {
+   "code": "lhch2",
+   "cls": 12,
+   "subject": "Chemistry",
+   "title": "Rasayan vigyan bhag II",
+   "chapters": 5
+  },
+  {
+   "code": "luch1",
+   "cls": 12,
+   "subject": "Chemistry",
+   "title": "Keemiya I",
+   "chapters": 9
+  },
+  {
+   "code": "luch2",
+   "cls": 12,
+   "subject": "Chemistry",
+   "title": "Keemiya II",
+   "chapters": 7
+  },
+  {
+   "code": "lhsk1",
+   "cls": 12,
+   "subject": "Sanskrit",
+   "title": "Bhaswati",
+   "chapters": 10
+  },
+  {
+   "code": "lhsk2",
+   "cls": 12,
+   "subject": "Sanskrit",
+   "title": "Shaswati",
+   "chapters": 11
+  },
+  {
+   "code": "leps1",
+   "cls": 12,
+   "subject": "Political Science",
+   "title": "Contemporary World Politics",
+   "chapters": 7
+  },
+  {
+   "code": "lhps1",
+   "cls": 12,
+   "subject": "Political Science",
+   "title": "Samkalin Vishwa Rajniti",
+   "chapters": 7
+  },
+  {
+   "code": "leps2",
+   "cls": 12,
+   "subject": "Political Science",
+   "title": "Politics in India Since Independence",
+   "chapters": 8
+  },
+  {
+   "code": "lhps2",
+   "cls": 12,
+   "subject": "Political Science",
+   "title": "Swatantra Bharat Mein Rajniti II",
+   "chapters": 8
+  },
+  {
+   "code": "lups1",
+   "cls": 12,
+   "subject": "Political Science",
+   "title": "Aasri Alami Siyasat(Urdu)",
+   "chapters": 9
+  },
+  {
+   "code": "luab1",
+   "cls": 12,
+   "subject": "Political Science",
+   "title": "Azadi Ke Baad Hindustan Ki Siyasat(Urdu)",
+   "chapters": 9
+  },
+  {
+   "code": "lehe1",
+   "cls": 12,
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part I",
+   "chapters": 7
+  },
+  {
+   "code": "lehe2",
+   "cls": 12,
+   "subject": "Home Science",
+   "title": "Human Ecology and Family Sciences Part II",
+   "chapters": 7
+  },
+  {
+   "code": "lehh1",
+   "cls": 12,
+   "subject": "Home Science",
+   "title": "Manav Paristhitik avam Parivar Vigyan Bhag 1",
+   "chapters": 7
+  },
+  {
+   "code": "lehh2",
+   "cls": 12,
+   "subject": "Home Science",
+   "title": "Manav Paristhitiki avam Parivar Vigyan Bhag 2",
+   "chapters": 7
+  },
+  {
+   "code": "leec2",
+   "cls": 12,
+   "subject": "Economics",
+   "title": "Introductory Microeconomics",
+   "chapters": 5
+  },
+  {
+   "code": "leec1",
+   "cls": 12,
+   "subject": "Economics",
+   "title": "Introductory Macroeconomics",
+   "chapters": 6
+  },
+  {
+   "code": "lhec2",
+   "cls": 12,
+   "subject": "Economics",
+   "title": "Vyashthi Arthshasrta",
+   "chapters": 5
+  },
+  {
+   "code": "lhec1",
+   "cls": 12,
+   "subject": "Economics",
+   "title": "Samashty Arthshastra Ek Parichay",
+   "chapters": 6
+  },
+  {
+   "code": "lume1",
+   "cls": 12,
+   "subject": "Economics",
+   "title": "Juzvi Maashiyat ka Taruf(Urdu)",
+   "chapters": 6
+  },
+  {
+   "code": "lume2",
+   "cls": 12,
+   "subject": "Economics",
+   "title": "Kulli Maashiyat Ka Taruf(Urdu)",
+   "chapters": 6
+  },
+  {
+   "code": "lebs1",
+   "cls": 12,
+   "subject": "Business Studies",
+   "title": "Business Studies I",
+   "chapters": 8
+  },
+  {
+   "code": "lhbs1",
+   "cls": 12,
+   "subject": "Business Studies",
+   "title": "Vyavasai Adhyan I",
+   "chapters": 8
+  },
+  {
+   "code": "lebs2",
+   "cls": 12,
+   "subject": "Business Studies",
+   "title": "Business Studies II",
+   "chapters": 3
+  },
+  {
+   "code": "lhbs2",
+   "cls": 12,
+   "subject": "Business Studies",
+   "title": "Vyavasai Adhyan II",
+   "chapters": 3
+  },
+  {
+   "code": "lubs1",
+   "cls": 12,
+   "subject": "Business Studies",
+   "title": "Karobari Uloom I(Urdu)",
+   "chapters": 8
+  },
+  {
+   "code": "lubs2",
+   "cls": 12,
+   "subject": "Business Studies",
+   "title": "Karobari Uloom II(Urdu)",
+   "chapters": 4
+  },
+  {
+   "code": "luga1",
+   "cls": 12,
+   "subject": "Urdu",
+   "title": "Gulistan e Adab",
+   "chapters": 12
+  },
+  {
+   "code": "luku1",
+   "cls": 12,
+   "subject": "Urdu",
+   "title": "Khayaban e Urdu",
+   "chapters": 6
+  },
+  {
+   "code": "luna1",
+   "cls": 12,
+   "subject": "Urdu",
+   "title": "Nai Awaz",
+   "chapters": 16
+  },
+  {
+   "code": "ludh1",
+   "cls": 12,
+   "subject": "Urdu",
+   "title": "Dhanak",
+   "chapters": 12
+  },
+  {
+   "code": "luhc1",
+   "cls": 12,
+   "subject": "Heritage Crafts",
+   "title": "Hindustan me Dastkari Ki Riwayat",
+   "chapters": 9
+  },
+  {
+   "code": "lehc1",
+   "cls": 12,
+   "subject": "Heritage Crafts",
+   "title": "Craft Tradition of India",
+   "chapters": 9
+  },
+  {
+   "code": "lhhc1",
+   "cls": 12,
+   "subject": "Heritage Crafts",
+   "title": "Bharatiya Hastkla Ki Paramparayen",
+   "chapters": 9
+  },
+  {
+   "code": "legd1",
+   "cls": 12,
+   "subject": "New Age Graphics Design",
+   "title": "New Age Graphics Design",
+   "chapters": 12
+  },
+  {
+   "code": "khsr2",
+   "cls": 12,
+   "subject": "Creative Writing and Translation",
+   "title": "Srijan II",
+   "chapters": 4
+  },
+  {
+   "code": "lucw1",
+   "cls": 12,
+   "subject": "Creative Writing and Translation",
+   "title": "Takhleequi Jauhar",
+   "chapters": 11
+  },
+  {
+   "code": "lefa1",
+   "cls": 12,
+   "subject": "Fine Art",
+   "title": "An Introduction to Indian Art Part II",
+   "chapters": 8
+  },
+  {
+   "code": "lhfa1",
+   "cls": 12,
+   "subject": "Fine Art",
+   "title": "Bhartiya Kala ka Itihaas Bhag 2",
+   "chapters": 8
+  },
+  {
+   "code": "lecs1",
+   "cls": 12,
+   "subject": "Computer Science",
+   "title": "Computer Science",
+   "chapters": 13
+  },
+  {
+   "code": "leip1",
+   "cls": 12,
+   "subject": "Informatics Practices",
+   "title": "Informatics Practices",
+   "chapters": 7
+  },
+  {
+   "code": "lstp1",
+   "cls": 12,
+   "subject": "Sangeet",
+   "title": "Tabla evam Pakhawaj",
+   "chapters": 7
+  },
+  {
+   "code": "lsgv1",
+   "cls": 12,
+   "subject": "Sangeet",
+   "title": "Hindustani Sangeet Gayan Evam Vaadan",
+   "chapters": 9
   }
  ]
 }
