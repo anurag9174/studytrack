@@ -1,0 +1,1583 @@
+{
+ "version": 1,
+ "general": {
+  "books": [
+   {
+    "title": "NCERT textbooks (Class 1–12, free PDF)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+   },
+   {
+    "title": "DIKSHA — free e-content (Govt. of India)",
+    "url": "https://diksha.gov.in",
+    "titleHi": "DIKSHA — मुफ़्त ई-सामग्री (भारत सरकार)"
+   },
+   {
+    "title": "SWAYAM — free online courses (Govt. of India)",
+    "url": "https://swayam.gov.in",
+    "titleHi": "SWAYAM — मुफ़्त ऑनलाइन कोर्स (भारत सरकार)"
+   },
+   {
+    "title": "NIOS — open school study material",
+    "url": "https://www.nios.ac.in",
+    "titleHi": "NIOS — ओपन स्कूल अध्ययन सामग्री"
+   },
+   {
+    "title": "NPTEL — free courses by IITs",
+    "url": "https://nptel.ac.in",
+    "titleHi": "NPTEL — IIT के मुफ़्त कोर्स"
+   }
+  ]
+ },
+ "exams": [
+  {
+   "name": "SSC CGL",
+   "match": [
+    "SSC CGL"
+   ],
+   "query": "SSC CGL",
+   "official": [
+    {
+     "title": "SSC official website — notices, syllabus, exam calendar",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC आधिकारिक वेबसाइट — सूचना, सिलेबस, परीक्षा कैलेंडर"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Quantitative Aptitude",
+     "nameHi": "गणित (Quant)",
+     "q": "maths",
+     "topics": [
+      "Number system",
+      "HCF & LCM",
+      "Simplification",
+      "Percentage",
+      "Ratio & proportion",
+      "Average",
+      "Profit & loss, discount",
+      "Simple & compound interest",
+      "Time & work, pipes & cisterns",
+      "Time, speed & distance",
+      "Boats & streams",
+      "Mixture & alligation",
+      "Algebra",
+      "Geometry",
+      "Mensuration",
+      "Trigonometry, heights & distances",
+      "Data interpretation",
+      "Statistics"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting",
+      "Mirror & water image",
+      "Embedded & counting figures",
+      "Dice & cube",
+      "Statement & conclusion"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Fill in the blanks",
+      "Error spotting",
+      "Sentence improvement",
+      "Para jumbles",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Synonyms & antonyms",
+      "One-word substitution",
+      "Idioms & phrases",
+      "Spelling correction"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य ज्ञान (GA)",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "books": [
+      {
+       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
+      },
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SSC CHSL",
+   "match": [
+    "SSC CHSL"
+   ],
+   "query": "SSC CHSL",
+   "official": [
+    {
+     "title": "SSC official website — notices, syllabus, exam calendar",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC आधिकारिक वेबसाइट — सूचना, सिलेबस, परीक्षा कैलेंडर"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Quantitative Aptitude",
+     "nameHi": "गणित (Quant)",
+     "q": "maths",
+     "topics": [
+      "Number system",
+      "HCF & LCM",
+      "Simplification",
+      "Percentage",
+      "Ratio & proportion",
+      "Average",
+      "Profit & loss, discount",
+      "Simple & compound interest",
+      "Time & work, pipes & cisterns",
+      "Time, speed & distance",
+      "Boats & streams",
+      "Mixture & alligation",
+      "Algebra",
+      "Geometry",
+      "Mensuration",
+      "Trigonometry, heights & distances",
+      "Data interpretation",
+      "Statistics"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting",
+      "Mirror & water image",
+      "Embedded & counting figures",
+      "Dice & cube",
+      "Statement & conclusion"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Fill in the blanks",
+      "Error spotting",
+      "Sentence improvement",
+      "Para jumbles",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Synonyms & antonyms",
+      "One-word substitution",
+      "Idioms & phrases",
+      "Spelling correction"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य ज्ञान (GA)",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "books": [
+      {
+       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
+      },
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SSC MTS",
+   "match": [
+    "SSC MTS"
+   ],
+   "query": "SSC MTS",
+   "official": [
+    {
+     "title": "SSC official website — notices, syllabus, exam calendar",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC आधिकारिक वेबसाइट — सूचना, सिलेबस, परीक्षा कैलेंडर"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Quantitative Aptitude",
+     "nameHi": "गणित (Quant)",
+     "q": "maths",
+     "topics": [
+      "Number system",
+      "HCF & LCM",
+      "Simplification",
+      "Percentage",
+      "Ratio & proportion",
+      "Average",
+      "Profit & loss, discount",
+      "Simple & compound interest",
+      "Time & work, pipes & cisterns",
+      "Time, speed & distance",
+      "Boats & streams",
+      "Mixture & alligation",
+      "Algebra",
+      "Geometry",
+      "Mensuration",
+      "Trigonometry, heights & distances",
+      "Data interpretation",
+      "Statistics"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting",
+      "Mirror & water image",
+      "Embedded & counting figures",
+      "Dice & cube",
+      "Statement & conclusion"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Fill in the blanks",
+      "Error spotting",
+      "Sentence improvement",
+      "Para jumbles",
+      "Active & passive voice",
+      "Direct & indirect speech",
+      "Synonyms & antonyms",
+      "One-word substitution",
+      "Idioms & phrases",
+      "Spelling correction"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य ज्ञान (GA)",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "books": [
+      {
+       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
+      },
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SSC GD",
+   "match": [
+    "SSC GD"
+   ],
+   "query": "SSC GD",
+   "official": [
+    {
+     "title": "SSC official website — notices, syllabus, exam calendar",
+     "url": "https://ssc.gov.in",
+     "titleHi": "SSC आधिकारिक वेबसाइट — सूचना, सिलेबस, परीक्षा कैलेंडर"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "General Knowledge",
+     "nameHi": "सामान्य ज्ञान",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "books": [
+      {
+       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
+      },
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "Elementary Maths",
+     "nameHi": "प्रारंभिक गणित",
+     "q": "maths",
+     "topics": [
+      "Number system",
+      "HCF & LCM",
+      "Simplification",
+      "Percentage",
+      "Ratio & proportion",
+      "Average",
+      "Profit & loss, discount",
+      "Simple & compound interest",
+      "Time & work, pipes & cisterns",
+      "Time, speed & distance",
+      "Boats & streams",
+      "Mixture & alligation"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "English / Hindi",
+     "nameHi": "अंग्रेज़ी / हिंदी",
+     "q": "english hindi",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Fill in the blanks",
+      "Error spotting",
+      "Sentence improvement",
+      "Para jumbles",
+      "Active & passive voice",
+      "Direct & indirect speech"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Banking (IBPS/SBI)",
+   "match": [
+    "Banking (IBPS/SBI)",
+    "Banking",
+    "IBPS",
+    "SBI",
+    "Bank"
+   ],
+   "query": "Bank PO Clerk",
+   "official": [
+    {
+     "title": "IBPS official website",
+     "url": "https://www.ibps.in",
+     "titleHi": "IBPS आधिकारिक वेबसाइट"
+    },
+    {
+     "title": "SBI Careers",
+     "url": "https://sbi.bank.in/web/careers",
+     "titleHi": "SBI करियर"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Reasoning Ability",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Puzzles",
+      "Seating arrangement",
+      "Syllogism",
+      "Inequality",
+      "Blood relations",
+      "Direction sense",
+      "Coding-decoding",
+      "Order & ranking",
+      "Input-output",
+      "Data sufficiency",
+      "Alphanumeric series"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "nameHi": "गणित (Quant)",
+     "q": "maths",
+     "topics": [
+      "Simplification & approximation",
+      "Number series",
+      "Quadratic equations",
+      "Data interpretation",
+      "Percentage, ratio, average",
+      "Profit & loss, interest",
+      "Time & work, speed & distance",
+      "Mixture & alligation",
+      "Probability, permutation & combination",
+      "Data sufficiency"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "English Language",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Reading comprehension",
+      "Cloze test",
+      "Error detection",
+      "Para jumbles",
+      "Fillers",
+      "Sentence rearrangement",
+      "Word usage"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "General / Banking Awareness",
+     "nameHi": "बैंकिंग जागरूकता",
+     "q": "banking awareness",
+     "topics": [
+      "Banking awareness",
+      "RBI & monetary policy",
+      "Financial awareness",
+      "Government schemes",
+      "Current affairs",
+      "Static GK"
+     ],
+     "books": [
+      {
+       "title": "RBI — official notifications and reports",
+       "url": "https://www.rbi.org.in",
+       "titleHi": "RBI — आधिकारिक सूचनाएँ"
+      }
+     ]
+    },
+    {
+     "name": "Computer Aptitude",
+     "nameHi": "कंप्यूटर",
+     "q": "computer awareness",
+     "topics": [
+      "Computer basics",
+      "MS Office",
+      "Internet & networking",
+      "Computer security"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Railway (RRB)",
+   "match": [
+    "Railway (RRB)",
+    "Railway",
+    "RRB"
+   ],
+   "query": "RRB NTPC Group D",
+   "official": [
+    {
+     "title": "RRB online application portal",
+     "url": "https://www.rrbapply.gov.in",
+     "titleHi": "RRB ऑनलाइन आवेदन पोर्टल"
+    },
+    {
+     "title": "Indian Railways — official website",
+     "url": "https://indianrailways.gov.in",
+     "titleHi": "भारतीय रेलवे — आधिकारिक वेबसाइट"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Mathematics",
+     "nameHi": "गणित",
+     "q": "maths",
+     "topics": [
+      "Number system",
+      "HCF & LCM",
+      "Simplification",
+      "Percentage",
+      "Ratio & proportion",
+      "Average",
+      "Profit & loss, discount",
+      "Simple & compound interest",
+      "Time & work, pipes & cisterns",
+      "Time, speed & distance",
+      "Boats & streams",
+      "Mixture & alligation",
+      "Algebra",
+      "Geometry",
+      "Mensuration",
+      "Trigonometry, heights & distances"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "General Intelligence & Reasoning",
+     "nameHi": "रीज़निंग",
+     "q": "reasoning",
+     "topics": [
+      "Analogy",
+      "Classification (odd one out)",
+      "Series",
+      "Coding-decoding",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Syllogism",
+      "Venn diagrams",
+      "Mathematical operations",
+      "Missing number",
+      "Paper folding & cutting",
+      "Mirror & water image",
+      "Embedded & counting figures",
+      "Dice & cube",
+      "Statement & conclusion"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "General Science",
+     "nameHi": "सामान्य विज्ञान",
+     "q": "general science",
+     "topics": [
+      "Physics (Class 10 level)",
+      "Chemistry (Class 10 level)",
+      "Biology (Class 10 level)"
+     ],
+     "books": [
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "General Awareness",
+     "nameHi": "सामान्य ज्ञान",
+     "q": "gk gs",
+     "topics": [
+      "Ancient & medieval history",
+      "Modern history",
+      "Indian polity",
+      "Geography",
+      "Indian economy",
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Static GK (books, awards, days…)",
+      "Current affairs",
+      "Computer basics"
+     ],
+     "books": [
+      {
+       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
+      },
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "UPSC",
+   "match": [
+    "UPSC"
+   ],
+   "query": "UPSC prelims",
+   "official": [
+    {
+     "title": "UPSC official website — notifications & syllabus",
+     "url": "https://upsc.gov.in",
+     "titleHi": "UPSC आधिकारिक वेबसाइट — अधिसूचना व सिलेबस"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "History & Art and Culture",
+     "nameHi": "इतिहास व कला-संस्कृति",
+     "q": "history",
+     "topics": [
+      "Ancient India",
+      "Medieval India",
+      "Modern India & freedom struggle",
+      "Art & culture",
+      "World history"
+     ],
+     "books": [
+      {
+       "title": "NCERT History Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास कक्षा 6–12"
+      }
+     ]
+    },
+    {
+     "name": "Geography",
+     "nameHi": "भूगोल",
+     "q": "geography",
+     "topics": [
+      "Physical geography",
+      "Indian geography",
+      "World geography",
+      "Maps"
+     ],
+     "books": [
+      {
+       "title": "NCERT Geography Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT भूगोल कक्षा 6–12"
+      }
+     ]
+    },
+    {
+     "name": "Polity & Governance",
+     "nameHi": "राजव्यवस्था",
+     "q": "polity",
+     "topics": [
+      "Constitution",
+      "Parliament & state legislature",
+      "Executive & judiciary",
+      "Federalism & local government",
+      "Rights & duties",
+      "Constitutional bodies"
+     ],
+     "books": [
+      {
+       "title": "NCERT Political Science Class 9–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT राजनीति विज्ञान कक्षा 9–12"
+      }
+     ]
+    },
+    {
+     "name": "Economy",
+     "nameHi": "अर्थव्यवस्था",
+     "q": "economy",
+     "topics": [
+      "Basics of economy",
+      "Money & banking",
+      "Budget & taxation",
+      "Inflation",
+      "External sector",
+      "Government schemes"
+     ],
+     "books": [
+      {
+       "title": "NCERT Economics Class 9–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT अर्थशास्त्र कक्षा 9–12"
+      }
+     ]
+    },
+    {
+     "name": "Environment & Ecology",
+     "nameHi": "पर्यावरण",
+     "q": "environment ecology",
+     "topics": [
+      "Ecology basics",
+      "Biodiversity",
+      "Climate change",
+      "Environmental laws & bodies"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Science & Technology",
+     "nameHi": "विज्ञान व तकनीक",
+     "q": "science and technology",
+     "topics": [
+      "Basic science",
+      "Space & defence",
+      "Biotechnology",
+      "IT & emerging tech"
+     ],
+     "books": [
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "CSAT",
+     "nameHi": "CSAT",
+     "q": "csat",
+     "topics": [
+      "Reading comprehension",
+      "Logical reasoning",
+      "Basic numeracy",
+      "Data interpretation"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Current Affairs",
+     "nameHi": "करेंट अफेयर्स",
+     "q": "current affairs",
+     "topics": [
+      "National",
+      "International",
+      "Economy",
+      "Science & environment"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "State PSC",
+   "match": [
+    "State PSC"
+   ],
+   "query": "State PSC",
+   "official": [],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "History & Art and Culture",
+     "nameHi": "इतिहास व कला-संस्कृति",
+     "q": "history",
+     "topics": [
+      "Ancient India",
+      "Medieval India",
+      "Modern India & freedom struggle",
+      "Art & culture",
+      "World history"
+     ],
+     "books": [
+      {
+       "title": "NCERT History Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास कक्षा 6–12"
+      }
+     ]
+    },
+    {
+     "name": "Geography",
+     "nameHi": "भूगोल",
+     "q": "geography",
+     "topics": [
+      "Physical geography",
+      "Indian geography",
+      "World geography",
+      "Maps"
+     ],
+     "books": [
+      {
+       "title": "NCERT Geography Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT भूगोल कक्षा 6–12"
+      }
+     ]
+    },
+    {
+     "name": "Polity & Governance",
+     "nameHi": "राजव्यवस्था",
+     "q": "polity",
+     "topics": [
+      "Constitution",
+      "Parliament & state legislature",
+      "Executive & judiciary",
+      "Federalism & local government",
+      "Rights & duties",
+      "Constitutional bodies"
+     ],
+     "books": [
+      {
+       "title": "NCERT Political Science Class 9–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT राजनीति विज्ञान कक्षा 9–12"
+      }
+     ]
+    },
+    {
+     "name": "Economy",
+     "nameHi": "अर्थव्यवस्था",
+     "q": "economy",
+     "topics": [
+      "Basics of economy",
+      "Money & banking",
+      "Budget & taxation",
+      "Inflation",
+      "External sector",
+      "Government schemes"
+     ],
+     "books": [
+      {
+       "title": "NCERT Economics Class 9–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT अर्थशास्त्र कक्षा 9–12"
+      }
+     ]
+    },
+    {
+     "name": "Environment & Ecology",
+     "nameHi": "पर्यावरण",
+     "q": "environment ecology",
+     "topics": [
+      "Ecology basics",
+      "Biodiversity",
+      "Climate change",
+      "Environmental laws & bodies"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Science & Technology",
+     "nameHi": "विज्ञान व तकनीक",
+     "q": "science and technology",
+     "topics": [
+      "Basic science",
+      "Space & defence",
+      "Biotechnology",
+      "IT & emerging tech"
+     ],
+     "books": [
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "Your state's GK",
+     "nameHi": "राज्य का सामान्य ज्ञान",
+     "q": "state gk",
+     "topics": [
+      "State history",
+      "State geography",
+      "State economy & schemes",
+      "State culture"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Defence",
+   "match": [
+    "Defence"
+   ],
+   "query": "NDA CDS",
+   "official": [
+    {
+     "title": "UPSC — NDA & CDS notifications",
+     "url": "https://upsc.gov.in",
+     "titleHi": "UPSC — NDA व CDS अधिसूचना"
+    },
+    {
+     "title": "Join Indian Army",
+     "url": "https://joinindianarmy.nic.in",
+     "titleHi": "Join Indian Army"
+    },
+    {
+     "title": "Join Indian Navy",
+     "url": "https://www.joinindiannavy.gov.in",
+     "titleHi": "Join Indian Navy"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Mathematics",
+     "nameHi": "गणित",
+     "q": "maths",
+     "topics": [
+      "Algebra",
+      "Matrices & determinants",
+      "Trigonometry",
+      "Analytical geometry",
+      "Calculus",
+      "Vectors",
+      "Statistics & probability"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 11–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 11–12"
+      }
+     ]
+    },
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [
+      "Grammar & usage",
+      "Vocabulary",
+      "Comprehension"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "General Ability",
+     "nameHi": "सामान्य योग्यता",
+     "q": "general ability",
+     "topics": [
+      "Physics",
+      "Chemistry",
+      "General science",
+      "History & freedom movement",
+      "Geography",
+      "Current events"
+     ],
+     "books": [
+      {
+       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
+      },
+      {
+       "title": "NCERT Science Class 6–10",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT विज्ञान कक्षा 6–10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teaching (CTET/TET)",
+   "match": [
+    "Teaching (CTET/TET)",
+    "CTET",
+    "TET"
+   ],
+   "query": "CTET",
+   "official": [
+    {
+     "title": "CTET official website",
+     "url": "https://ctet.nic.in",
+     "titleHi": "CTET आधिकारिक वेबसाइट"
+    }
+   ],
+   "mocks": [],
+   "subjects": [
+    {
+     "name": "Child Development & Pedagogy",
+     "nameHi": "बाल विकास व शिक्षाशास्त्र",
+     "q": "child development pedagogy",
+     "topics": [
+      "Child development",
+      "Inclusive education",
+      "Learning & pedagogy",
+      "Learning theories"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Language I & II",
+     "nameHi": "भाषा I व II",
+     "q": "language pedagogy hindi english",
+     "topics": [
+      "Comprehension",
+      "Grammar",
+      "Language pedagogy"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Mathematics & Pedagogy",
+     "nameHi": "गणित व शिक्षाशास्त्र",
+     "q": "maths pedagogy",
+     "topics": [
+      "Number system",
+      "Geometry & mensuration",
+      "Data handling",
+      "Maths pedagogy"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 6–10"
+      }
+     ]
+    },
+    {
+     "name": "Environmental Studies / Science / Social Studies",
+     "nameHi": "पर्यावरण अध्ययन / विज्ञान / सामाजिक अध्ययन",
+     "q": "evs",
+     "topics": [
+      "EVS content",
+      "Science content",
+      "Social studies content",
+      "Pedagogy of the subject"
+     ],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "JEE",
+   "match": [
+    "JEE"
+   ],
+   "query": "JEE Main",
+   "official": [
+    {
+     "title": "JEE Main official website",
+     "url": "https://jeemain.nta.nic.in",
+     "titleHi": "JEE Main आधिकारिक वेबसाइट"
+    }
+   ],
+   "mocks": [
+    {
+     "title": "NTA official website (mock tests & notices)",
+     "url": "https://nta.ac.in",
+     "titleHi": "NTA आधिकारिक वेबसाइट (मॉक टेस्ट व सूचनाएँ)"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Physics",
+     "nameHi": "भौतिकी",
+     "q": "physics",
+     "topics": [
+      "Units & measurement, kinematics",
+      "Laws of motion, work, energy",
+      "Rotational motion, gravitation",
+      "Properties of matter, thermodynamics",
+      "Oscillations & waves",
+      "Electrostatics",
+      "Current electricity",
+      "Magnetism & EMI, AC",
+      "Optics",
+      "Modern physics"
+     ],
+     "books": [
+      {
+       "title": "NCERT Physics Class 11–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT भौतिकी कक्षा 11–12"
+      }
+     ]
+    },
+    {
+     "name": "Chemistry",
+     "nameHi": "रसायन",
+     "q": "chemistry",
+     "topics": [
+      "Physical chemistry",
+      "Inorganic chemistry",
+      "Organic chemistry"
+     ],
+     "books": [
+      {
+       "title": "NCERT Chemistry Class 11–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT रसायन कक्षा 11–12"
+      }
+     ]
+    },
+    {
+     "name": "Mathematics",
+     "nameHi": "गणित",
+     "q": "maths",
+     "topics": [
+      "Sets, relations, functions",
+      "Complex numbers & quadratic equations",
+      "Matrices & determinants",
+      "Permutation, combination, binomial",
+      "Sequences & series",
+      "Limits, continuity, differentiation",
+      "Integration & differential equations",
+      "Coordinate geometry",
+      "Vectors & 3D geometry",
+      "Trigonometry",
+      "Probability & statistics"
+     ],
+     "books": [
+      {
+       "title": "NCERT Maths Class 11–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT गणित कक्षा 11–12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "NEET",
+   "match": [
+    "NEET"
+   ],
+   "query": "NEET",
+   "official": [
+    {
+     "title": "NEET (UG) official website",
+     "url": "https://neet.nta.nic.in",
+     "titleHi": "NEET (UG) आधिकारिक वेबसाइट"
+    }
+   ],
+   "mocks": [
+    {
+     "title": "NTA official website (mock tests & notices)",
+     "url": "https://nta.ac.in",
+     "titleHi": "NTA आधिकारिक वेबसाइट (मॉक टेस्ट व सूचनाएँ)"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Physics",
+     "nameHi": "भौतिकी",
+     "q": "physics",
+     "topics": [
+      "Units & measurement, kinematics",
+      "Laws of motion, work, energy",
+      "Rotational motion, gravitation",
+      "Properties of matter, thermodynamics",
+      "Oscillations & waves",
+      "Electrostatics",
+      "Current electricity",
+      "Magnetism & EMI, AC",
+      "Optics",
+      "Modern physics"
+     ],
+     "books": [
+      {
+       "title": "NCERT Physics Class 11–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT भौतिकी कक्षा 11–12"
+      }
+     ]
+    },
+    {
+     "name": "Chemistry",
+     "nameHi": "रसायन",
+     "q": "chemistry",
+     "topics": [
+      "Physical chemistry",
+      "Inorganic chemistry",
+      "Organic chemistry"
+     ],
+     "books": [
+      {
+       "title": "NCERT Chemistry Class 11–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT रसायन कक्षा 11–12"
+      }
+     ]
+    },
+    {
+     "name": "Biology",
+     "nameHi": "जीव विज्ञान",
+     "q": "biology",
+     "topics": [
+      "Diversity of living world",
+      "Structural organisation",
+      "Cell structure & function",
+      "Plant physiology",
+      "Human physiology",
+      "Reproduction",
+      "Genetics & evolution",
+      "Biology & human welfare",
+      "Biotechnology",
+      "Ecology & environment"
+     ],
+     "books": [
+      {
+       "title": "NCERT Biology Class 11–12",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT जीव विज्ञान कक्षा 11–12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Board Exams",
+   "match": [
+    "Board Exams"
+   ],
+   "query": "class 10 CBSE",
+   "official": [
+    {
+     "title": "CBSE Academic — syllabus & sample papers",
+     "url": "https://cbseacademic.nic.in",
+     "titleHi": "CBSE एकेडमिक — सिलेबस व सैंपल पेपर"
+    },
+    {
+     "title": "CBSE official website",
+     "url": "https://www.cbse.gov.in",
+     "titleHi": "CBSE आधिकारिक वेबसाइट"
+    }
+   ],
+   "mocks": [
+    {
+     "title": "CBSE sample question papers",
+     "url": "https://cbseacademic.nic.in",
+     "titleHi": "CBSE सैंपल प्रश्न-पत्र"
+    }
+   ],
+   "subjects": [
+    {
+     "name": "Mathematics",
+     "nameHi": "गणित",
+     "q": "maths",
+     "topics": [],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Science",
+     "nameHi": "विज्ञान",
+     "q": "science",
+     "topics": [],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Social Science",
+     "nameHi": "सामाजिक विज्ञान",
+     "q": "social science",
+     "topics": [],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "English",
+     "nameHi": "अंग्रेज़ी",
+     "q": "english",
+     "topics": [],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    },
+    {
+     "name": "Hindi",
+     "nameHi": "हिंदी",
+     "q": "hindi",
+     "topics": [],
+     "books": [
+      {
+       "title": "NCERT textbooks (Class 1–12, free PDF)",
+       "url": "https://ncert.nic.in/textbook.php",
+       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
