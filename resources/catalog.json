@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "general": {
   "books": [
    {
@@ -69,12 +69,15 @@
       "Data interpretation",
       "Statistics"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 6–10"
-      }
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
      ]
     },
     {
@@ -98,13 +101,6 @@
       "Embedded & counting figures",
       "Dice & cube",
       "Statement & conclusion"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -124,13 +120,6 @@
       "One-word substitution",
       "Idioms & phrases",
       "Spelling correction"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -150,17 +139,30 @@
       "Current affairs",
       "Computer basics"
      ],
-     "books": [
-      {
-       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
-      },
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     }
    ]
@@ -204,12 +206,15 @@
       "Data interpretation",
       "Statistics"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 6–10"
-      }
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
      ]
     },
     {
@@ -233,13 +238,6 @@
       "Embedded & counting figures",
       "Dice & cube",
       "Statement & conclusion"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -259,13 +257,6 @@
       "One-word substitution",
       "Idioms & phrases",
       "Spelling correction"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -285,17 +276,30 @@
       "Current affairs",
       "Computer basics"
      ],
-     "books": [
-      {
-       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
-      },
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     }
    ]
@@ -339,12 +343,15 @@
       "Data interpretation",
       "Statistics"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 6–10"
-      }
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
      ]
     },
     {
@@ -368,13 +375,6 @@
       "Embedded & counting figures",
       "Dice & cube",
       "Statement & conclusion"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -394,13 +394,6 @@
       "One-word substitution",
       "Idioms & phrases",
       "Spelling correction"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -420,17 +413,30 @@
       "Current affairs",
       "Computer basics"
      ],
-     "books": [
-      {
-       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
-      },
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     }
    ]
@@ -467,13 +473,6 @@
       "Mathematical operations",
       "Missing number",
       "Paper folding & cutting"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -493,17 +492,30 @@
       "Current affairs",
       "Computer basics"
      ],
-     "books": [
-      {
-       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
-      },
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     },
     {
@@ -524,12 +536,15 @@
       "Boats & streams",
       "Mixture & alligation"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 6–10"
-      }
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
      ]
     },
     {
@@ -545,13 +560,6 @@
       "Para jumbles",
       "Active & passive voice",
       "Direct & indirect speech"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     }
    ]
@@ -596,13 +604,6 @@
       "Input-output",
       "Data sufficiency",
       "Alphanumeric series"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -621,12 +622,15 @@
       "Probability, permutation & combination",
       "Data sufficiency"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 6–10"
-      }
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
      ]
     },
     {
@@ -641,13 +645,6 @@
       "Fillers",
       "Sentence rearrangement",
       "Word usage"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -668,6 +665,12 @@
        "url": "https://www.rbi.org.in",
        "titleHi": "RBI — आधिकारिक सूचनाएँ"
       }
+     ],
+     "ncert": [
+      "jess2",
+      "keec1",
+      "leec1",
+      "leec2"
      ]
     },
     {
@@ -679,13 +682,6 @@
       "MS Office",
       "Internet & networking",
       "Computer security"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     }
    ]
@@ -734,12 +730,15 @@
       "Mensuration",
       "Trigonometry, heights & distances"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 6–10"
-      }
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2",
+      "iemh1",
+      "iemh2",
+      "jemh1"
      ]
     },
     {
@@ -763,13 +762,6 @@
       "Embedded & counting figures",
       "Dice & cube",
       "Statement & conclusion"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -781,12 +773,12 @@
       "Chemistry (Class 10 level)",
       "Biology (Class 10 level)"
      ],
-     "books": [
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     },
     {
@@ -806,17 +798,30 @@
       "Current affairs",
       "Computer basics"
      ],
-     "books": [
-      {
-       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
-      },
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "iest1",
+      "iest2",
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "keps2",
+      "kehs1",
+      "kegy1",
+      "keec1",
+      "lehs1",
+      "lehs2",
+      "lehs3",
+      "legy2",
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     }
    ]
@@ -847,12 +852,16 @@
       "Art & culture",
       "World history"
      ],
-     "books": [
-      {
-       "title": "NCERT History Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास कक्षा 6–12"
-      }
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "jess3",
+      "kehs1",
+      "lehs1",
+      "lehs2",
+      "lehs3"
      ]
     },
     {
@@ -865,12 +874,12 @@
       "World geography",
       "Maps"
      ],
-     "books": [
-      {
-       "title": "NCERT Geography Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT भूगोल कक्षा 6–12"
-      }
+     "ncert": [
+      "jess1",
+      "kegy1",
+      "kegy2",
+      "legy1",
+      "legy2"
      ]
     },
     {
@@ -885,12 +894,12 @@
       "Rights & duties",
       "Constitutional bodies"
      ],
-     "books": [
-      {
-       "title": "NCERT Political Science Class 9–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT राजनीति विज्ञान कक्षा 9–12"
-      }
+     "ncert": [
+      "jess4",
+      "keps2",
+      "keps1",
+      "leps2",
+      "leps1"
      ]
     },
     {
@@ -905,12 +914,11 @@
       "External sector",
       "Government schemes"
      ],
-     "books": [
-      {
-       "title": "NCERT Economics Class 9–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT अर्थशास्त्र कक्षा 9–12"
-      }
+     "ncert": [
+      "jess2",
+      "keec1",
+      "leec1",
+      "leec2"
      ]
     },
     {
@@ -923,12 +931,9 @@
       "Climate change",
       "Environmental laws & bodies"
      ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "lebo1",
+      "kegy2"
      ]
     },
     {
@@ -941,12 +946,12 @@
       "Biotechnology",
       "IT & emerging tech"
      ],
-     "books": [
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     },
     {
@@ -958,13 +963,6 @@
       "Logical reasoning",
       "Basic numeracy",
       "Data interpretation"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -976,13 +974,6 @@
       "International",
       "Economy",
       "Science & environment"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     }
    ]
@@ -1007,12 +998,16 @@
       "Art & culture",
       "World history"
      ],
-     "books": [
-      {
-       "title": "NCERT History Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास कक्षा 6–12"
-      }
+     "ncert": [
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "jess3",
+      "kehs1",
+      "lehs1",
+      "lehs2",
+      "lehs3"
      ]
     },
     {
@@ -1025,12 +1020,12 @@
       "World geography",
       "Maps"
      ],
-     "books": [
-      {
-       "title": "NCERT Geography Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT भूगोल कक्षा 6–12"
-      }
+     "ncert": [
+      "jess1",
+      "kegy1",
+      "kegy2",
+      "legy1",
+      "legy2"
      ]
     },
     {
@@ -1045,12 +1040,12 @@
       "Rights & duties",
       "Constitutional bodies"
      ],
-     "books": [
-      {
-       "title": "NCERT Political Science Class 9–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT राजनीति विज्ञान कक्षा 9–12"
-      }
+     "ncert": [
+      "jess4",
+      "keps2",
+      "keps1",
+      "leps2",
+      "leps1"
      ]
     },
     {
@@ -1065,12 +1060,11 @@
       "External sector",
       "Government schemes"
      ],
-     "books": [
-      {
-       "title": "NCERT Economics Class 9–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT अर्थशास्त्र कक्षा 9–12"
-      }
+     "ncert": [
+      "jess2",
+      "keec1",
+      "leec1",
+      "leec2"
      ]
     },
     {
@@ -1083,12 +1077,9 @@
       "Climate change",
       "Environmental laws & bodies"
      ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "lebo1",
+      "kegy2"
      ]
     },
     {
@@ -1101,12 +1092,12 @@
       "Biotechnology",
       "IT & emerging tech"
      ],
-     "books": [
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1"
      ]
     },
     {
@@ -1118,13 +1109,6 @@
       "State geography",
       "State economy & schemes",
       "State culture"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     }
    ]
@@ -1167,12 +1151,10 @@
       "Vectors",
       "Statistics & probability"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 11–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 11–12"
-      }
+     "ncert": [
+      "kemh1",
+      "lemh1",
+      "lemh2"
      ]
     },
     {
@@ -1183,13 +1165,6 @@
       "Grammar & usage",
       "Vocabulary",
       "Comprehension"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -1204,17 +1179,20 @@
       "Geography",
       "Current events"
      ],
-     "books": [
-      {
-       "title": "NCERT History, Geography, Polity, Economics Class 6–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT इतिहास, भूगोल, राजव्यवस्था, अर्थशास्त्र कक्षा 6–12"
-      },
-      {
-       "title": "NCERT Science Class 6–10",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT विज्ञान कक्षा 6–10"
-      }
+     "ncert": [
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "iesc1",
+      "jesc1",
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1",
+      "jess3",
+      "jess1",
+      "kegy1",
+      "kegy2"
      ]
     }
    ]
@@ -1245,13 +1223,6 @@
       "Inclusive education",
       "Learning & pedagogy",
       "Learning theories"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -1262,13 +1233,6 @@
       "Comprehension",
       "Grammar",
       "Language pedagogy"
-     ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
      ]
     },
     {
@@ -1281,12 +1245,12 @@
       "Data handling",
       "Maths pedagogy"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 6–10 (basics of arithmetic & geometry)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 6–10"
-      }
+     "ncert": [
+      "fegp1",
+      "gegp1",
+      "gegp2",
+      "hegp1",
+      "hegp2"
      ]
     },
     {
@@ -1299,12 +1263,14 @@
       "Social studies content",
       "Pedagogy of the subject"
      ],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "fecu1",
+      "gecu1",
+      "hecu1",
+      "fees1",
+      "gees1",
+      "gees2",
+      "hees1"
      ]
     }
    ]
@@ -1346,12 +1312,11 @@
       "Optics",
       "Modern physics"
      ],
-     "books": [
-      {
-       "title": "NCERT Physics Class 11–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT भौतिकी कक्षा 11–12"
-      }
+     "ncert": [
+      "keph1",
+      "keph2",
+      "leph1",
+      "leph2"
      ]
     },
     {
@@ -1363,12 +1328,11 @@
       "Inorganic chemistry",
       "Organic chemistry"
      ],
-     "books": [
-      {
-       "title": "NCERT Chemistry Class 11–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT रसायन कक्षा 11–12"
-      }
+     "ncert": [
+      "kech1",
+      "kech2",
+      "lech1",
+      "lech2"
      ]
     },
     {
@@ -1388,12 +1352,10 @@
       "Trigonometry",
       "Probability & statistics"
      ],
-     "books": [
-      {
-       "title": "NCERT Maths Class 11–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT गणित कक्षा 11–12"
-      }
+     "ncert": [
+      "kemh1",
+      "lemh1",
+      "lemh2"
      ]
     }
    ]
@@ -1435,12 +1397,11 @@
       "Optics",
       "Modern physics"
      ],
-     "books": [
-      {
-       "title": "NCERT Physics Class 11–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT भौतिकी कक्षा 11–12"
-      }
+     "ncert": [
+      "keph1",
+      "keph2",
+      "leph1",
+      "leph2"
      ]
     },
     {
@@ -1452,12 +1413,11 @@
       "Inorganic chemistry",
       "Organic chemistry"
      ],
-     "books": [
-      {
-       "title": "NCERT Chemistry Class 11–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT रसायन कक्षा 11–12"
-      }
+     "ncert": [
+      "kech1",
+      "kech2",
+      "lech1",
+      "lech2"
      ]
     },
     {
@@ -1476,12 +1436,9 @@
       "Biotechnology",
       "Ecology & environment"
      ],
-     "books": [
-      {
-       "title": "NCERT Biology Class 11–12",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT जीव विज्ञान कक्षा 11–12"
-      }
+     "ncert": [
+      "kebo1",
+      "lebo1"
      ]
     }
    ]
@@ -1517,12 +1474,10 @@
      "nameHi": "गणित",
      "q": "maths",
      "topics": [],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "jemh1",
+      "iemh1",
+      "iemh2"
      ]
     },
     {
@@ -1530,12 +1485,9 @@
      "nameHi": "विज्ञान",
      "q": "science",
      "topics": [],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "jesc1",
+      "iesc1"
      ]
     },
     {
@@ -1543,12 +1495,13 @@
      "nameHi": "सामाजिक विज्ञान",
      "q": "social science",
      "topics": [],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "jess1",
+      "jess2",
+      "jess3",
+      "jess4",
+      "iest1",
+      "iest2"
      ]
     },
     {
@@ -1556,12 +1509,9 @@
      "nameHi": "अंग्रेज़ी",
      "q": "english",
      "topics": [],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "jeff1",
+      "jefp1"
      ]
     },
     {
@@ -1569,15 +1519,454 @@
      "nameHi": "हिंदी",
      "q": "hindi",
      "topics": [],
-     "books": [
-      {
-       "title": "NCERT textbooks (Class 1–12, free PDF)",
-       "url": "https://ncert.nic.in/textbook.php",
-       "titleHi": "NCERT किताबें (कक्षा 1–12, मुफ़्त PDF)"
-      }
+     "ncert": [
+      "jhks1",
+      "jhsp1"
      ]
     }
    ]
+  }
+ ],
+ "ncertBooks": [
+  {
+   "code": "fegp1",
+   "codeHi": "fhgp1",
+   "cls": 6,
+   "title": "Ganita Prakash (Maths)",
+   "titleHi": "गणित प्रकाश",
+   "chapters": 10
+  },
+  {
+   "code": "fecu1",
+   "codeHi": "fhcu1",
+   "cls": 6,
+   "title": "Curiosity (Science)",
+   "titleHi": "जिज्ञासा (विज्ञान)",
+   "chapters": 12
+  },
+  {
+   "code": "fees1",
+   "codeHi": "fhes1",
+   "cls": 6,
+   "title": "Exploring Society: India and Beyond",
+   "titleHi": "समाज का अध्ययन: भारत और उसके आगे",
+   "chapters": 14
+  },
+  {
+   "code": "gegp1",
+   "codeHi": "ghgp1",
+   "cls": 7,
+   "title": "Ganita Prakash Part I (Maths)",
+   "titleHi": "गणित प्रकाश भाग 1",
+   "chapters": 8
+  },
+  {
+   "code": "gegp2",
+   "codeHi": "ghgp2",
+   "cls": 7,
+   "title": "Ganita Prakash Part II (Maths)",
+   "titleHi": "गणित प्रकाश भाग 2",
+   "chapters": 7
+  },
+  {
+   "code": "gecu1",
+   "codeHi": "ghcu1",
+   "cls": 7,
+   "title": "Curiosity (Science)",
+   "titleHi": "जिज्ञासा (विज्ञान)",
+   "chapters": 12
+  },
+  {
+   "code": "gees1",
+   "codeHi": "ghes1",
+   "cls": 7,
+   "title": "Exploring Society Part I",
+   "titleHi": "समाज का अध्ययन भाग 1",
+   "chapters": 12
+  },
+  {
+   "code": "gees2",
+   "codeHi": "ghes2",
+   "cls": 7,
+   "title": "Exploring Society Part II",
+   "titleHi": "समाज का अध्ययन भाग 2",
+   "chapters": 8
+  },
+  {
+   "code": "hegp1",
+   "codeHi": "hhgp1",
+   "cls": 8,
+   "title": "Ganita Prakash Part I (Maths)",
+   "titleHi": "गणित प्रकाश भाग 1",
+   "chapters": 7
+  },
+  {
+   "code": "hegp2",
+   "codeHi": "hhgp2",
+   "cls": 8,
+   "title": "Ganita Prakash Part II (Maths)",
+   "titleHi": "गणित प्रकाश भाग 2",
+   "chapters": 7
+  },
+  {
+   "code": "hecu1",
+   "codeHi": "hhcu1",
+   "cls": 8,
+   "title": "Curiosity (Science)",
+   "titleHi": "जिज्ञासा (विज्ञान)",
+   "chapters": 13
+  },
+  {
+   "code": "hees1",
+   "codeHi": "hhes1",
+   "cls": 8,
+   "title": "Exploring Society Part I",
+   "titleHi": "समाज का अध्ययन भाग 1",
+   "chapters": 7
+  },
+  {
+   "code": "iemh1",
+   "codeHi": "ihmh1",
+   "cls": 9,
+   "title": "Ganita Manjari Part I (Maths)",
+   "titleHi": "गणित मंजरी भाग 1",
+   "chapters": 8
+  },
+  {
+   "code": "iemh2",
+   "codeHi": null,
+   "cls": 9,
+   "title": "Ganita Manjari Part II (Maths)",
+   "titleHi": "गणित मंजरी भाग 2",
+   "chapters": 6
+  },
+  {
+   "code": "iesc1",
+   "codeHi": "ihsc1",
+   "cls": 9,
+   "title": "Exploration (Science)",
+   "titleHi": "अन्वेषण (विज्ञान)",
+   "chapters": 13
+  },
+  {
+   "code": "iest1",
+   "codeHi": null,
+   "cls": 9,
+   "title": "Understanding Society Part I",
+   "titleHi": "Understanding Society भाग 1",
+   "chapters": 9
+  },
+  {
+   "code": "iest2",
+   "codeHi": null,
+   "cls": 9,
+   "title": "Understanding Society Part II",
+   "titleHi": "Understanding Society भाग 2",
+   "chapters": 6
+  },
+  {
+   "code": "jemh1",
+   "codeHi": "jhmh1",
+   "cls": 10,
+   "title": "Mathematics",
+   "titleHi": "गणित",
+   "chapters": 14
+  },
+  {
+   "code": "jesc1",
+   "codeHi": "jhsc1",
+   "cls": 10,
+   "title": "Science",
+   "titleHi": "विज्ञान",
+   "chapters": 13
+  },
+  {
+   "code": "jess1",
+   "codeHi": "jhss1",
+   "cls": 10,
+   "title": "Contemporary India (Geography)",
+   "titleHi": "समकालीन भारत (भूगोल)",
+   "chapters": 7
+  },
+  {
+   "code": "jess2",
+   "codeHi": "jhss2",
+   "cls": 10,
+   "title": "Understanding Economic Development",
+   "titleHi": "आर्थिक विकास की समझ",
+   "chapters": 5
+  },
+  {
+   "code": "jess3",
+   "codeHi": "jhss3",
+   "cls": 10,
+   "title": "India and the Contemporary World II (History)",
+   "titleHi": "भारत और समकालीन विश्व 2 (इतिहास)",
+   "chapters": 5
+  },
+  {
+   "code": "jess4",
+   "codeHi": "jhss4",
+   "cls": 10,
+   "title": "Democratic Politics",
+   "titleHi": "लोकतांत्रिक राजनीति",
+   "chapters": 5
+  },
+  {
+   "code": "kemh1",
+   "codeHi": "khmh1",
+   "cls": 11,
+   "title": "Mathematics",
+   "titleHi": "गणित",
+   "chapters": 14
+  },
+  {
+   "code": "keph1",
+   "codeHi": "khph1",
+   "cls": 11,
+   "title": "Physics Part I",
+   "titleHi": "भौतिकी भाग 1",
+   "chapters": 7
+  },
+  {
+   "code": "keph2",
+   "codeHi": "khph2",
+   "cls": 11,
+   "title": "Physics Part II",
+   "titleHi": "भौतिकी भाग 2",
+   "chapters": 7
+  },
+  {
+   "code": "kech1",
+   "codeHi": "khch1",
+   "cls": 11,
+   "title": "Chemistry Part I",
+   "titleHi": "रसायन विज्ञान भाग 1",
+   "chapters": 6
+  },
+  {
+   "code": "kech2",
+   "codeHi": "khch2",
+   "cls": 11,
+   "title": "Chemistry Part II",
+   "titleHi": "रसायन विज्ञान भाग 2",
+   "chapters": 3
+  },
+  {
+   "code": "kebo1",
+   "codeHi": "khbo1",
+   "cls": 11,
+   "title": "Biology",
+   "titleHi": "जीव विज्ञान",
+   "chapters": 19
+  },
+  {
+   "code": "keps2",
+   "codeHi": "khps2",
+   "cls": 11,
+   "title": "Indian Constitution at Work",
+   "titleHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+   "chapters": 10
+  },
+  {
+   "code": "keps1",
+   "codeHi": "khps1",
+   "cls": 11,
+   "title": "Political Theory",
+   "titleHi": "राजनीति सिद्धांत",
+   "chapters": 8
+  },
+  {
+   "code": "kehs1",
+   "codeHi": "khhs1",
+   "cls": 11,
+   "title": "Themes in World History",
+   "titleHi": "विश्व इतिहास के कुछ विषय",
+   "chapters": 7
+  },
+  {
+   "code": "kegy1",
+   "codeHi": "khgy1",
+   "cls": 11,
+   "title": "India: Physical Environment",
+   "titleHi": "भारत: भौतिक पर्यावरण",
+   "chapters": 6
+  },
+  {
+   "code": "kegy2",
+   "codeHi": "khgy2",
+   "cls": 11,
+   "title": "Fundamentals of Physical Geography",
+   "titleHi": "भौतिक भूगोल के मूल सिद्धांत",
+   "chapters": 14
+  },
+  {
+   "code": "keec1",
+   "codeHi": "khec1",
+   "cls": 11,
+   "title": "Indian Economic Development",
+   "titleHi": "भारतीय अर्थव्यवस्था का विकास",
+   "chapters": 8
+  },
+  {
+   "code": "lemh1",
+   "codeHi": "lhmh1",
+   "cls": 12,
+   "title": "Mathematics Part I",
+   "titleHi": "गणित भाग 1",
+   "chapters": 6
+  },
+  {
+   "code": "lemh2",
+   "codeHi": "lhmh2",
+   "cls": 12,
+   "title": "Mathematics Part II",
+   "titleHi": "गणित भाग 2",
+   "chapters": 7
+  },
+  {
+   "code": "leph1",
+   "codeHi": "lhph1",
+   "cls": 12,
+   "title": "Physics Part I",
+   "titleHi": "भौतिकी भाग 1",
+   "chapters": 8
+  },
+  {
+   "code": "leph2",
+   "codeHi": "lhph2",
+   "cls": 12,
+   "title": "Physics Part II",
+   "titleHi": "भौतिकी भाग 2",
+   "chapters": 6
+  },
+  {
+   "code": "lech1",
+   "codeHi": "lhch1",
+   "cls": 12,
+   "title": "Chemistry Part I",
+   "titleHi": "रसायन विज्ञान भाग 1",
+   "chapters": 5
+  },
+  {
+   "code": "lech2",
+   "codeHi": "lhch2",
+   "cls": 12,
+   "title": "Chemistry Part II",
+   "titleHi": "रसायन विज्ञान भाग 2",
+   "chapters": 5
+  },
+  {
+   "code": "lebo1",
+   "codeHi": "lhbo1",
+   "cls": 12,
+   "title": "Biology",
+   "titleHi": "जीव विज्ञान",
+   "chapters": 13
+  },
+  {
+   "code": "lehs1",
+   "codeHi": "lhhs1",
+   "cls": 12,
+   "title": "Themes in Indian History I",
+   "titleHi": "भारतीय इतिहास के कुछ विषय 1",
+   "chapters": 4
+  },
+  {
+   "code": "lehs2",
+   "codeHi": "lhhs2",
+   "cls": 12,
+   "title": "Themes in Indian History II",
+   "titleHi": "भारतीय इतिहास के कुछ विषय 2",
+   "chapters": 4
+  },
+  {
+   "code": "lehs3",
+   "codeHi": "lhhs3",
+   "cls": 12,
+   "title": "Themes in Indian History III",
+   "titleHi": "भारतीय इतिहास के कुछ विषय 3",
+   "chapters": 4
+  },
+  {
+   "code": "legy1",
+   "codeHi": "lhgy1",
+   "cls": 12,
+   "title": "Fundamentals of Human Geography",
+   "titleHi": "मानव भूगोल के मूल सिद्धांत",
+   "chapters": 8
+  },
+  {
+   "code": "legy2",
+   "codeHi": "lhgy2",
+   "cls": 12,
+   "title": "India: People and Economy",
+   "titleHi": "भारत: लोग और अर्थव्यवस्था",
+   "chapters": 9
+  },
+  {
+   "code": "leps1",
+   "codeHi": "lhps1",
+   "cls": 12,
+   "title": "Contemporary World Politics",
+   "titleHi": "समकालीन विश्व राजनीति",
+   "chapters": 7
+  },
+  {
+   "code": "leps2",
+   "codeHi": "lhps2",
+   "cls": 12,
+   "title": "Politics in India since Independence",
+   "titleHi": "स्वतंत्र भारत में राजनीति",
+   "chapters": 8
+  },
+  {
+   "code": "leec1",
+   "codeHi": "lhec1",
+   "cls": 12,
+   "title": "Introductory Macroeconomics",
+   "titleHi": "समष्टि अर्थशास्त्र: एक परिचय",
+   "chapters": 6
+  },
+  {
+   "code": "leec2",
+   "codeHi": "lhec2",
+   "cls": 12,
+   "title": "Introductory Microeconomics",
+   "titleHi": "व्यष्टि अर्थशास्त्र",
+   "chapters": 5
+  },
+  {
+   "code": "jeff1",
+   "codeHi": null,
+   "cls": 10,
+   "title": "First Flight (English)",
+   "titleHi": "First Flight (अंग्रेज़ी)",
+   "chapters": 9
+  },
+  {
+   "code": "jefp1",
+   "codeHi": null,
+   "cls": 10,
+   "title": "Footprints without Feet (English)",
+   "titleHi": "Footprints without Feet (अंग्रेज़ी)",
+   "chapters": 9
+  },
+  {
+   "code": "jhks1",
+   "codeHi": null,
+   "cls": 10,
+   "title": "Kshitij 2 (Hindi)",
+   "titleHi": "क्षितिज 2 (हिंदी)",
+   "chapters": 12
+  },
+  {
+   "code": "jhsp1",
+   "codeHi": null,
+   "cls": 10,
+   "title": "Sparsh 2 (Hindi)",
+   "titleHi": "स्पर्श 2 (हिंदी)",
+   "chapters": 14
   }
  ]
 }
